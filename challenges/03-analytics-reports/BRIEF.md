@@ -66,14 +66,17 @@ must not.
 
 ## Reference images
 
-The images in [reference/](reference/) show the look of two states. They are a reference for style,
+The images in [public/reference/03-analytics-reports/](../../public/reference/03-analytics-reports/) show the look of two states. They are a reference for style,
 not a specification. They do not show the full feature. The names and numbers in them are examples and
-do not match the seed data.
+do not match the seed data. The challenge page in the app shows them too.
 
-| Image | What it shows |
-|---|---|
-| `reference/01-report.png` | A ready-made report with a chart and a table. |
-| `reference/02-custom-report.png` | The custom report builder. |
+**A ready-made report with a chart and a table**
+
+![A ready-made report with a chart and a table.](../../public/reference/03-analytics-reports/01-report.png)
+
+**The custom report builder**
+
+![The custom report builder.](../../public/reference/03-analytics-reports/02-custom-report.png)
 
 ## Where to start
 

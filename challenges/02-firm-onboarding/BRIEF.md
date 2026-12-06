@@ -68,14 +68,17 @@ is a new visitor. When your flow creates a user, make that user the current user
 
 ## Reference images
 
-The images in [reference/](reference/) show the look of two states. They are a reference for style,
+The images in [public/reference/02-firm-onboarding/](../../public/reference/02-firm-onboarding/) show the look of two states. They are a reference for style,
 not a specification. They do not show the full flow. The names and numbers in them are examples and do
-not match the seed data.
+not match the seed data. The challenge page in the app shows them too.
 
-| Image | What it shows |
-|---|---|
-| `reference/01-firm-setup.png` | One step of the admin's firm setup. |
-| `reference/02-invite-team.png` | The admin inviting the team, with the state of each invite. |
+**One step of the admin's firm setup**
+
+![One step of the admin's firm setup.](../../public/reference/02-firm-onboarding/01-firm-setup.png)
+
+**The admin inviting the team, with the state of each invite**
+
+![The admin inviting the team, with the state of each invite.](../../public/reference/02-firm-onboarding/02-invite-team.png)
 
 ## Where to start
 

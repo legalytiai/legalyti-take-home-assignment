@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Card } from "@/components/ui/Card";
 import { Page } from "@/components/ui/Page";
@@ -11,12 +12,15 @@ export function ChallengeStart({
   subtitle,
   briefPath,
   seed,
+  references,
   children,
 }: {
   title: string;
   subtitle: string;
   briefPath: string;
   seed: { label: string; value: string }[];
+  /** Images in public/reference/. */
+  references: { src: string; caption: string }[];
   children?: ReactNode;
 }) {
   return (
@@ -42,6 +46,30 @@ export function ChallengeStart({
       </section>
 
       {children}
+
+      <section className="flex flex-col gap-3">
+        <div className="flex flex-col gap-1">
+          <h2 className="text-lg font-semibold">Reference images</h2>
+          <p className="text-secondary">
+            These show the look of two states. They are a reference for style, not a
+            specification. Click an image to open it at full size.
+          </p>
+        </div>
+        {references.map((reference) => (
+          <figure key={reference.src} className="flex flex-col gap-2">
+            <a href={reference.src} target="_blank" rel="noreferrer">
+              <Image
+                src={reference.src}
+                alt={reference.caption}
+                width={2880}
+                height={1800}
+                className="h-auto w-full rounded-lg border border-hairline"
+              />
+            </a>
+            <figcaption className="text-support text-secondary">{reference.caption}</figcaption>
+          </figure>
+        ))}
+      </section>
     </Page>
   );
 }

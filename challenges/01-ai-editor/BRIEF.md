@@ -63,14 +63,17 @@ The suggestions include difficult cases on purpose. Find them and decide what to
 
 ## Reference images
 
-The images in [reference/](reference/) show the look of two states. They are a reference for style,
+The images in [public/reference/01-ai-editor/](../../public/reference/01-ai-editor/) show the look of two states. They are a reference for style,
 not a specification. They do not show the full feature. The names and numbers in them are examples and
-do not match the seed data.
+do not match the seed data. The challenge page in the app shows them too.
 
-| Image | What it shows |
-|---|---|
-| `reference/01-inline-edits.png` | Suggested edits inside the document, with removed and added words. |
-| `reference/02-version-history.png` | An earlier version compared with the current document. |
+**Suggested edits inside the document, with removed and added words**
+
+![Suggested edits inside the document, with removed and added words.](../../public/reference/01-ai-editor/01-inline-edits.png)
+
+**An earlier version compared with the current document**
+
+![An earlier version compared with the current document.](../../public/reference/01-ai-editor/02-version-history.png)
 
 ## Where to start
 

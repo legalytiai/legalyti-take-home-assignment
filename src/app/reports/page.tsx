@@ -14,6 +14,16 @@ export default function ReportsPage() {
       title="Analytics and reports"
       subtitle="Reports for the admins of one firm."
       briefPath="challenges/03-analytics-reports/BRIEF.md"
+      references={[
+        {
+          src: "/reference/03-analytics-reports/01-report.png",
+          caption: "A ready-made report with a chart and a table.",
+        },
+        {
+          src: "/reference/03-analytics-reports/02-custom-report.png",
+          caption: "The custom report builder.",
+        },
+      ]}
       seed={[
         { label: "Matters", value: String(matters.length) },
         { label: "Leads", value: String(leads.length) },

@@ -42,7 +42,8 @@ Other commands:
 
 | Path | What it is |
 |---|---|
-| `challenges/` | The three briefs. Each has reference images in `reference/`. |
+| `challenges/` | The three briefs. |
+| `public/reference/` | The reference images. Each challenge page in the app shows its images. |
 | `src/app/` | The pages. `/editor`, `/onboarding` and `/reports` are placeholders for you to replace. |
 | `src/components/ui/` | Base components: Button, Field, Input, Select, Card, Badge, Table, Dialog, Page. |
 | `src/components/shell/` | The side nav, the top bar and the user switcher. |
@@ -95,11 +96,6 @@ The deadline is the date in your invitation email. Tell us early if you need mor
 
 After you submit, we invite some candidates to a call. On the call you show us your work, explain
 your code and make one small change with us.
-
-## Your work stays yours
-
-Your submission belongs to you. We will not use it in our product unless we hire you or agree
-something different with you in writing.
 
 ## Questions
 
