@@ -72,3 +72,61 @@ body {
   outline: 2px solid var(--color-charcoal);
   outline-offset: 2px;
 }
+
+/* The rendered challenge brief (src/components/Brief.tsx). */
+.brief h2 {
+  margin: 24px 0 8px;
+  font-size: var(--text-lg);
+  line-height: var(--text-lg--line-height);
+  font-weight: 600;
+}
+.brief p,
+.brief ul,
+.brief ol,
+.brief table {
+  margin: 0 0 12px;
+}
+.brief ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+.brief ol {
+  list-style: decimal;
+  padding-left: 20px;
+}
+.brief li {
+  margin-bottom: 4px;
+}
+.brief a {
+  color: var(--color-teal);
+  font-weight: 500;
+}
+.brief code {
+  border-radius: var(--radius-sm);
+  background: var(--color-nav);
+  padding: 0 4px;
+  font-size: 13px;
+}
+.brief table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.brief th {
+  border-bottom: 1px solid var(--color-hairline);
+  padding: 8px 12px 8px 0;
+  text-align: left;
+  font-size: var(--text-support);
+  font-weight: 500;
+  color: var(--color-secondary);
+}
+.brief td {
+  border-bottom: 1px solid var(--color-hairline);
+  padding: 8px 12px 8px 0;
+  vertical-align: top;
+}
+.brief img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-lg);
+}

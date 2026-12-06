@@ -18,7 +18,7 @@ before you write code.
 - Pages: `src/app/`. The placeholders at `/editor`, `/onboarding` and `/reports` are yours to replace.
 - Base components: `src/components/ui/`. Use them before you write a new one.
 - Data: `src/lib/store.ts` reads `data/` and writes to `.data/`. Use it from server code only.
-- Current user: `src/lib/session.ts`. The user switcher in the top bar sets it. No passwords.
+- Current user: `src/lib/session.ts`. The “Test as” menu in the top bar sets it. No passwords.
 - AI: `src/lib/fake-ai.ts` returns prepared suggestions. The app must work with no API key.
 
 ## Hard rules

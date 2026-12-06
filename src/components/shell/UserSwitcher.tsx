@@ -1,25 +1,30 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useTransition } from "react";
-import { switchUser } from "@/app/actions";
+import { setTestUser } from "@/lib/session-cookie";
 
 type Option = { id: string; label: string; group: string };
 
-/** Lets you act as any seeded user, or as a signed-out visitor. */
+/**
+ * The "Test as" menu. This app has no sign-in page.
+ * Pick a seeded user here to see the app as that person, or pick "Signed out".
+ */
 export function UserSwitcher({ options, currentId }: { options: Option[]; currentId: string }) {
+  const router = useRouter();
   const [pending, startTransition] = useTransition();
   const groups = [...new Set(options.map((o) => o.group))];
 
   return (
-    <label className="flex items-center gap-2 text-support text-secondary">
-      <span>Acting as</span>
+    <label className="flex shrink-0 items-center gap-2">
+      <span className="text-support text-secondary">Test as</span>
       <select
-        aria-label="Acting as"
         value={currentId}
         disabled={pending}
+        title="This app has no sign-in page. Pick a test user to see the app as that person."
         onChange={(event) => {
-          const id = event.target.value;
-          startTransition(() => switchUser(id));
+          setTestUser(event.target.value);
+          startTransition(() => router.refresh());
         }}
         className="h-8 max-w-64 rounded-md border border-hairline bg-card px-2 text-base text-ink"
       >

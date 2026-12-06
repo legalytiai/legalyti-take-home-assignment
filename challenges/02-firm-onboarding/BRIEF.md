@@ -50,9 +50,9 @@ you think it is better for the person who uses it.
 | `data/onboarding/roles.json` | The four roles and the permissions of each. |
 | `data/onboarding/invites.json` | Empty. The shape of an invite is yours to design. |
 
-There is no real sign-in. The user switcher in the top bar picks the current user, and "Signed out"
+There is no real sign-in. The “Test as” menu in the top bar picks the current user, and “Signed out”
 is a new visitor. When your flow creates a user, make that user the current user (see
-`switchUser` in `src/app/actions.ts`).
+`setTestUser` in `src/lib/session-cookie.ts`).
 
 ## Decisions that are yours
 
@@ -75,9 +75,9 @@ is a new visitor. When your flow creates a user, make that user the current user
 
 ## Reference images
 
-The images in [public/reference/02-firm-onboarding/](../../public/reference/02-firm-onboarding/) show the look of two states. They are a reference for style,
+The two images below show the look of two states. They are a reference for style,
 not a specification. They do not show the full flow. The names and numbers in them are examples and do
-not match the seed data. The challenge page in the app shows them too.
+not match the seed data.
 
 **One step of the admin's firm setup**
 
@@ -90,7 +90,7 @@ not match the seed data. The challenge page in the app shows them too.
 ## Where to start
 
 - The page: `src/app/onboarding/page.tsx` (http://localhost:3000/onboarding).
-- Start as "Signed out (new visitor)" with the user switcher in the top bar.
+- Start as "Signed out (new visitor)" with the “Test as” menu in the top bar.
 - Save firms, users and invites with `src/lib/store.ts`.
 
 ## What a strong submission shows

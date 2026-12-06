@@ -66,9 +66,9 @@ The suggestions include difficult cases on purpose. Find them and decide what to
 
 ## Reference images
 
-The images in [public/reference/01-ai-editor/](../../public/reference/01-ai-editor/) show the look of two states. They are a reference for style,
+The two images below show the look of two states. They are a reference for style,
 not a specification. They do not show the full feature. The names and numbers in them are examples and
-do not match the seed data. The challenge page in the app shows them too.
+do not match the seed data.
 
 **Suggested edits inside the document, with removed and added words**
 
@@ -81,7 +81,7 @@ do not match the seed data. The challenge page in the app shows them too.
 ## Where to start
 
 - The page: `src/app/editor/page.tsx` (http://localhost:3000/editor).
-- Act as an attorney with the user switcher in the top bar.
+- Act as an attorney with the “Test as” menu in the top bar.
 - Save your versions and decisions with `src/lib/store.ts`.
 
 ## What a strong submission shows

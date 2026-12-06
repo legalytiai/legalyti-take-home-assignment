@@ -69,9 +69,9 @@ must not.
 
 ## Reference images
 
-The images in [public/reference/03-analytics-reports/](../../public/reference/03-analytics-reports/) show the look of two states. They are a reference for style,
+The two images below show the look of two states. They are a reference for style,
 not a specification. They do not show the full feature. The names and numbers in them are examples and
-do not match the seed data. The challenge page in the app shows them too.
+do not match the seed data.
 
 **A ready-made report with a chart and a table**
 
@@ -84,7 +84,7 @@ do not match the seed data. The challenge page in the app shows them too.
 ## Where to start
 
 - The page: `src/app/reports/page.tsx` (http://localhost:3000/reports).
-- Act as an admin of one firm with the user switcher in the top bar. Then switch to the other firm
+- Act as an admin of one firm with the “Test as” menu in the top bar. Then switch to the other firm
   and check that every number changes.
 - Save custom reports with `src/lib/store.ts`.
 
