@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sug_01",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "replace",
+    "paragraphId": "f2",
+    "original": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within sixty (60) days after Company receives it.",
+    "suggested": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within thirty (30) days after Company receives it.",
+    "reason": "Sixty days is long for a small consultant. Thirty days is the common term."
+  },
+  {
+    "id": "sug_02",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "replace",
+    "paragraphId": "t3",
+    "original": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement.",
+    "suggested": "The obligations in Section 3 continue for two (2) years after this Agreement ends.",
+    "reason": "Same meaning in fewer words."
+  },
+  {
+    "id": "sug_03",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "replace",
+    "paragraphId": "t2",
+    "original": "Either Party may terminate this Agreement for any reason upon thirty (30) days’ written notice to the other Party.",
+    "suggested": "Either Party may terminate this Agreement for any reason upon thirty (30) days’ written notice to the other Party. Company shall pay Consultant for all Services performed up to the termination date.",
+    "reason": "The agreement does not say that work done before termination is paid."
+  },
+  {
+    "id": "sug_04",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "replace",
+    "paragraphId": "c1",
+    "original": "“Confidential Information” means any non-public, proprietary, or sensitive information that Company discloses to Consultant, whether orally, in writing, electronically, or by observation, including without limitation:",
+    "suggested": "“Confidential Information” means any non-public information that Company shares with Consultant in any form, including:",
+    "reason": "A large rewrite: more than half of the words change. Shorter, with the same scope."
+  },
+  {
+    "id": "sug_05",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "insert",
+    "paragraphId": "c3",
+    "original": "",
+    "suggested": "These obligations do not apply to information that is or becomes public through no fault of Consultant, that Consultant already knew, or that Consultant must disclose by law, if Consultant gives Company prompt written notice before disclosing it.",
+    "reason": "A new paragraph after the last confidentiality obligation. The agreement has no standard exclusions."
+  },
+  {
+    "id": "sug_06",
+    "instruction": "Review this agreement for the consultant",
+    "kind": "replace",
+    "paragraphId": "ip1",
+    "original": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company.",
+    "suggested": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company once Company has paid for them in full.",
+    "reason": "Ownership should move to the company after payment."
+  },
+  {
+    "id": "sug_07",
+    "instruction": "Make section 5 plain English",
+    "kind": "replace",
+    "paragraphId": "t3",
+    "original": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement.",
+    "suggested": "Section 3 stays in effect for three (3) years after this Agreement ends.",
+    "reason": "This suggestion is for the same paragraph as sug_02, and the two change the same words. It also changes two years to three."
+  },
+  {
+    "id": "sug_08",
+    "instruction": "Make section 5 plain English",
+    "kind": "replace",
+    "paragraphId": "t1",
+    "original": "This Agreement begins on the date stated above and continues for a period of one (1) year, unless it is terminated earlier in accordance with this Section.",
+    "suggested": "This Agreement starts on the date above and lasts one (1) year, unless a Party ends it earlier under this Section.",
+    "reason": "Plain words, same meaning."
+  },
+  {
+    "id": "sug_09",
+    "instruction": "Make section 5 plain English",
+    "kind": "replace",
+    "paragraphId": "t2",
+    "original": "Either Party may terminate this Agreement for any reason upon thirty (30) days’ written notice to the other Party.",
+    "suggested": "Either Party may end this Agreement for any reason by giving the other Party thirty (30) days’ written notice.",
+    "reason": "This suggestion is for the same paragraph as sug_03. The two change different words."
+  },
+  {
+    "id": "sug_10",
+    "instruction": "Make the confidentiality section mutual",
+    "kind": "replace",
+    "paragraphId": "c2",
+    "original": "Consultant shall use Confidential Information solely for the purpose of performing the Services.",
+    "suggested": "Each Party shall use the other Party’s Confidential Information solely for the purpose of performing or receiving the Services.",
+    "reason": "Both parties share information, so both should be bound."
+  },
+  {
+    "id": "sug_11",
+    "instruction": "Make the confidentiality section mutual",
+    "kind": "replace",
+    "paragraphId": "c3",
+    "original": "Consultant shall not disclose Confidential Information to any third party without the prior written consent of Company.",
+    "suggested": "Neither Party shall disclose the other Party’s Confidential Information to any third party without the prior written consent of the other Party.",
+    "reason": "Both parties share information, so both should be bound."
+  },
+  {
+    "id": "sug_12",
+    "instruction": "Make the confidentiality section mutual",
+    "kind": "replace",
+    "paragraphId": "c2",
+    "original": "Consultant shall use Confidential Information only to perform the Services.",
+    "suggested": "Each Party shall use the other Party’s Confidential Information only to perform or receive the Services.",
+    "reason": "This suggestion was written against an older text of the paragraph. Its “original” does not match the document."
+  }
+]

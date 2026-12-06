@@ -1,0 +1,287 @@
+[
+ {
+  "id": "user_0001",
+  "firmId": "firm_harbor",
+  "name": "Fatima Okafor",
+  "email": "fatima.okafor@harborlane.example",
+  "role": "ADMIN",
+  "status": "ACTIVE",
+  "createdAt": "2024-07-30T17:00:00.000Z"
+ },
+ {
+  "id": "user_0002",
+  "firmId": "firm_harbor",
+  "name": "Hannah Becker",
+  "email": "hannah.becker@harborlane.example",
+  "role": "ADMIN",
+  "status": "ACTIVE",
+  "createdAt": "2024-06-15T17:00:00.000Z"
+ },
+ {
+  "id": "user_0003",
+  "firmId": "firm_harbor",
+  "name": "Viktor Chen",
+  "email": "viktor.chen@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2024-03-13T17:00:00.000Z"
+ },
+ {
+  "id": "user_0004",
+  "firmId": "firm_harbor",
+  "name": "Clara Iyer",
+  "email": "clara.iyer@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2024-09-14T17:00:00.000Z"
+ },
+ {
+  "id": "user_0005",
+  "firmId": "firm_harbor",
+  "name": "Grace Baptiste",
+  "email": "grace.baptiste@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2024-06-09T17:00:00.000Z"
+ },
+ {
+  "id": "user_0006",
+  "firmId": "firm_harbor",
+  "name": "Elena Chen",
+  "email": "elena.chen@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2024-08-19T17:00:00.000Z"
+ },
+ {
+  "id": "user_0007",
+  "firmId": "firm_harbor",
+  "name": "Fatima Becker",
+  "email": "fatima.becker@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2024-06-07T17:00:00.000Z"
+ },
+ {
+  "id": "user_0008",
+  "firmId": "firm_harbor",
+  "name": "Amara Hussain",
+  "email": "amara.hussain@harborlane.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2024-08-11T17:00:00.000Z"
+ },
+ {
+  "id": "user_0009",
+  "firmId": "firm_harbor",
+  "name": "Yuki Hussain",
+  "email": "yuki.hussain@harborlane.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2024-06-01T17:00:00.000Z"
+ },
+ {
+  "id": "user_0010",
+  "firmId": "firm_harbor",
+  "name": "Idris Alvarez",
+  "email": "idris.alvarez@harborlane.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2024-05-25T17:00:00.000Z"
+ },
+ {
+  "id": "user_0011",
+  "firmId": "firm_harbor",
+  "name": "Samuel Okafor",
+  "email": "samuel.okafor@harborlane.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2024-04-25T17:00:00.000Z"
+ },
+ {
+  "id": "user_0012",
+  "firmId": "firm_harbor",
+  "name": "Tariq Moretti",
+  "email": "tariq.moretti@harborlane.example",
+  "role": "PARALEGAL",
+  "status": "INVITED",
+  "createdAt": "2026-11-24T15:00:00.000Z"
+ },
+ {
+  "id": "user_0013",
+  "firmId": "firm_harbor",
+  "name": "Grace Alvarez",
+  "email": "grace.alvarez@harborlane.example",
+  "role": "ATTORNEY",
+  "status": "ARCHIVED",
+  "createdAt": "2024-04-10T17:00:00.000Z"
+ },
+ {
+  "id": "user_0014",
+  "firmId": "firm_harbor",
+  "name": "Viktor Tanaka",
+  "email": "viktor.tanaka@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-11-03T10:34:44.618Z",
+  "matterIds": [
+   "matter_0001"
+  ]
+ },
+ {
+  "id": "user_0015",
+  "firmId": "firm_harbor",
+  "name": "Priya Okafor",
+  "email": "priya.okafor@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-06-06T03:08:36.813Z",
+  "matterIds": [
+   "matter_0002"
+  ]
+ },
+ {
+  "id": "user_0016",
+  "firmId": "firm_harbor",
+  "name": "Tariq Haddad",
+  "email": "tariq.haddad@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-03-04T10:29:27.863Z",
+  "matterIds": [
+   "matter_0003"
+  ]
+ },
+ {
+  "id": "user_0017",
+  "firmId": "firm_harbor",
+  "name": "Omar Siddiqui",
+  "email": "omar.siddiqui@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-09-08T00:26:09.227Z",
+  "matterIds": [
+   "matter_0006"
+  ]
+ },
+ {
+  "id": "user_0018",
+  "firmId": "firm_northgate",
+  "name": "Grace Duarte",
+  "email": "grace.duarte@northgate.example",
+  "role": "ADMIN",
+  "status": "ACTIVE",
+  "createdAt": "2025-05-14T17:00:00.000Z"
+ },
+ {
+  "id": "user_0019",
+  "firmId": "firm_northgate",
+  "name": "Maya Becker",
+  "email": "maya.becker@northgate.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2025-04-08T17:00:00.000Z"
+ },
+ {
+  "id": "user_0020",
+  "firmId": "firm_northgate",
+  "name": "Luis Farouk",
+  "email": "luis.farouk@northgate.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2025-04-08T17:00:00.000Z"
+ },
+ {
+  "id": "user_0021",
+  "firmId": "firm_northgate",
+  "name": "Paolo Petrova",
+  "email": "paolo.petrova@northgate.example",
+  "role": "ATTORNEY",
+  "status": "ACTIVE",
+  "createdAt": "2025-05-28T17:00:00.000Z"
+ },
+ {
+  "id": "user_0022",
+  "firmId": "firm_northgate",
+  "name": "Tariq Iyer",
+  "email": "tariq.iyer@northgate.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2025-07-26T17:00:00.000Z"
+ },
+ {
+  "id": "user_0023",
+  "firmId": "firm_northgate",
+  "name": "Ravi Reyes",
+  "email": "ravi.reyes@northgate.example",
+  "role": "PARALEGAL",
+  "status": "ACTIVE",
+  "createdAt": "2025-06-27T17:00:00.000Z"
+ },
+ {
+  "id": "user_0024",
+  "firmId": "firm_northgate",
+  "name": "Clara Ricci",
+  "email": "clara.ricci@northgate.example",
+  "role": "PARALEGAL",
+  "status": "INVITED",
+  "createdAt": "2026-11-24T15:00:00.000Z"
+ },
+ {
+  "id": "user_0025",
+  "firmId": "firm_northgate",
+  "name": "Omar Kowalski",
+  "email": "omar.kowalski@northgate.example",
+  "role": "ATTORNEY",
+  "status": "ARCHIVED",
+  "createdAt": "2025-02-19T17:00:00.000Z"
+ },
+ {
+  "id": "user_0026",
+  "firmId": "firm_northgate",
+  "name": "Hannah Novak",
+  "email": "hannah.novak@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-08-08T08:03:42.575Z",
+  "matterIds": [
+   "matter_0211"
+  ]
+ },
+ {
+  "id": "user_0027",
+  "firmId": "firm_northgate",
+  "name": "Ines Fontaine",
+  "email": "ines.fontaine@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-07-13T00:21:14.212Z",
+  "matterIds": [
+   "matter_0212"
+  ]
+ },
+ {
+  "id": "user_0028",
+  "firmId": "firm_northgate",
+  "name": "Hannah Kowalski",
+  "email": "hannah.kowalski@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-09-23T01:29:54.846Z",
+  "matterIds": [
+   "matter_0213"
+  ]
+ },
+ {
+  "id": "user_0029",
+  "firmId": "firm_northgate",
+  "name": "Andre Moretti",
+  "email": "andre.moretti@mail.example",
+  "role": "CLIENT",
+  "status": "ACTIVE",
+  "createdAt": "2026-04-21T04:03:15.363Z",
+  "matterIds": [
+   "matter_0214"
+  ]
+ }
+]
