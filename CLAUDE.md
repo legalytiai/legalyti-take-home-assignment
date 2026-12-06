@@ -3,7 +3,7 @@
 A starter app for a take-home challenge. Next.js 15 App Router, React 19, Tailwind v4 (CSS-first,
 no `tailwind.config`), TypeScript. Node 20 or later. There is no database and no API key.
 
-The candidate picks one brief in `challenges/` and builds it. Read that brief and `DESIGN.md`
+The candidate builds one, two or all three briefs in `challenges/`. Read the brief and `DESIGN.md`
 before you write code.
 
 ## How to run and check
@@ -20,7 +20,8 @@ before you write code.
 - Data: `src/lib/store.ts` reads `data/` and writes to `.data/`. Use it from server code only.
 - Sign-in: there is none. `data/users.json` has people with roles. How the app knows the current
   user is the candidate's decision. A reviewer must be able to try each role with no password.
-- AI: `src/lib/fake-ai.ts` returns prepared suggestions. The app must work with no API key.
+- AI: there is no model and no helper. `data/ai-editor/suggestions.json` has prepared suggestions.
+  How the app gets suggestions is the candidate's decision. The app must work with no API key.
 
 ## Hard rules
 

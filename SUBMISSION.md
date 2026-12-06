@@ -3,13 +3,14 @@
 This file is your written answer. We read it before we open your code. Keep it short and direct.
 Two pages are enough.
 
-## Challenge
+## Challenges
 
-Which challenge did you pick, and why?
+Which challenges did you build: one, two or all three? Why those?
 
 ## What you built
 
-List what a reviewer can do in the app. Say where to start: the page, and the user to act as.
+For each challenge, list what a reviewer can do in the app. Say where to start: the page, and how
+to see the app as each kind of person.
 
 ## What you added beyond the brief
 

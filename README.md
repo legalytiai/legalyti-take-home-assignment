@@ -2,8 +2,8 @@
 
 Thank you for your interest in Legalyti. We build software that law firms use to run their matters.
 
-In this challenge you pick **one** of three features and build it in this starter app. Each feature
-is one we plan to build ourselves, so the problems are real.
+This repository has three challenges. Build one, two or all three in this starter app. Each
+feature is one we plan to build ourselves, so the problems are real.
 
 ## The three challenges
 
@@ -13,12 +13,16 @@ is one we plan to build ourselves, so the problems are real.
 | 2. Firm onboarding | Set up a new law firm. Invite its staff with a role. Bring a client to their first sign-in. | [challenges/02-firm-onboarding/BRIEF.md](challenges/02-firm-onboarding/BRIEF.md) |
 | 3. Analytics and reports | Show a firm admin how the firm is doing. Let them build a custom report and download it. | [challenges/03-analytics-reports/BRIEF.md](challenges/03-analytics-reports/BRIEF.md) |
 
-Pick the one that shows your strengths. We do not rank the challenges.
+One challenge that you take far is a complete submission. Two or three show us more of how you
+work. We do not rank the challenges. Start with the one that shows your strengths.
+
+Each brief ends with ideas to build on. They are there to start your thinking. The best additions
+are the ones we did not think of.
 
 You can read the three briefs in your browser before you install anything:
 https://legalytiai.github.io/legalyti-take-home-assignment/
 
-That page is a read-only copy of the starter. You build your challenge on your own computer.
+That page is a read-only copy of the starter. You build on your own computer.
 
 ## Run the app
 
@@ -53,7 +57,6 @@ Other commands:
 | `src/components/ui/` | Base components: Button, Field, Input, Select, Card, Badge, Table, Dialog, Page. |
 | `src/components/shell/` | The side nav and the top bar. |
 | `src/lib/store.ts` | A small file store. It reads `data/` and writes to `.data/`. |
-| `src/lib/fake-ai.ts` | A fake AI for challenge 1. It returns prepared suggestions. |
 | `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, and one contract. |
 | `DESIGN.md` | The design rules. Use them as your default. |
 | `SUBMISSION.md` | Your written answer. Fill it in before you submit. |
@@ -63,11 +66,12 @@ Other commands:
 
 - **Use any tools you like.** That includes AI coding agents. We use them every day. You are
   responsible for every line you submit, and we will ask you to explain it.
-- **Start with the must-haves in your brief.** They are the minimum. A feature that works is better
-  than a larger feature that half works.
-- **Then make it yours.** You can add features, change the flow or solve the problem a different
-  way from the brief. We want to see your ideas and your sense of what the person who uses this
-  needs. The briefs leave things open on purpose.
+- **Start with the must-haves in a brief.** They are the minimum, and they are only the start. A
+  feature that works is better than a larger feature that half works.
+- **Then make it yours.** Add the features you think the product needs. Change the flow. Solve the
+  problem a different way from the brief. We want to see what you invent and your sense of what the
+  person who uses this needs. The briefs leave things open on purpose.
+- **Go as far as you want.** Take one challenge deep, or build two, or build all three.
 - **The reference images show the look, not the answer.** They show one or two screens. The steps
   between them, the empty states and the error states are your decisions.
 - **`DESIGN.md` and the writing rules in `CLAUDE.md` are the starting point.** Use them as the
@@ -97,7 +101,8 @@ Other commands:
    git checkout -b ai-editor
    ```
 
-3. **Build your challenge.** Commit as you go. We read the history.
+3. **Build.** Commit as you go. We read the history. If you build more than one challenge, keep
+   them in the same repository and the same pull request.
 
 4. **Fill in [SUBMISSION.md](SUBMISSION.md).** This is your written answer. We read it first.
 
@@ -127,7 +132,8 @@ There is no single correct answer. We look at these things together.
 1. **It works.** We run it and use it.
 2. **Your sense of the product.** Does it feel right for the person who uses it? Did you see what
    they need before they ask?
-3. **Your ideas.** What did you add, change or invent that we did not ask for?
+3. **Your ideas.** What did you add, change or invent that we did not ask for? How far did you take
+   it?
 4. **Your reasoning.** `SUBMISSION.md` tells us what you decided, what you chose and what you gave
    up for it.
 5. **Your care.** The details are finished: the words, the empty and error states, the tests for the

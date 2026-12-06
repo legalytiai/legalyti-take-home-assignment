@@ -61,13 +61,28 @@ you think it is better for the person who uses it.
 - How does the admin know that setup is complete?
 - Which permissions in `roles.json` do you check, and where?
 
-## Out of scope
+## Not required
+
+You do not need these. You can build them if you want to.
 
 - Real authentication and passwords.
 - Real email delivery to a real inbox.
 - Billing and payment.
 - The screens that come after onboarding. A simple first screen for each role is enough.
 - Importing data from another product.
+
+## Ideas to build on
+
+The must-haves are the start. These ideas are here to start your thinking. Build some of them, or
+build something better that is not on this list. We want to see what you think this feature needs.
+
+- Invite many people at once from a list or a file.
+- Show the admin what each role can and cannot do before they send an invite.
+- Give a new firm a sample matter, so the first screen is not empty.
+- Remind people who have not answered, and show the admin how setup is going.
+- Let a client go through their first steps in their own language.
+- Bring the firm's existing clients and matters in from a spreadsheet.
+- Show each new person the one thing they should do first.
 
 ## Reference images
 

@@ -23,9 +23,9 @@ const CHALLENGES = [
 ];
 
 const STEPS = [
-  "Read the three briefs and pick one challenge.",
+  "Read the three briefs. Build one, two or all three.",
   "Make your own private copy of the repository and run the app on your computer.",
-  "Build your challenge. Start with the must-haves, then add your own ideas.",
+  "Start with the must-haves. Then add the features you think the product needs.",
   "Fill in SUBMISSION.md. It is your written answer.",
   "Open a pull request in your own repository and send us the link.",
 ];
@@ -34,10 +34,10 @@ export default function HomePage() {
   return (
     <Page
       title="Legalyti take-home challenge"
-      subtitle="You pick one of three features and build it in this starter app."
+      subtitle="Three features that we plan to build. Build one, two or all three, and make them yours."
     >
       <section className="flex flex-col gap-3">
-        <h2 className="text-lg font-semibold">Pick one challenge</h2>
+        <h2 className="text-lg font-semibold">The three challenges</h2>
         <div className="grid gap-3 md:grid-cols-3">
           {CHALLENGES.map((challenge) => (
             <Card key={challenge.href} className="flex flex-col gap-3 p-4">
@@ -76,13 +76,8 @@ export default function HomePage() {
           <dt className="font-medium">Seed data</dt>
           <dd className="text-secondary">
             Two fictional law firms with a year of matters, leads, payments and deadlines, and one
-            contract with suggested edits. It is in data/. A small file store in src/lib/store.ts
+            contract with prepared AI suggestions. It is in data/. A small file store in src/lib/store.ts
             reads and writes it. There is no database and no sign-in.
-          </dd>
-          <dt className="font-medium">A fake AI</dt>
-          <dd className="text-secondary">
-            For the AI editor challenge, src/lib/fake-ai.ts returns prepared suggestions. You need
-            no API key.
           </dd>
           <dt className="font-medium">Design</dt>
           <dd className="text-secondary">

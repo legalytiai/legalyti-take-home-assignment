@@ -60,12 +60,27 @@ must not.
 - What is in the CSV file: the summary on screen, the rows behind it, or both?
 - Do you draw the charts yourself or add a chart library? Say why in `SUBMISSION.md`.
 
-## Out of scope
+## Not required
+
+You do not need these. You can build them if you want to.
 
 - PDF export, scheduled reports and reports by email.
 - Sharing a saved report with another person.
 - Data that changes live while the page is open.
 - A report that compares one firm with another.
+
+## Ideas to build on
+
+The must-haves are the start. These ideas are here to start your thinking. Build some of them, or
+build something better that is not on this list. We want to see what you think this feature needs.
+
+- Compare a period with the one before it.
+- Let the admin click a bar or a number and see the rows behind it.
+- Let the admin ask a question in plain words and get a report.
+- Find what changed and say it: "Failed payments doubled in October."
+- Show how much work each person has, and who has too much.
+- Set a goal for the firm and show progress toward it.
+- Export a report that is ready to share at a partner meeting.
 
 ## Reference images
 

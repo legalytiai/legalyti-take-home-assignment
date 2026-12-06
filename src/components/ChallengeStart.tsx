@@ -4,7 +4,7 @@ import { Page } from "@/components/ui/Page";
 
 /**
  * The placeholder shown on each challenge page: the seed data and the brief.
- * Replace the page that uses it when you start your challenge.
+ * Replace the page that uses it when you start this challenge.
  */
 export function ChallengeStart({
   title,

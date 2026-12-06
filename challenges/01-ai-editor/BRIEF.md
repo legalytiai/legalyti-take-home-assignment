@@ -19,8 +19,9 @@ These are the minimum. You can add more features, and you can solve the problem 
 you think it is better for the person who uses it.
 
 1. **Show the document.** Render the contract in `data/ai-editor/document.json` as a readable page.
-2. **Ask for suggestions.** A control asks the AI for edits. Use `suggestEdits()` in
-   `src/lib/fake-ai.ts`. Show that work is in progress while it runs.
+2. **Ask for suggestions.** The attorney asks the AI for edits and sees that work is in progress.
+   The starter has no AI model. `data/ai-editor/suggestions.json` has prepared suggestions. How your
+   editor gets its suggestions is your decision. The app must run with no API key.
 3. **Show each suggested edit inside the document.** The attorney sees which words go and which words
    come, at the place where they change.
 4. **Accept or reject each edit.** One edit at a time, and all at once. An accepted edit becomes part
@@ -57,12 +58,27 @@ The suggestions include difficult cases on purpose. Find them and decide what to
 - What does "restore" do to unsaved work and to edits that are not reviewed?
 - Does the history show who made each change: a person or the AI?
 
-## Out of scope
+## Not required
+
+You do not need these. You can build them if you want to.
 
 - Real `.docx` import or export. The document is the JSON file.
 - Rich text formatting (bold, tables, footnotes).
 - More than one person editing at the same time.
-- A real AI model. You can add one with your own key, but the app must work with no key.
+- A real AI model.
+
+## Ideas to build on
+
+The must-haves are the start. These ideas are here to start your thinking. Build some of them, or
+build something better that is not on this list. We want to see what you think this feature needs.
+
+- Let the attorney change a suggestion before they accept it.
+- Explain each edit: why the AI suggests it and what risk it removes.
+- Review with the keyboard only, for a long contract.
+- Check the contract against the firm's standard positions and flag the clauses that differ.
+- Compare any two versions, not only an old version with the current one.
+- Write a short summary of what changed, which the attorney can send to the client.
+- Use a real AI model. The app must still run with no key for a reviewer who has none.
 
 ## Reference images
 
