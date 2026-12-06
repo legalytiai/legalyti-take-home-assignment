@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BarChart3, FilePenLine, Home, Mail, UserPlus } from "lucide-react";
+import { BarChart3, FilePenLine, Home, UserPlus } from "lucide-react";
 import { cn } from "@/lib/cn";
 
 const GROUPS = [
@@ -16,7 +16,6 @@ const GROUPS = [
       { href: "/reports", label: "Reports", icon: BarChart3 },
     ],
   },
-  { title: "Tools", items: [{ href: "/outbox", label: "Email outbox", icon: Mail }] },
 ];
 
 export function SideNav() {

@@ -56,7 +56,6 @@ export default function HomePage() {
           </li>
           <li>Base components in src/components/ui and design rules in DESIGN.md.</li>
           <li>Fake data for two law firms in data/, and a small file store in src/lib/store.ts.</li>
-          <li>A fake email sender. Read what it sent at Email outbox.</li>
           <li>A fake AI for the AI editor challenge. You need no API key.</li>
         </ul>
       </Card>

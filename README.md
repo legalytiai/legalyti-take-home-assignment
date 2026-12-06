@@ -49,7 +49,6 @@ Other commands:
 | `src/components/shell/` | The side nav, the top bar and the user switcher. |
 | `src/lib/store.ts` | A small file store. It reads `data/` and writes to `.data/`. |
 | `src/lib/session.ts` | A fake sign-in. The user switcher in the top bar picks the current user. |
-| `src/lib/email.ts` | A fake email sender. Read what it sent at `/outbox`. |
 | `src/lib/fake-ai.ts` | A fake AI for challenge 1. It returns prepared suggestions. |
 | `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, and one contract. |
 | `DESIGN.md` | The design rules. Follow them. |

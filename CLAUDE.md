@@ -19,7 +19,6 @@ before you write code.
 - Base components: `src/components/ui/`. Use them before you write a new one.
 - Data: `src/lib/store.ts` reads `data/` and writes to `.data/`. Use it from server code only.
 - Current user: `src/lib/session.ts`. The user switcher in the top bar sets it. No passwords.
-- Email: `src/lib/email.ts` sends nothing. It saves each email, and `/outbox` shows them.
 - AI: `src/lib/fake-ai.ts` returns prepared suggestions. The app must work with no API key.
 
 ## Hard rules

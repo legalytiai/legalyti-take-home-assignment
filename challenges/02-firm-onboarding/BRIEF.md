@@ -24,8 +24,10 @@ Build the first-time flow for all three.
 
 1. **Create a firm.** A signed-out visitor creates a new firm and becomes its admin. Collect only
    what you need: for example the firm's name, its location and its practice areas.
-2. **Invite staff.** The admin invites people by email and gives each a role (admin, attorney or
-   paralegal). Use `sendEmail()` in `src/lib/email.ts`. The invite link appears at `/outbox`.
+2. **Invite staff.** The admin invites people by email address and gives each a role (admin,
+   attorney or paralegal). Each invite has a link. The starter has no email sender. How the link
+   reaches the invited person is your decision, and the app must still run with no email account
+   and no API key.
 3. **Accept a staff invite.** The invited person opens the link, confirms their details and reaches
    a first screen that fits their role.
 4. **Invite a client.** An admin or an attorney invites a client to one matter. The client opens the
@@ -52,6 +54,7 @@ is a new visitor. When your flow creates a user, make that user the current user
 ## Decisions that are yours
 
 - How many steps does the admin's setup have, and which of them can the admin skip?
+- How does the invite link reach the person, in an app that sends no real email?
 - What is in an invite: how does the link identify it, when does it expire, can it be used twice?
 - What happens when the admin invites an email that is already a user, or is already invited?
 - What happens when a person opens an invite for a different firm than the one they are in?
@@ -61,7 +64,8 @@ is a new visitor. When your flow creates a user, make that user the current user
 
 ## Out of scope
 
-- Real authentication, passwords and email delivery.
+- Real authentication and passwords.
+- Real email delivery to a real inbox.
 - Billing and payment.
 - The screens that come after onboarding. A simple first screen for each role is enough.
 - Importing data from another product.

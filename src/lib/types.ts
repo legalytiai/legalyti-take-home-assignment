@@ -77,14 +77,6 @@ export type RoleDefinition = {
   permissions: string[];
 };
 
-export type OutboxEmail = {
-  id: string;
-  to: string;
-  subject: string;
-  body: string;
-  sentAt: string;
-};
-
 // AI editor
 
 export type DocParagraph = {
