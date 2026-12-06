@@ -22,6 +22,9 @@ Build the first-time flow for all three.
 
 ## Must-haves
 
+These are the minimum. You can add more features, and you can solve the problem a different way if
+you think it is better for the person who uses it.
+
 1. **Create a firm.** A signed-out visitor creates a new firm and becomes its admin. Collect only
    what you need: for example the firm's name, its location and its practice areas.
 2. **Invite staff.** The admin invites people by email address and gives each a role (admin,

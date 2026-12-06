@@ -27,14 +27,15 @@ before you write code.
 - **No secrets.** Do not add a `.env` file to git. Do not make a feature that needs a key to run.
 - **A firm's data is private to that firm.** A user must never see another firm's data. Check this
   on the server, not only in the interface.
-- **Add a dependency only when you need it.** Write the reason in `NOTES.md`.
+- **When you add a dependency or a tool,** write the reason and the trade-offs in `SUBMISSION.md`.
 
 ## Working principles
 
 1. **Think before you code.** State your assumptions. If a brief can mean two things, pick one and
-   write the choice in `NOTES.md`. If a simpler way exists, use it.
-2. **Simplicity first.** Write the minimum code that solves the problem. No features that the brief
-   does not ask for. No abstraction for code that is used one time. No options that nobody asked for.
+   write the choice in `SUBMISSION.md`. If a simpler way exists, use it.
+2. **Simplicity first, in the code.** A new feature that helps the person who uses the product is
+   welcome. Build each feature with the minimum code that solves it. No abstraction for code that is
+   used one time. No options that nobody asked for.
 3. **Surgical changes.** Touch only what the task needs. Match the style of the code around you.
 4. **Work toward a goal you can check.** For logic, write a test that fails, then make it pass. For
    an interface, open it in the browser and use it.

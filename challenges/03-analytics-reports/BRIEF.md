@@ -16,6 +16,9 @@ a partner meeting. They are not a data analyst. They want an answer, then the nu
 
 ## Must-haves
 
+These are the minimum. You can add more features, and you can solve the problem a different way if
+you think it is better for the person who uses it.
+
 1. **Three ready-made reports.** Choose the three that help an admin most. For example: new matters
    and their outcomes, money collected and money outstanding, deadlines met and missed, leads and
    how many became matters. Each report has a chart and a table.
@@ -55,7 +58,7 @@ must not.
 - How do you handle a period with no data, and a grouping with a very large number of groups?
 - Where is the report computed: on the server or in the browser? Why?
 - What is in the CSV file: the summary on screen, the rows behind it, or both?
-- Do you draw the charts yourself or add a chart library? Say why in `NOTES.md`.
+- Do you draw the charts yourself or add a chart library? Say why in `SUBMISSION.md`.
 
 ## Out of scope
 

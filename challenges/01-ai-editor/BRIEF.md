@@ -15,6 +15,9 @@ quickly, and never lose work.
 
 ## Must-haves
 
+These are the minimum. You can add more features, and you can solve the problem a different way if
+you think it is better for the person who uses it.
+
 1. **Show the document.** Render the contract in `data/ai-editor/document.json` as a readable page.
 2. **Ask for suggestions.** A control asks the AI for edits. Use `suggestEdits()` in
    `src/lib/fake-ai.ts`. Show that work is in progress while it runs.

@@ -51,51 +51,84 @@ Other commands:
 | `src/lib/session.ts` | A fake sign-in. The user switcher in the top bar picks the current user. |
 | `src/lib/fake-ai.ts` | A fake AI for challenge 1. It returns prepared suggestions. |
 | `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, and one contract. |
-| `DESIGN.md` | The design rules. Follow them. |
+| `DESIGN.md` | The design rules. Use them as your default. |
+| `SUBMISSION.md` | Your written answer. Fill it in before you submit. |
 | `CLAUDE.md` | The rules for an AI coding agent in this repo. They apply to you too. |
 
 ## The rules
 
 - **Use any tools you like.** That includes AI coding agents. We use them every day. You are
   responsible for every line you submit, and we will ask you to explain it.
-- **Build the must-haves in your brief first.** Stop there if you are out of time. A small feature
-  that works is better than a large feature that half works.
-- **Then show us your ideas.** We want to see how you think about the product. If you see a better
-  way to solve the problem than the brief describes, build it and tell us why in `NOTES.md`.
+- **Start with the must-haves in your brief.** They are the minimum. A feature that works is better
+  than a larger feature that half works.
+- **Then make it yours.** You can add features, change the flow or solve the problem a different
+  way from the brief. We want to see your ideas and your sense of what the person who uses this
+  needs. The briefs leave things open on purpose.
 - **The reference images show the look, not the answer.** They show one or two screens. The steps
   between them, the empty states and the error states are your decisions.
-- **Follow `DESIGN.md` and the writing rules in `CLAUDE.md`.** We grade this.
-- **You can add a dependency** when you need one. Say why in `NOTES.md`.
-- **You can change anything in the starter**, except the files in `data/`. Other candidates use the
-  same seed data, and that lets us compare results fairly.
+- **`DESIGN.md` and the writing rules in `CLAUDE.md` are the starting point.** Use them as the
+  default. If you go a different way, tell us why.
+- **The tech stack is your choice.** The starter uses Next.js, React and Tailwind. You can add
+  libraries and tools, or replace parts of the starter. Tell us what you chose and why.
+- **Do not change the files in `data/`.** Every candidate uses the same seed data, and that lets us
+  compare results fairly.
 - **The app must run with `npm install` and `npm run dev`** on a clean copy, with no API key.
 
 ## How to submit
 
-1. Click **Use this template** on GitHub and create a **private** repository in your own account.
-   Do not fork this repository, because a fork is public.
-2. Create a branch for your work.
-3. Fill in [NOTES.md](NOTES.md).
-4. Open a pull request from your branch into `main` **in your own repository**.
-5. Add the GitHub user named in your invitation email as a collaborator.
-6. Reply to your invitation email with the link to the pull request.
+1. **Make your own private copy.** Click **Use this template** on GitHub, then **Create a new
+   repository**. Put it in your own account and set it to **Private**. Do not fork this repository,
+   because a fork is public.
+
+   Example name: `legalyti-take-home-maya-okafor`
+
+2. **Clone your copy and create a branch.**
+
+   ```bash
+   git clone git@github.com:your-username/legalyti-take-home-maya-okafor.git
+   cd legalyti-take-home-maya-okafor
+   git checkout -b ai-editor
+   ```
+
+3. **Build your challenge.** Commit as you go. We read the history.
+
+4. **Fill in [SUBMISSION.md](SUBMISSION.md).** This is your written answer. We read it first.
+
+5. **Push your branch and open a pull request into `main` in your own repository.**
+
+   ```bash
+   git push -u origin ai-editor
+   ```
+
+   Example title: `AI editor: review suggested edits and version history`
+
+   Do not merge the pull request. We review it open.
+
+6. **Give us access.** In your repository, open **Settings**, then **Collaborators**, then **Add
+   people**. Add the GitHub user named in your invitation email.
+
+7. **Send us the link.** Reply to your invitation email with the link to the pull request.
+
+   Example: `https://github.com/your-username/legalyti-take-home-maya-okafor/pull/1`
 
 The deadline is the date in your invitation email. Tell us early if you need more time.
 
 ## What we look at
 
-1. **It works.** We run it and use it as the brief describes.
-2. **Your decisions.** Each brief leaves decisions open. We read `NOTES.md` to learn what you
-   decided and why.
-3. **Your ideas.** Something you added or changed because it makes the feature better for the
-   person who uses it.
-4. **The rules of the repo.** The interface follows `DESIGN.md`. The words follow the writing rules.
-5. **Tests.** They show that the difficult parts work.
-6. **A clear, small change.** The code is easy to read and does only what the feature needs.
+There is no single correct answer. We look at these things together.
+
+1. **It works.** We run it and use it.
+2. **Your sense of the product.** Does it feel right for the person who uses it? Did you see what
+   they need before they ask?
+3. **Your ideas.** What did you add, change or invent that we did not ask for?
+4. **Your reasoning.** `SUBMISSION.md` tells us what you decided, what you chose and what you gave
+   up for it.
+5. **Your care.** The details are finished: the words, the empty and error states, the tests for the
+   difficult parts.
 
 After you submit, we invite some candidates to a call. On the call you show us your work, explain
 your code and make one small change with us.
 
 ## Questions
 
-Reply to your invitation email. A question does not count against you.
+Email jd@legalyti.ai, or reply to your invitation email. A question does not count against you.
