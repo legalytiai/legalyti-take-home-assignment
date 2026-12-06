@@ -29,7 +29,7 @@ export function SideNav() {
     >
       <Link href="/" className="flex items-center gap-2 px-2">
         <Image src={asset("/logo_mark.svg")} alt="" width={24} height={24} />
-        <span className="text-lg font-semibold">Legalyti</span>
+        <span className="text-lg font-semibold">Legalyti Challenge</span>
       </Link>
 
       {GROUPS.map((group) => (
