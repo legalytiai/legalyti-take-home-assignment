@@ -48,7 +48,31 @@ What did you cut? What is unfinished or known to be wrong?
 
 If you had more time, what would you do first?
 
-## Tools
+## How you used AI
 
-Which tools did you use, including AI coding agents? Give one example where the agent was wrong and
-what you did about it.
+We use AI coding agents every day, and we want to see how you use them.
+
+| Task | Tool and model | Why that model |
+|---|---|---|
+| | | |
+
+Then answer in a few sentences:
+
+- Did you use one model for everything, or different models for different tasks? Why?
+- What did you do to keep the cost and the token use down?
+- What did you do yourself, with no AI, and why?
+- Give one example where the AI was wrong. How did you find it, and what did you do?
+
+## Quality
+
+Tell us how you know that your work is correct.
+
+| Check | What you set up | How to run it | Result |
+|---|---|---|---|
+| Tests | | | |
+| Test coverage | | | |
+| Linting and formatting | | | |
+| Type check | | | |
+| Continuous integration | | | |
+
+Leave a row empty if you did not do it. Then say which parts have no tests, and why.

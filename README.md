@@ -83,6 +83,9 @@ Other commands:
 - **The starter has no sign-in.** The seed data has people with roles in two firms. How your feature
   knows who is using it is your decision. We must be able to try each kind of person without a
   password or an outside account.
+- **Quality tooling is yours to add.** The starter has a type check, one sample test and a workflow
+  that runs them on each pull request. It has no linting, no formatting and no test coverage report.
+  Add what you think a real project needs.
 - **The app must run with `npm install` and `npm run dev`** on a clean copy, with no API key.
 
 ## How to submit
@@ -136,8 +139,12 @@ There is no single correct answer. We look at these things together.
    it?
 4. **Your reasoning.** `SUBMISSION.md` tells us what you decided, what you chose and what you gave
    up for it.
-5. **Your care.** The details are finished: the words, the empty and error states, the tests for the
-   difficult parts.
+5. **Your care.** The details are finished: the words, the empty states and the error states.
+6. **Your engineering habits.** Tests and how much of the code they cover, linting, formatting, and
+   checks that run on every pull request. These earn extra points.
+7. **How you use AI.** Which models you used for which tasks, and how you kept the cost and the
+   token use down. A person who picks the right model for each task does better here than a person
+   who uses the largest model for everything.
 
 After you submit, we invite some candidates to a call. On the call you show us your work, explain
 your code and make one small change with us.
