@@ -1,0 +1,26 @@
+[
+  {
+    "role": "ADMIN",
+    "label": "Admin",
+    "description": "Runs the firm's account. Invites and removes people and changes firm settings.",
+    "permissions": ["firm:manage", "staff:invite", "staff:remove", "client:invite", "matter:read", "matter:write", "report:read"]
+  },
+  {
+    "role": "ATTORNEY",
+    "label": "Attorney",
+    "description": "Does the legal work on matters and invites clients to them.",
+    "permissions": ["client:invite", "matter:read", "matter:write"]
+  },
+  {
+    "role": "PARALEGAL",
+    "label": "Paralegal",
+    "description": "Prepares documents and keeps matters up to date.",
+    "permissions": ["matter:read", "matter:write"]
+  },
+  {
+    "role": "CLIENT",
+    "label": "Client",
+    "description": "A person the firm represents. Sees their own matters only.",
+    "permissions": ["own-matter:read"]
+  }
+]

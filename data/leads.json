@@ -1,0 +1,6002 @@
+[
+ {
+  "id": "lead_0395",
+  "firmId": "firm_northgate",
+  "name": "Yuki Osei",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2025-11-06T01:32:20.610Z",
+  "matterId": "matter_0265"
+ },
+ {
+  "id": "lead_0427",
+  "firmId": "firm_northgate",
+  "name": "Maya Rahman",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2025-11-25T18:40:46.151Z",
+  "matterId": "matter_0297"
+ },
+ {
+  "id": "lead_0433",
+  "firmId": "firm_northgate",
+  "name": "Jonah Reyes",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2025-11-26T08:11:49.778Z",
+  "matterId": "matter_0303"
+ },
+ {
+  "id": "lead_0118",
+  "firmId": "firm_harbor",
+  "name": "Amara Rahman",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2025-11-29T02:17:56.456Z",
+  "matterId": "matter_0118"
+ },
+ {
+  "id": "lead_0396",
+  "firmId": "firm_northgate",
+  "name": "Dev Whitfield",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2025-11-30T12:55:03.364Z",
+  "matterId": "matter_0266"
+ },
+ {
+  "id": "lead_0554",
+  "firmId": "firm_northgate",
+  "name": "Jonah Chen",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2025-12-02T00:45:56.387Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0465",
+  "firmId": "firm_northgate",
+  "name": "Ines Petrova",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2025-12-04T02:01:31.920Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0119",
+  "firmId": "firm_harbor",
+  "name": "Noor Farouk",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2025-12-04T02:07:12.970Z",
+  "matterId": "matter_0119"
+ },
+ {
+  "id": "lead_0526",
+  "firmId": "firm_northgate",
+  "name": "Kenji Duarte",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2025-12-04T15:29:14.914Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0479",
+  "firmId": "firm_northgate",
+  "name": "Mei Iyer",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2025-12-05T07:55:49.627Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0393",
+  "firmId": "firm_northgate",
+  "name": "Luis Reyes",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2025-12-05T09:54:54.187Z",
+  "matterId": "matter_0263"
+ },
+ {
+  "id": "lead_0410",
+  "firmId": "firm_northgate",
+  "name": "Clara Fontaine",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2025-12-06T19:51:33.029Z",
+  "matterId": "matter_0280"
+ },
+ {
+  "id": "lead_0507",
+  "firmId": "firm_northgate",
+  "name": "Samuel Qureshi",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2025-12-07T08:22:57.268Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0124",
+  "firmId": "firm_harbor",
+  "name": "Jonah Bello",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2025-12-08T08:02:20.423Z",
+  "matterId": "matter_0124"
+ },
+ {
+  "id": "lead_0100",
+  "firmId": "firm_harbor",
+  "name": "Marta Kapoor",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2025-12-08T18:59:19.054Z",
+  "matterId": "matter_0100"
+ },
+ {
+  "id": "lead_0275",
+  "firmId": "firm_harbor",
+  "name": "Grace Siddiqui",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2025-12-09T22:47:00.669Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0064",
+  "firmId": "firm_harbor",
+  "name": "Marta Duarte",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2025-12-10T18:57:17.339Z",
+  "matterId": "matter_0064"
+ },
+ {
+  "id": "lead_0544",
+  "firmId": "firm_northgate",
+  "name": "Noor Iyer",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2025-12-11T03:06:19.882Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0424",
+  "firmId": "firm_northgate",
+  "name": "Clara Tanaka",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2025-12-13T09:36:21.378Z",
+  "matterId": "matter_0294"
+ },
+ {
+  "id": "lead_0464",
+  "firmId": "firm_northgate",
+  "name": "Yuki Mensah",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "CONTACTED",
+  "createdAt": "2025-12-13T22:02:00.639Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0411",
+  "firmId": "firm_northgate",
+  "name": "Mateo Novak",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2025-12-14T01:16:32.563Z",
+  "matterId": "matter_0281"
+ },
+ {
+  "id": "lead_0571",
+  "firmId": "firm_northgate",
+  "name": "Hannah Shah",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2025-12-15T00:20:36.653Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0536",
+  "firmId": "firm_northgate",
+  "name": "Tariq Hussain",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2025-12-17T18:26:07.934Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0383",
+  "firmId": "firm_northgate",
+  "name": "Jonah Baptiste",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2025-12-17T18:49:52.541Z",
+  "matterId": "matter_0253"
+ },
+ {
+  "id": "lead_0079",
+  "firmId": "firm_harbor",
+  "name": "Maya Osei",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2025-12-17T22:37:36.244Z",
+  "matterId": "matter_0079"
+ },
+ {
+  "id": "lead_0149",
+  "firmId": "firm_harbor",
+  "name": "Clara Rahman",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2025-12-18T11:59:54.336Z",
+  "matterId": "matter_0149"
+ },
+ {
+  "id": "lead_0380",
+  "firmId": "firm_northgate",
+  "name": "Zainab Hussain",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2025-12-18T16:04:05.227Z",
+  "matterId": "matter_0250"
+ },
+ {
+  "id": "lead_0348",
+  "firmId": "firm_northgate",
+  "name": "Kenji Reyes",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2025-12-20T20:15:16.585Z",
+  "matterId": "matter_0218"
+ },
+ {
+  "id": "lead_0015",
+  "firmId": "firm_harbor",
+  "name": "Idris Kapoor",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2025-12-20T21:18:35.379Z",
+  "matterId": "matter_0015"
+ },
+ {
+  "id": "lead_0469",
+  "firmId": "firm_northgate",
+  "name": "Leila Tanaka",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2025-12-20T21:51:38.233Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0153",
+  "firmId": "firm_harbor",
+  "name": "Marta Shah",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2025-12-21T18:57:14.481Z",
+  "matterId": "matter_0153"
+ },
+ {
+  "id": "lead_0263",
+  "firmId": "firm_harbor",
+  "name": "Noor Qureshi",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2025-12-22T22:06:43.740Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0053",
+  "firmId": "firm_harbor",
+  "name": "Maya Sato",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2025-12-23T04:30:09.208Z",
+  "matterId": "matter_0053"
+ },
+ {
+  "id": "lead_0421",
+  "firmId": "firm_northgate",
+  "name": "Tariq Kowalski",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2025-12-24T00:00:44.216Z",
+  "matterId": "matter_0291"
+ },
+ {
+  "id": "lead_0568",
+  "firmId": "firm_northgate",
+  "name": "Daniel Siddiqui",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2025-12-26T06:16:13.214Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0183",
+  "firmId": "firm_harbor",
+  "name": "Tariq Duarte",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2025-12-28T02:05:15.050Z",
+  "matterId": "matter_0183"
+ },
+ {
+  "id": "lead_0563",
+  "firmId": "firm_northgate",
+  "name": "Grace Bello",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2025-12-28T10:01:13.591Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0066",
+  "firmId": "firm_harbor",
+  "name": "Grace Fontaine",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2025-12-29T13:14:00.490Z",
+  "matterId": "matter_0066"
+ },
+ {
+  "id": "lead_0369",
+  "firmId": "firm_northgate",
+  "name": "Dev Mensah",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2025-12-29T16:30:54.406Z",
+  "matterId": "matter_0239"
+ },
+ {
+  "id": "lead_0352",
+  "firmId": "firm_northgate",
+  "name": "Fatima Abrams",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2025-12-29T20:19:41.759Z",
+  "matterId": "matter_0222"
+ },
+ {
+  "id": "lead_0188",
+  "firmId": "firm_harbor",
+  "name": "Maya Reyes",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-01-02T12:28:53.904Z",
+  "matterId": "matter_0188"
+ },
+ {
+  "id": "lead_0499",
+  "firmId": "firm_northgate",
+  "name": "Yuki Duarte",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-01-02T18:17:41.682Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0377",
+  "firmId": "firm_northgate",
+  "name": "Paolo Okafor",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-01-03T03:24:19.274Z",
+  "matterId": "matter_0247"
+ },
+ {
+  "id": "lead_0453",
+  "firmId": "firm_northgate",
+  "name": "Noor Tanaka",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-01-03T07:37:14.720Z",
+  "matterId": "matter_0323"
+ },
+ {
+  "id": "lead_0413",
+  "firmId": "firm_northgate",
+  "name": "Mateo Farouk",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-01-07T05:24:52.313Z",
+  "matterId": "matter_0283"
+ },
+ {
+  "id": "lead_0588",
+  "firmId": "firm_northgate",
+  "name": "Noor Novak",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-01-08T20:31:46.512Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0489",
+  "firmId": "firm_northgate",
+  "name": "Sofia Bello",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-01-09T16:54:21.524Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0505",
+  "firmId": "firm_northgate",
+  "name": "Paolo Abrams",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-01-10T09:05:11.430Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0382",
+  "firmId": "firm_northgate",
+  "name": "Mei Tanaka",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-01-13T02:39:42.254Z",
+  "matterId": "matter_0252"
+ },
+ {
+  "id": "lead_0510",
+  "firmId": "firm_northgate",
+  "name": "Marta Rahman",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-01-13T13:12:05.343Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0587",
+  "firmId": "firm_northgate",
+  "name": "Mateo Farouk",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-01-14T22:26:12.395Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0374",
+  "firmId": "firm_northgate",
+  "name": "Elena Petrova",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-01-16T10:17:33.031Z",
+  "matterId": "matter_0244"
+ },
+ {
+  "id": "lead_0054",
+  "firmId": "firm_harbor",
+  "name": "Grace Petrova",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-01-17T11:04:36.239Z",
+  "matterId": "matter_0054"
+ },
+ {
+  "id": "lead_0078",
+  "firmId": "firm_harbor",
+  "name": "Tariq Lindqvist",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-01-17T13:56:41.693Z",
+  "matterId": "matter_0078"
+ },
+ {
+  "id": "lead_0562",
+  "firmId": "firm_northgate",
+  "name": "Fatima Lindqvist",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "CONTACTED",
+  "createdAt": "2026-01-18T14:59:19.721Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0456",
+  "firmId": "firm_northgate",
+  "name": "Maya Baptiste",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-01-18T16:15:41.349Z",
+  "matterId": "matter_0326"
+ },
+ {
+  "id": "lead_0590",
+  "firmId": "firm_northgate",
+  "name": "Andre Becker",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-01-21T01:40:24.145Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0069",
+  "firmId": "firm_harbor",
+  "name": "Priya Whitfield",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-01-22T16:50:47.795Z",
+  "matterId": "matter_0069"
+ },
+ {
+  "id": "lead_0229",
+  "firmId": "firm_harbor",
+  "name": "Elena Okafor",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-01-23T07:17:02.389Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0030",
+  "firmId": "firm_harbor",
+  "name": "Idris Farouk",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-01-23T10:42:41.295Z",
+  "matterId": "matter_0030"
+ },
+ {
+  "id": "lead_0500",
+  "firmId": "firm_northgate",
+  "name": "Grace Farouk",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-01-23T21:32:23.523Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0502",
+  "firmId": "firm_northgate",
+  "name": "Noor Hussain",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-01-25T01:34:51.240Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0128",
+  "firmId": "firm_harbor",
+  "name": "Mateo Mensah",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-01-25T11:04:07.783Z",
+  "matterId": "matter_0128"
+ },
+ {
+  "id": "lead_0511",
+  "firmId": "firm_northgate",
+  "name": "Clara Abrams",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "CONTACTED",
+  "createdAt": "2026-01-25T20:49:27.811Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0251",
+  "firmId": "firm_harbor",
+  "name": "Mei Moretti",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-01-26T02:07:54.110Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0575",
+  "firmId": "firm_northgate",
+  "name": "Omar Abrams",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-01-27T07:51:57.445Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0097",
+  "firmId": "firm_harbor",
+  "name": "Dev Tanaka",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-01-28T03:09:44.295Z",
+  "matterId": "matter_0097"
+ },
+ {
+  "id": "lead_0561",
+  "firmId": "firm_northgate",
+  "name": "Priya Moretti",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2026-01-28T06:54:53.771Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0546",
+  "firmId": "firm_northgate",
+  "name": "Mateo Kowalski",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-01-31T05:57:55.953Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0230",
+  "firmId": "firm_harbor",
+  "name": "Omar Qureshi",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-01-31T08:27:03.192Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0384",
+  "firmId": "firm_northgate",
+  "name": "Tariq Chen",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-02-02T00:53:30.023Z",
+  "matterId": "matter_0254"
+ },
+ {
+  "id": "lead_0077",
+  "firmId": "firm_harbor",
+  "name": "Marta Siddiqui",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-02-02T16:45:04.685Z",
+  "matterId": "matter_0077"
+ },
+ {
+  "id": "lead_0190",
+  "firmId": "firm_harbor",
+  "name": "Dev Duarte",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-02-03T05:26:26.427Z",
+  "matterId": "matter_0190"
+ },
+ {
+  "id": "lead_0248",
+  "firmId": "firm_harbor",
+  "name": "Idris Shah",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-02-04T03:18:27.444Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0021",
+  "firmId": "firm_harbor",
+  "name": "Yuki Whitfield",
+  "source": "Phone",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-02-05T05:32:25.216Z",
+  "matterId": "matter_0021"
+ },
+ {
+  "id": "lead_0177",
+  "firmId": "firm_harbor",
+  "name": "Zainab Hussain",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-02-05T15:02:37.758Z",
+  "matterId": "matter_0177"
+ },
+ {
+  "id": "lead_0581",
+  "firmId": "firm_northgate",
+  "name": "Mateo Sato",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "CONTACTED",
+  "createdAt": "2026-02-06T02:12:13.116Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0509",
+  "firmId": "firm_northgate",
+  "name": "Maya Moretti",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-02-06T11:06:23.834Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0365",
+  "firmId": "firm_northgate",
+  "name": "Amara Novak",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-02-06T12:52:40.962Z",
+  "matterId": "matter_0235"
+ },
+ {
+  "id": "lead_0104",
+  "firmId": "firm_harbor",
+  "name": "Dev Novak",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-02-08T05:52:01.540Z",
+  "matterId": "matter_0104"
+ },
+ {
+  "id": "lead_0162",
+  "firmId": "firm_harbor",
+  "name": "Clara Tanaka",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-02-08T12:25:36.875Z",
+  "matterId": "matter_0162"
+ },
+ {
+  "id": "lead_0330",
+  "firmId": "firm_harbor",
+  "name": "Marta Novak",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-02-09T04:17:41.885Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0436",
+  "firmId": "firm_northgate",
+  "name": "Elena Hussain",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-02-10T16:48:23.250Z",
+  "matterId": "matter_0306"
+ },
+ {
+  "id": "lead_0593",
+  "firmId": "firm_northgate",
+  "name": "Marta Iyer",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-02-11T16:51:35.179Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0515",
+  "firmId": "firm_northgate",
+  "name": "Paolo Novak",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-02-11T20:11:36.943Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0050",
+  "firmId": "firm_harbor",
+  "name": "Viktor Whitfield",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-02-12T09:24:18.875Z",
+  "matterId": "matter_0050"
+ },
+ {
+  "id": "lead_0147",
+  "firmId": "firm_harbor",
+  "name": "Dev Kapoor",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-02-12T17:00:05.820Z",
+  "matterId": "matter_0147"
+ },
+ {
+  "id": "lead_0532",
+  "firmId": "firm_northgate",
+  "name": "Mateo Hussain",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-02-13T09:48:56.486Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0004",
+  "firmId": "firm_harbor",
+  "name": "Daniel Qureshi",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-02-13T13:30:10.258Z",
+  "matterId": "matter_0004"
+ },
+ {
+  "id": "lead_0254",
+  "firmId": "firm_harbor",
+  "name": "Marta Shah",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-02-16T01:46:15.309Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0407",
+  "firmId": "firm_northgate",
+  "name": "Ines Mensah",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-02-16T06:27:38.947Z",
+  "matterId": "matter_0277"
+ },
+ {
+  "id": "lead_0003",
+  "firmId": "firm_harbor",
+  "name": "Tariq Haddad",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-02-16T10:29:27.863Z",
+  "matterId": "matter_0003"
+ },
+ {
+  "id": "lead_0564",
+  "firmId": "firm_northgate",
+  "name": "Omar Duarte",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-02-16T16:48:17.960Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0414",
+  "firmId": "firm_northgate",
+  "name": "Fatima Iyer",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-02-17T03:31:57.734Z",
+  "matterId": "matter_0284"
+ },
+ {
+  "id": "lead_0485",
+  "firmId": "firm_northgate",
+  "name": "Sofia Lindqvist",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-02-17T09:13:50.966Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0415",
+  "firmId": "firm_northgate",
+  "name": "Samuel Osei",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-02-18T14:05:43.093Z",
+  "matterId": "matter_0285"
+ },
+ {
+  "id": "lead_0470",
+  "firmId": "firm_northgate",
+  "name": "Mei Tanaka",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2026-02-19T16:04:02.150Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0074",
+  "firmId": "firm_harbor",
+  "name": "Leila Iyer",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-02-21T21:18:56.473Z",
+  "matterId": "matter_0074"
+ },
+ {
+  "id": "lead_0430",
+  "firmId": "firm_northgate",
+  "name": "Daniel Moretti",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-02-23T05:29:51.265Z",
+  "matterId": "matter_0300"
+ },
+ {
+  "id": "lead_0211",
+  "firmId": "firm_harbor",
+  "name": "Daniel Farouk",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-02-23T07:06:34.539Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0316",
+  "firmId": "firm_harbor",
+  "name": "Mei Bello",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-02-23T14:47:56.889Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0107",
+  "firmId": "firm_harbor",
+  "name": "Dev Mensah",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-02-23T18:37:29.598Z",
+  "matterId": "matter_0107"
+ },
+ {
+  "id": "lead_0336",
+  "firmId": "firm_harbor",
+  "name": "Idris Bello",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-02-25T02:57:19.278Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0293",
+  "firmId": "firm_harbor",
+  "name": "Priya Kapoor",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-02-25T04:46:00.811Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0519",
+  "firmId": "firm_northgate",
+  "name": "Luis Petrova",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-02-25T11:11:17.878Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0067",
+  "firmId": "firm_harbor",
+  "name": "Omar Moretti",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-02-25T14:40:15.659Z",
+  "matterId": "matter_0067"
+ },
+ {
+  "id": "lead_0549",
+  "firmId": "firm_northgate",
+  "name": "Elena Kapoor",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-02-26T19:42:29.485Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0397",
+  "firmId": "firm_northgate",
+  "name": "Idris Becker",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-02-27T03:01:46.326Z",
+  "matterId": "matter_0267"
+ },
+ {
+  "id": "lead_0166",
+  "firmId": "firm_harbor",
+  "name": "Samuel Qureshi",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-02-28T08:23:20.623Z",
+  "matterId": "matter_0166"
+ },
+ {
+  "id": "lead_0442",
+  "firmId": "firm_northgate",
+  "name": "Hannah Reyes",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-03-02T17:41:58.594Z",
+  "matterId": "matter_0312"
+ },
+ {
+  "id": "lead_0062",
+  "firmId": "firm_harbor",
+  "name": "Hannah Chen",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-03-04T19:40:35.826Z",
+  "matterId": "matter_0062"
+ },
+ {
+  "id": "lead_0155",
+  "firmId": "firm_harbor",
+  "name": "Elena Novak",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-06T14:35:17.153Z",
+  "matterId": "matter_0155"
+ },
+ {
+  "id": "lead_0045",
+  "firmId": "firm_harbor",
+  "name": "Grace Haddad",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-03-07T00:46:42.931Z",
+  "matterId": "matter_0045"
+ },
+ {
+  "id": "lead_0353",
+  "firmId": "firm_northgate",
+  "name": "Viktor Alvarez",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-03-07T09:26:49.530Z",
+  "matterId": "matter_0223"
+ },
+ {
+  "id": "lead_0297",
+  "firmId": "firm_harbor",
+  "name": "Samuel Fontaine",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-03-08T09:37:44.621Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0455",
+  "firmId": "firm_northgate",
+  "name": "Ravi Mensah",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-03-08T20:42:52.368Z",
+  "matterId": "matter_0325"
+ },
+ {
+  "id": "lead_0529",
+  "firmId": "firm_northgate",
+  "name": "Ines Abrams",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-03-09T20:58:09.518Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0448",
+  "firmId": "firm_northgate",
+  "name": "Grace Abrams",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-03-10T07:33:54.301Z",
+  "matterId": "matter_0318"
+ },
+ {
+  "id": "lead_0046",
+  "firmId": "firm_harbor",
+  "name": "Paolo Shah",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-10T18:54:16.823Z",
+  "matterId": "matter_0046"
+ },
+ {
+  "id": "lead_0296",
+  "firmId": "firm_harbor",
+  "name": "Ravi Kowalski",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-03-10T21:14:13.610Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0132",
+  "firmId": "firm_harbor",
+  "name": "Dev Osei",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-03-11T01:46:17.225Z",
+  "matterId": "matter_0132"
+ },
+ {
+  "id": "lead_0280",
+  "firmId": "firm_harbor",
+  "name": "Noor Novak",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-03-11T08:29:46.208Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0550",
+  "firmId": "firm_northgate",
+  "name": "Amara Sato",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-03-11T08:37:44.987Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0218",
+  "firmId": "firm_harbor",
+  "name": "Marta Moretti",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-03-12T06:21:19.746Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0141",
+  "firmId": "firm_harbor",
+  "name": "Andre Iyer",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-03-12T20:16:28.987Z",
+  "matterId": "matter_0141"
+ },
+ {
+  "id": "lead_0199",
+  "firmId": "firm_harbor",
+  "name": "Paolo Okafor",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-03-13T05:56:35.443Z",
+  "matterId": "matter_0199"
+ },
+ {
+  "id": "lead_0224",
+  "firmId": "firm_harbor",
+  "name": "Mei Becker",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-03-13T11:18:01.325Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0340",
+  "firmId": "firm_harbor",
+  "name": "Elena Mensah",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-03-14T08:31:28.039Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0548",
+  "firmId": "firm_northgate",
+  "name": "Zainab Fontaine",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-03-15T02:11:50.211Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0337",
+  "firmId": "firm_harbor",
+  "name": "Priya Siddiqui",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-03-15T09:16:09.451Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0195",
+  "firmId": "firm_harbor",
+  "name": "Idris Fontaine",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-15T11:09:55.867Z",
+  "matterId": "matter_0195"
+ },
+ {
+  "id": "lead_0103",
+  "firmId": "firm_harbor",
+  "name": "Marta Lindqvist",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-17T02:22:43.103Z",
+  "matterId": "matter_0103"
+ },
+ {
+  "id": "lead_0033",
+  "firmId": "firm_harbor",
+  "name": "Omar Abrams",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-18T04:24:26.719Z",
+  "matterId": "matter_0033"
+ },
+ {
+  "id": "lead_0279",
+  "firmId": "firm_harbor",
+  "name": "Clara Lindqvist",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-03-18T14:55:05.963Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0466",
+  "firmId": "firm_northgate",
+  "name": "Jonah Novak",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-03-21T02:29:55.892Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0534",
+  "firmId": "firm_northgate",
+  "name": "Sofia Petrova",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-03-21T07:45:17.455Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0555",
+  "firmId": "firm_northgate",
+  "name": "Idris Rahman",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-03-22T08:09:57.906Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0513",
+  "firmId": "firm_northgate",
+  "name": "Mei Shah",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-03-24T12:56:06.301Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0047",
+  "firmId": "firm_harbor",
+  "name": "Jonah Iyer",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-03-24T17:55:17.503Z",
+  "matterId": "matter_0047"
+ },
+ {
+  "id": "lead_0093",
+  "firmId": "firm_harbor",
+  "name": "Jonah Iyer",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-25T08:34:41.415Z",
+  "matterId": "matter_0093"
+ },
+ {
+  "id": "lead_0165",
+  "firmId": "firm_harbor",
+  "name": "Priya Tanaka",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-25T12:08:34.920Z",
+  "matterId": "matter_0165"
+ },
+ {
+  "id": "lead_0029",
+  "firmId": "firm_harbor",
+  "name": "Elena Hussain",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-03-25T17:14:04.124Z",
+  "matterId": "matter_0029"
+ },
+ {
+  "id": "lead_0055",
+  "firmId": "firm_harbor",
+  "name": "Daniel Petrova",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-03-26T00:06:10.386Z",
+  "matterId": "matter_0055"
+ },
+ {
+  "id": "lead_0170",
+  "firmId": "firm_harbor",
+  "name": "Idris Sato",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-03-27T00:08:09.962Z",
+  "matterId": "matter_0170"
+ },
+ {
+  "id": "lead_0344",
+  "firmId": "firm_northgate",
+  "name": "Andre Moretti",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-03-27T04:03:15.363Z",
+  "matterId": "matter_0214"
+ },
+ {
+  "id": "lead_0277",
+  "firmId": "firm_harbor",
+  "name": "Ravi Reyes",
+  "source": "Phone",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-03-29T11:56:15.505Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0542",
+  "firmId": "firm_northgate",
+  "name": "Noor Moretti",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-03-29T15:41:49.931Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0578",
+  "firmId": "firm_northgate",
+  "name": "Marta Sato",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-03-30T04:51:52.791Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0474",
+  "firmId": "firm_northgate",
+  "name": "Andre Farouk",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-03-30T14:00:15.796Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0591",
+  "firmId": "firm_northgate",
+  "name": "Paolo Ricci",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-03-30T18:00:31.583Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0082",
+  "firmId": "firm_harbor",
+  "name": "Dev Haddad",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-03-31T15:29:26.762Z",
+  "matterId": "matter_0082"
+ },
+ {
+  "id": "lead_0435",
+  "firmId": "firm_northgate",
+  "name": "Andre Sato",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-03-31T20:56:54.911Z",
+  "matterId": "matter_0305"
+ },
+ {
+  "id": "lead_0022",
+  "firmId": "firm_harbor",
+  "name": "Fatima Rahman",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-04-01T00:03:10.862Z",
+  "matterId": "matter_0022"
+ },
+ {
+  "id": "lead_0528",
+  "firmId": "firm_northgate",
+  "name": "Elena Kowalski",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2026-04-01T01:24:30.324Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0207",
+  "firmId": "firm_harbor",
+  "name": "Zainab Hussain",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-01T20:14:33.090Z",
+  "matterId": "matter_0207"
+ },
+ {
+  "id": "lead_0592",
+  "firmId": "firm_northgate",
+  "name": "Omar Haddad",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-04-02T08:22:12.941Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0027",
+  "firmId": "firm_harbor",
+  "name": "Daniel Mensah",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-02T13:14:05.332Z",
+  "matterId": "matter_0027"
+ },
+ {
+  "id": "lead_0491",
+  "firmId": "firm_northgate",
+  "name": "Elena Shah",
+  "source": "Phone",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-04-02T18:22:02.907Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0386",
+  "firmId": "firm_northgate",
+  "name": "Luis Qureshi",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-02T21:36:45.679Z",
+  "matterId": "matter_0256"
+ },
+ {
+  "id": "lead_0168",
+  "firmId": "firm_harbor",
+  "name": "Noor Fontaine",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-03T12:07:42.110Z",
+  "matterId": "matter_0168"
+ },
+ {
+  "id": "lead_0076",
+  "firmId": "firm_harbor",
+  "name": "Viktor Hussain",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-04T05:16:22.912Z",
+  "matterId": "matter_0076"
+ },
+ {
+  "id": "lead_0443",
+  "firmId": "firm_northgate",
+  "name": "Tariq Kapoor",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-04-04T16:45:16.418Z",
+  "matterId": "matter_0313"
+ },
+ {
+  "id": "lead_0595",
+  "firmId": "firm_northgate",
+  "name": "Leila Kapoor",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-04-05T15:55:33.339Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0347",
+  "firmId": "firm_northgate",
+  "name": "Amara Mensah",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-04-06T04:12:55.546Z",
+  "matterId": "matter_0217"
+ },
+ {
+  "id": "lead_0523",
+  "firmId": "firm_northgate",
+  "name": "Viktor Sato",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-04-07T15:55:42.745Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0264",
+  "firmId": "firm_harbor",
+  "name": "Elena Chen",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-04-08T04:39:25.321Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0049",
+  "firmId": "firm_harbor",
+  "name": "Marta Rahman",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-09T00:16:50.709Z",
+  "matterId": "matter_0049"
+ },
+ {
+  "id": "lead_0016",
+  "firmId": "firm_harbor",
+  "name": "Clara Ricci",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-09T10:05:17.494Z",
+  "matterId": "matter_0016"
+ },
+ {
+  "id": "lead_0185",
+  "firmId": "firm_harbor",
+  "name": "Andre Becker",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-04-09T20:38:06.904Z",
+  "matterId": "matter_0185"
+ },
+ {
+  "id": "lead_0476",
+  "firmId": "firm_northgate",
+  "name": "Marta Iyer",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-04-10T21:20:45.335Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0508",
+  "firmId": "firm_northgate",
+  "name": "Hannah Becker",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-04-12T10:24:08.525Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0135",
+  "firmId": "firm_harbor",
+  "name": "Ines Qureshi",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-13T02:22:22.790Z",
+  "matterId": "matter_0135"
+ },
+ {
+  "id": "lead_0417",
+  "firmId": "firm_northgate",
+  "name": "Grace Okafor",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-04-13T03:49:59.954Z",
+  "matterId": "matter_0287"
+ },
+ {
+  "id": "lead_0070",
+  "firmId": "firm_harbor",
+  "name": "Noor Reyes",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-13T10:59:02.841Z",
+  "matterId": "matter_0070"
+ },
+ {
+  "id": "lead_0013",
+  "firmId": "firm_harbor",
+  "name": "Leila Iyer",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-14T01:52:16.613Z",
+  "matterId": "matter_0013"
+ },
+ {
+  "id": "lead_0440",
+  "firmId": "firm_northgate",
+  "name": "Marta Sato",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-14T03:20:40.427Z",
+  "matterId": "matter_0310"
+ },
+ {
+  "id": "lead_0180",
+  "firmId": "firm_harbor",
+  "name": "Amara Farouk",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-04-14T10:43:21.112Z",
+  "matterId": "matter_0180"
+ },
+ {
+  "id": "lead_0249",
+  "firmId": "firm_harbor",
+  "name": "Grace Qureshi",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-04-14T16:10:42.592Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0363",
+  "firmId": "firm_northgate",
+  "name": "Luis Rahman",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-04-15T23:14:16.030Z",
+  "matterId": "matter_0233"
+ },
+ {
+  "id": "lead_0577",
+  "firmId": "firm_northgate",
+  "name": "Elena Siddiqui",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2026-04-16T04:57:48.786Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0285",
+  "firmId": "firm_harbor",
+  "name": "Elena Siddiqui",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-04-20T04:10:56.342Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0495",
+  "firmId": "firm_northgate",
+  "name": "Noor Osei",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-04-20T22:02:28.420Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0215",
+  "firmId": "firm_harbor",
+  "name": "Amara Becker",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-04-21T07:17:20.786Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0366",
+  "firmId": "firm_northgate",
+  "name": "Omar Reyes",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-04-21T08:40:48.874Z",
+  "matterId": "matter_0236"
+ },
+ {
+  "id": "lead_0530",
+  "firmId": "firm_northgate",
+  "name": "Omar Petrova",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-04-22T06:47:26.802Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0318",
+  "firmId": "firm_harbor",
+  "name": "Yuki Whitfield",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-04-23T21:38:19.954Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0497",
+  "firmId": "firm_northgate",
+  "name": "Leila Mensah",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-04-23T22:49:40.553Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0400",
+  "firmId": "firm_northgate",
+  "name": "Kenji Farouk",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-04-25T21:47:15.447Z",
+  "matterId": "matter_0270"
+ },
+ {
+  "id": "lead_0350",
+  "firmId": "firm_northgate",
+  "name": "Ravi Moretti",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-04-26T05:07:26.526Z",
+  "matterId": "matter_0220"
+ },
+ {
+  "id": "lead_0158",
+  "firmId": "firm_harbor",
+  "name": "Mateo Bello",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-04-27T04:53:59.476Z",
+  "matterId": "matter_0158"
+ },
+ {
+  "id": "lead_0172",
+  "firmId": "firm_harbor",
+  "name": "Hannah Bello",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-04-27T18:18:48.920Z",
+  "matterId": "matter_0172"
+ },
+ {
+  "id": "lead_0387",
+  "firmId": "firm_northgate",
+  "name": "Fatima Moretti",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-04-27T21:58:52.394Z",
+  "matterId": "matter_0257"
+ },
+ {
+  "id": "lead_0582",
+  "firmId": "firm_northgate",
+  "name": "Paolo Petrova",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-04-28T22:00:41.084Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0368",
+  "firmId": "firm_northgate",
+  "name": "Mei Hussain",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-04-29T00:55:37.600Z",
+  "matterId": "matter_0238"
+ },
+ {
+  "id": "lead_0360",
+  "firmId": "firm_northgate",
+  "name": "Ines Reyes",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-04-30T06:17:59.020Z",
+  "matterId": "matter_0230"
+ },
+ {
+  "id": "lead_0356",
+  "firmId": "firm_northgate",
+  "name": "Sofia Farouk",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-04-30T14:33:29.122Z",
+  "matterId": "matter_0226"
+ },
+ {
+  "id": "lead_0463",
+  "firmId": "firm_northgate",
+  "name": "Tariq Alvarez",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-05-01T15:51:59.449Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0419",
+  "firmId": "firm_northgate",
+  "name": "Mateo Rahman",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-05-02T00:24:37.995Z",
+  "matterId": "matter_0289"
+ },
+ {
+  "id": "lead_0256",
+  "firmId": "firm_harbor",
+  "name": "Noor Novak",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-05-02T07:30:59.959Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0504",
+  "firmId": "firm_northgate",
+  "name": "Mateo Haddad",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-05-02T14:47:06.832Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0404",
+  "firmId": "firm_northgate",
+  "name": "Sofia Haddad",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-05-03T11:31:14.192Z",
+  "matterId": "matter_0274"
+ },
+ {
+  "id": "lead_0237",
+  "firmId": "firm_harbor",
+  "name": "Luis Shah",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-05-03T21:43:10.956Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0200",
+  "firmId": "firm_harbor",
+  "name": "Mateo Reyes",
+  "source": "Phone",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-05-05T03:13:09.755Z",
+  "matterId": "matter_0200"
+ },
+ {
+  "id": "lead_0358",
+  "firmId": "firm_northgate",
+  "name": "Tariq Kowalski",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-05-05T16:24:21.611Z",
+  "matterId": "matter_0228"
+ },
+ {
+  "id": "lead_0308",
+  "firmId": "firm_harbor",
+  "name": "Clara Okafor",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-05-08T11:38:54.399Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0060",
+  "firmId": "firm_harbor",
+  "name": "Hannah Tanaka",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-08T14:35:34.650Z",
+  "matterId": "matter_0060"
+ },
+ {
+  "id": "lead_0206",
+  "firmId": "firm_harbor",
+  "name": "Tariq Iyer",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-05-08T19:54:23.315Z",
+  "matterId": "matter_0206"
+ },
+ {
+  "id": "lead_0161",
+  "firmId": "firm_harbor",
+  "name": "Marta Novak",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-05-09T08:13:15.845Z",
+  "matterId": "matter_0161"
+ },
+ {
+  "id": "lead_0142",
+  "firmId": "firm_harbor",
+  "name": "Grace Reyes",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-05-09T11:53:44.425Z",
+  "matterId": "matter_0142"
+ },
+ {
+  "id": "lead_0543",
+  "firmId": "firm_northgate",
+  "name": "Paolo Kapoor",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-05-09T17:48:46.893Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0376",
+  "firmId": "firm_northgate",
+  "name": "Ines Rahman",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-09T19:07:31.812Z",
+  "matterId": "matter_0246"
+ },
+ {
+  "id": "lead_0134",
+  "firmId": "firm_harbor",
+  "name": "Grace Mensah",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-05-13T00:04:24.186Z",
+  "matterId": "matter_0134"
+ },
+ {
+  "id": "lead_0126",
+  "firmId": "firm_harbor",
+  "name": "Kenji Reyes",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-14T11:49:27.010Z",
+  "matterId": "matter_0126"
+ },
+ {
+  "id": "lead_0035",
+  "firmId": "firm_harbor",
+  "name": "Priya Qureshi",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-05-15T04:19:14.782Z",
+  "matterId": "matter_0035"
+ },
+ {
+  "id": "lead_0540",
+  "firmId": "firm_northgate",
+  "name": "Amara Tanaka",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-05-15T09:09:22.612Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0426",
+  "firmId": "firm_northgate",
+  "name": "Amara Kowalski",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-05-15T10:42:32.434Z",
+  "matterId": "matter_0296"
+ },
+ {
+  "id": "lead_0428",
+  "firmId": "firm_northgate",
+  "name": "Samuel Bello",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-05-15T14:02:57.814Z",
+  "matterId": "matter_0298"
+ },
+ {
+  "id": "lead_0572",
+  "firmId": "firm_northgate",
+  "name": "Andre Tanaka",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-05-17T02:02:19.045Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0089",
+  "firmId": "firm_harbor",
+  "name": "Luis Qureshi",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-05-17T05:34:08.789Z",
+  "matterId": "matter_0089"
+ },
+ {
+  "id": "lead_0379",
+  "firmId": "firm_northgate",
+  "name": "Priya Siddiqui",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-05-17T10:02:31.959Z",
+  "matterId": "matter_0249"
+ },
+ {
+  "id": "lead_0169",
+  "firmId": "firm_harbor",
+  "name": "Amara Bello",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-05-17T19:02:26.141Z",
+  "matterId": "matter_0169"
+ },
+ {
+  "id": "lead_0423",
+  "firmId": "firm_northgate",
+  "name": "Sofia Shah",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-05-18T19:44:14.620Z",
+  "matterId": "matter_0293"
+ },
+ {
+  "id": "lead_0260",
+  "firmId": "firm_harbor",
+  "name": "Priya Novak",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-05-21T18:59:10.414Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0301",
+  "firmId": "firm_harbor",
+  "name": "Omar Becker",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-05-22T20:03:04.481Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0596",
+  "firmId": "firm_northgate",
+  "name": "Zainab Bello",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-05-23T16:17:20.680Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0028",
+  "firmId": "firm_harbor",
+  "name": "Grace Okafor",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-05-24T04:04:15.517Z",
+  "matterId": "matter_0028"
+ },
+ {
+  "id": "lead_0217",
+  "firmId": "firm_harbor",
+  "name": "Mei Ricci",
+  "source": "Phone",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-05-24T04:47:43.784Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0570",
+  "firmId": "firm_northgate",
+  "name": "Noor Whitfield",
+  "source": "Phone",
+  "caseType": "Family",
+  "status": "CONTACTED",
+  "createdAt": "2026-05-24T17:57:37.860Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0315",
+  "firmId": "firm_harbor",
+  "name": "Maya Shah",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-05-25T15:22:23.523Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0359",
+  "firmId": "firm_northgate",
+  "name": "Fatima Bello",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-26T04:51:35.903Z",
+  "matterId": "matter_0229"
+ },
+ {
+  "id": "lead_0597",
+  "firmId": "firm_northgate",
+  "name": "Jonah Becker",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-05-26T15:47:23.535Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0483",
+  "firmId": "firm_northgate",
+  "name": "Fatima Baptiste",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-05-27T04:37:52.280Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0431",
+  "firmId": "firm_northgate",
+  "name": "Ravi Sato",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-27T15:13:38.595Z",
+  "matterId": "matter_0301"
+ },
+ {
+  "id": "lead_0241",
+  "firmId": "firm_harbor",
+  "name": "Dev Iyer",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-05-28T21:11:58.585Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0017",
+  "firmId": "firm_harbor",
+  "name": "Samuel Tanaka",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-05-29T17:41:24.103Z",
+  "matterId": "matter_0017"
+ },
+ {
+  "id": "lead_0255",
+  "firmId": "firm_harbor",
+  "name": "Clara Baptiste",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-05-30T07:08:02.274Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0325",
+  "firmId": "firm_harbor",
+  "name": "Dev Osei",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-05-31T11:10:09.881Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0002",
+  "firmId": "firm_harbor",
+  "name": "Priya Okafor",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-02T03:08:36.813Z",
+  "matterId": "matter_0002"
+ },
+ {
+  "id": "lead_0042",
+  "firmId": "firm_harbor",
+  "name": "Zainab Osei",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-06-02T14:32:50.472Z",
+  "matterId": "matter_0042"
+ },
+ {
+  "id": "lead_0283",
+  "firmId": "firm_harbor",
+  "name": "Zainab Reyes",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-06-02T14:36:46.467Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0313",
+  "firmId": "firm_harbor",
+  "name": "Dev Whitfield",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-06-03T13:34:22.333Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0194",
+  "firmId": "firm_harbor",
+  "name": "Mateo Mensah",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-06-03T13:48:48.680Z",
+  "matterId": "matter_0194"
+ },
+ {
+  "id": "lead_0173",
+  "firmId": "firm_harbor",
+  "name": "Marta Qureshi",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-04T01:13:16.217Z",
+  "matterId": "matter_0173"
+ },
+ {
+  "id": "lead_0512",
+  "firmId": "firm_northgate",
+  "name": "Mateo Reyes",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-06-05T00:57:19.042Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0584",
+  "firmId": "firm_northgate",
+  "name": "Omar Farouk",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-06-05T05:34:42.890Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0461",
+  "firmId": "firm_northgate",
+  "name": "Jonah Reyes",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-06-07T01:06:30.023Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0238",
+  "firmId": "firm_harbor",
+  "name": "Sofia Qureshi",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-07T05:12:44.637Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0401",
+  "firmId": "firm_northgate",
+  "name": "Dev Chen",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-08T05:21:50.619Z",
+  "matterId": "matter_0271"
+ },
+ {
+  "id": "lead_0371",
+  "firmId": "firm_northgate",
+  "name": "Daniel Qureshi",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-06-09T02:39:27.375Z",
+  "matterId": "matter_0241"
+ },
+ {
+  "id": "lead_0370",
+  "firmId": "firm_northgate",
+  "name": "Viktor Kapoor",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-06-09T07:33:17.551Z",
+  "matterId": "matter_0240"
+ },
+ {
+  "id": "lead_0501",
+  "firmId": "firm_northgate",
+  "name": "Yuki Ricci",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-06-09T20:18:46.630Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0208",
+  "firmId": "firm_harbor",
+  "name": "Paolo Bello",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-10T01:27:54.384Z",
+  "matterId": "matter_0208"
+ },
+ {
+  "id": "lead_0086",
+  "firmId": "firm_harbor",
+  "name": "Dev Lindqvist",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-06-10T09:39:44.420Z",
+  "matterId": "matter_0086"
+ },
+ {
+  "id": "lead_0399",
+  "firmId": "firm_northgate",
+  "name": "Mateo Lindqvist",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-06-10T11:01:54.242Z",
+  "matterId": "matter_0269"
+ },
+ {
+  "id": "lead_0538",
+  "firmId": "firm_northgate",
+  "name": "Viktor Tanaka",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-06-10T11:50:04.442Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0189",
+  "firmId": "firm_harbor",
+  "name": "Mei Kapoor",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-06-11T05:05:41.318Z",
+  "matterId": "matter_0189"
+ },
+ {
+  "id": "lead_0065",
+  "firmId": "firm_harbor",
+  "name": "Viktor Iyer",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-12T19:21:05.007Z",
+  "matterId": "matter_0065"
+ },
+ {
+  "id": "lead_0234",
+  "firmId": "firm_harbor",
+  "name": "Daniel Moretti",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-12T22:11:46.337Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0447",
+  "firmId": "firm_northgate",
+  "name": "Marta Haddad",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-13T21:14:42.749Z",
+  "matterId": "matter_0317"
+ },
+ {
+  "id": "lead_0412",
+  "firmId": "firm_northgate",
+  "name": "Noor Hussain",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-13T23:29:23.634Z",
+  "matterId": "matter_0282"
+ },
+ {
+  "id": "lead_0349",
+  "firmId": "firm_northgate",
+  "name": "Amara Whitfield",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-14T05:38:05.906Z",
+  "matterId": "matter_0219"
+ },
+ {
+  "id": "lead_0025",
+  "firmId": "firm_harbor",
+  "name": "Dev Osei",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-06-14T06:03:51.576Z",
+  "matterId": "matter_0025"
+ },
+ {
+  "id": "lead_0490",
+  "firmId": "firm_northgate",
+  "name": "Elena Iyer",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-06-15T02:36:49.020Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0527",
+  "firmId": "firm_northgate",
+  "name": "Ravi Reyes",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-06-15T12:06:49.669Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0498",
+  "firmId": "firm_northgate",
+  "name": "Hannah Novak",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-06-16T20:43:58.632Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0309",
+  "firmId": "firm_harbor",
+  "name": "Paolo Farouk",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-17T03:06:18.573Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0339",
+  "firmId": "firm_harbor",
+  "name": "Tariq Sato",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-17T05:28:55.240Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0312",
+  "firmId": "firm_harbor",
+  "name": "Tariq Fontaine",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-17T10:19:58.131Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0304",
+  "firmId": "firm_harbor",
+  "name": "Mateo Chen",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-06-17T16:47:55.992Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0262",
+  "firmId": "firm_harbor",
+  "name": "Jonah Bello",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-06-18T11:48:14.279Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0449",
+  "firmId": "firm_northgate",
+  "name": "Grace Moretti",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-06-18T17:38:22.303Z",
+  "matterId": "matter_0319"
+ },
+ {
+  "id": "lead_0326",
+  "firmId": "firm_harbor",
+  "name": "Tariq Becker",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-06-19T19:33:36.654Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0481",
+  "firmId": "firm_northgate",
+  "name": "Fatima Alvarez",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-06-22T03:36:45.747Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0487",
+  "firmId": "firm_northgate",
+  "name": "Amara Qureshi",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-06-22T08:37:24.767Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0072",
+  "firmId": "firm_harbor",
+  "name": "Sofia Baptiste",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-06-22T08:53:43.944Z",
+  "matterId": "matter_0072"
+ },
+ {
+  "id": "lead_0005",
+  "firmId": "firm_harbor",
+  "name": "Luis Whitfield",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-23T16:28:19.947Z",
+  "matterId": "matter_0005"
+ },
+ {
+  "id": "lead_0314",
+  "firmId": "firm_harbor",
+  "name": "Daniel Petrova",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-06-24T03:55:35.815Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0014",
+  "firmId": "firm_harbor",
+  "name": "Leila Rahman",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-06-24T03:58:22.778Z",
+  "matterId": "matter_0014"
+ },
+ {
+  "id": "lead_0008",
+  "firmId": "firm_harbor",
+  "name": "Elena Sato",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-24T06:06:59.550Z",
+  "matterId": "matter_0008"
+ },
+ {
+  "id": "lead_0488",
+  "firmId": "firm_northgate",
+  "name": "Sofia Okafor",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-06-25T04:39:41.103Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0390",
+  "firmId": "firm_northgate",
+  "name": "Clara Bello",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-25T18:46:34.779Z",
+  "matterId": "matter_0260"
+ },
+ {
+  "id": "lead_0342",
+  "firmId": "firm_northgate",
+  "name": "Ines Fontaine",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-26T00:21:14.212Z",
+  "matterId": "matter_0212"
+ },
+ {
+  "id": "lead_0580",
+  "firmId": "firm_northgate",
+  "name": "Daniel Becker",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-06-26T05:41:38.469Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0425",
+  "firmId": "firm_northgate",
+  "name": "Grace Moretti",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-06-26T06:47:38.042Z",
+  "matterId": "matter_0295"
+ },
+ {
+  "id": "lead_0402",
+  "firmId": "firm_northgate",
+  "name": "Grace Becker",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-06-26T17:02:34.336Z",
+  "matterId": "matter_0272"
+ },
+ {
+  "id": "lead_0048",
+  "firmId": "firm_harbor",
+  "name": "Idris Alvarez",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-06-27T10:03:00.015Z",
+  "matterId": "matter_0048"
+ },
+ {
+  "id": "lead_0205",
+  "firmId": "firm_harbor",
+  "name": "Mei Ricci",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-29T03:08:19.572Z",
+  "matterId": "matter_0205"
+ },
+ {
+  "id": "lead_0037",
+  "firmId": "firm_harbor",
+  "name": "Noor Ricci",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-06-30T14:40:45.855Z",
+  "matterId": "matter_0037"
+ },
+ {
+  "id": "lead_0429",
+  "firmId": "firm_northgate",
+  "name": "Omar Ricci",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-06-30T14:53:15.257Z",
+  "matterId": "matter_0299"
+ },
+ {
+  "id": "lead_0154",
+  "firmId": "firm_harbor",
+  "name": "Mei Osei",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-06-30T15:27:15.362Z",
+  "matterId": "matter_0154"
+ },
+ {
+  "id": "lead_0327",
+  "firmId": "firm_harbor",
+  "name": "Mei Alvarez",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-07-01T21:26:54.020Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0193",
+  "firmId": "firm_harbor",
+  "name": "Mateo Baptiste",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-03T12:23:04.338Z",
+  "matterId": "matter_0193"
+ },
+ {
+  "id": "lead_0422",
+  "firmId": "firm_northgate",
+  "name": "Kenji Becker",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-07-03T22:39:10.979Z",
+  "matterId": "matter_0292"
+ },
+ {
+  "id": "lead_0202",
+  "firmId": "firm_harbor",
+  "name": "Ines Lindqvist",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-03T22:57:26.542Z",
+  "matterId": "matter_0202"
+ },
+ {
+  "id": "lead_0272",
+  "firmId": "firm_harbor",
+  "name": "Daniel Siddiqui",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-07-04T03:55:26.210Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0559",
+  "firmId": "firm_northgate",
+  "name": "Zainab Novak",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-07-04T09:17:30.812Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0391",
+  "firmId": "firm_northgate",
+  "name": "Ravi Chen",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-07-05T01:24:42.790Z",
+  "matterId": "matter_0261"
+ },
+ {
+  "id": "lead_0565",
+  "firmId": "firm_northgate",
+  "name": "Andre Qureshi",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-07T19:54:50.257Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0480",
+  "firmId": "firm_northgate",
+  "name": "Noor Chen",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-07T23:46:29.175Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0589",
+  "firmId": "firm_northgate",
+  "name": "Dev Becker",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-08T06:09:54.107Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0226",
+  "firmId": "firm_harbor",
+  "name": "Jonah Kapoor",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-07-08T18:13:39.898Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0375",
+  "firmId": "firm_northgate",
+  "name": "Viktor Alvarez",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-07-09T15:28:49.034Z",
+  "matterId": "matter_0245"
+ },
+ {
+  "id": "lead_0116",
+  "firmId": "firm_harbor",
+  "name": "Sofia Whitfield",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-10T05:31:20.154Z",
+  "matterId": "matter_0116"
+ },
+ {
+  "id": "lead_0245",
+  "firmId": "firm_harbor",
+  "name": "Fatima Duarte",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-07-11T01:07:51.493Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0486",
+  "firmId": "firm_northgate",
+  "name": "Paolo Iyer",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-11T12:47:47.631Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0420",
+  "firmId": "firm_northgate",
+  "name": "Hannah Osei",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-11T13:49:41.642Z",
+  "matterId": "matter_0290"
+ },
+ {
+  "id": "lead_0403",
+  "firmId": "firm_northgate",
+  "name": "Idris Kapoor",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-07-12T06:34:11.663Z",
+  "matterId": "matter_0273"
+ },
+ {
+  "id": "lead_0341",
+  "firmId": "firm_northgate",
+  "name": "Hannah Novak",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-07-13T08:03:42.575Z",
+  "matterId": "matter_0211"
+ },
+ {
+  "id": "lead_0518",
+  "firmId": "firm_northgate",
+  "name": "Idris Baptiste",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-07-13T08:28:19.497Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0129",
+  "firmId": "firm_harbor",
+  "name": "Daniel Hussain",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-13T19:54:18.646Z",
+  "matterId": "matter_0129"
+ },
+ {
+  "id": "lead_0467",
+  "firmId": "firm_northgate",
+  "name": "Mateo Tanaka",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-14T03:38:28.118Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0216",
+  "firmId": "firm_harbor",
+  "name": "Leila Duarte",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-07-14T17:52:00.798Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0569",
+  "firmId": "firm_northgate",
+  "name": "Luis Osei",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-07-16T01:48:18.787Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0516",
+  "firmId": "firm_northgate",
+  "name": "Daniel Shah",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-07-16T06:02:03.585Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0122",
+  "firmId": "firm_harbor",
+  "name": "Sofia Okafor",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-16T06:19:50.470Z",
+  "matterId": "matter_0122"
+ },
+ {
+  "id": "lead_0437",
+  "firmId": "firm_northgate",
+  "name": "Priya Novak",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-07-16T18:25:15.925Z",
+  "matterId": "matter_0307"
+ },
+ {
+  "id": "lead_0201",
+  "firmId": "firm_harbor",
+  "name": "Grace Iyer",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-17T21:58:23.389Z",
+  "matterId": "matter_0201"
+ },
+ {
+  "id": "lead_0127",
+  "firmId": "firm_harbor",
+  "name": "Samuel Alvarez",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-07-18T02:14:31.259Z",
+  "matterId": "matter_0127"
+ },
+ {
+  "id": "lead_0150",
+  "firmId": "firm_harbor",
+  "name": "Ravi Farouk",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-18T12:36:48.745Z",
+  "matterId": "matter_0150"
+ },
+ {
+  "id": "lead_0212",
+  "firmId": "firm_harbor",
+  "name": "Elena Novak",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-07-18T13:38:14.425Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0131",
+  "firmId": "firm_harbor",
+  "name": "Tariq Hussain",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-07-18T21:46:05.669Z",
+  "matterId": "matter_0131"
+ },
+ {
+  "id": "lead_0034",
+  "firmId": "firm_harbor",
+  "name": "Samuel Lindqvist",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-07-18T22:36:59.960Z",
+  "matterId": "matter_0034"
+ },
+ {
+  "id": "lead_0040",
+  "firmId": "firm_harbor",
+  "name": "Elena Reyes",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-19T08:42:28.502Z",
+  "matterId": "matter_0040"
+ },
+ {
+  "id": "lead_0346",
+  "firmId": "firm_northgate",
+  "name": "Clara Kowalski",
+  "source": "Phone",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-07-19T15:51:22.028Z",
+  "matterId": "matter_0216"
+ },
+ {
+  "id": "lead_0281",
+  "firmId": "firm_harbor",
+  "name": "Maya Lindqvist",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-07-19T16:46:03.086Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0273",
+  "firmId": "firm_harbor",
+  "name": "Kenji Fontaine",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-07-19T17:12:09.418Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0252",
+  "firmId": "firm_harbor",
+  "name": "Kenji Haddad",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-07-19T22:38:06.103Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0102",
+  "firmId": "firm_harbor",
+  "name": "Jonah Becker",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-20T05:56:28.235Z",
+  "matterId": "matter_0102"
+ },
+ {
+  "id": "lead_0477",
+  "firmId": "firm_northgate",
+  "name": "Zainab Chen",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-07-20T08:31:52.023Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0482",
+  "firmId": "firm_northgate",
+  "name": "Tariq Mensah",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-07-21T13:42:58.798Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0585",
+  "firmId": "firm_northgate",
+  "name": "Mei Baptiste",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "CONTACTED",
+  "createdAt": "2026-07-21T16:35:52.968Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0075",
+  "firmId": "firm_harbor",
+  "name": "Fatima Haddad",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-22T00:10:15.926Z",
+  "matterId": "matter_0075"
+ },
+ {
+  "id": "lead_0533",
+  "firmId": "firm_northgate",
+  "name": "Elena Okafor",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "CONTACTED",
+  "createdAt": "2026-07-23T11:42:25.046Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0010",
+  "firmId": "firm_harbor",
+  "name": "Fatima Fontaine",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-07-24T00:43:46.821Z",
+  "matterId": "matter_0010"
+ },
+ {
+  "id": "lead_0471",
+  "firmId": "firm_northgate",
+  "name": "Marta Lindqvist",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-24T11:37:00.716Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0525",
+  "firmId": "firm_northgate",
+  "name": "Paolo Rahman",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-07-24T20:00:03.892Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0334",
+  "firmId": "firm_harbor",
+  "name": "Luis Baptiste",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-07-26T00:36:01.644Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0557",
+  "firmId": "firm_northgate",
+  "name": "Leila Becker",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "CONTACTED",
+  "createdAt": "2026-07-27T07:31:58.775Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0553",
+  "firmId": "firm_northgate",
+  "name": "Andre Reyes",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-07-27T23:19:09.280Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0247",
+  "firmId": "firm_harbor",
+  "name": "Kenji Okafor",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-07-28T01:35:53.025Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0545",
+  "firmId": "firm_northgate",
+  "name": "Sofia Baptiste",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-07-28T18:02:30.694Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0354",
+  "firmId": "firm_northgate",
+  "name": "Jonah Haddad",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-07-28T18:19:02.997Z",
+  "matterId": "matter_0224"
+ },
+ {
+  "id": "lead_0198",
+  "firmId": "firm_harbor",
+  "name": "Noor Siddiqui",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-28T21:50:06.558Z",
+  "matterId": "matter_0198"
+ },
+ {
+  "id": "lead_0175",
+  "firmId": "firm_harbor",
+  "name": "Clara Osei",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-07-30T03:17:59.195Z",
+  "matterId": "matter_0175"
+ },
+ {
+  "id": "lead_0409",
+  "firmId": "firm_northgate",
+  "name": "Omar Okafor",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-07-30T23:08:10.435Z",
+  "matterId": "matter_0279"
+ },
+ {
+  "id": "lead_0267",
+  "firmId": "firm_harbor",
+  "name": "Amara Alvarez",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-01T01:23:22.071Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0524",
+  "firmId": "firm_northgate",
+  "name": "Ravi Bello",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-08-01T06:35:38.276Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0039",
+  "firmId": "firm_harbor",
+  "name": "Viktor Iyer",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-01T14:47:48.699Z",
+  "matterId": "matter_0039"
+ },
+ {
+  "id": "lead_0310",
+  "firmId": "firm_harbor",
+  "name": "Viktor Bello",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-01T16:17:50.769Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0059",
+  "firmId": "firm_harbor",
+  "name": "Noor Tanaka",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-03T11:53:23.605Z",
+  "matterId": "matter_0059"
+ },
+ {
+  "id": "lead_0522",
+  "firmId": "firm_northgate",
+  "name": "Maya Tanaka",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-08-04T13:36:20.700Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0541",
+  "firmId": "firm_northgate",
+  "name": "Tariq Moretti",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-08-04T22:48:47.257Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0138",
+  "firmId": "firm_harbor",
+  "name": "Paolo Qureshi",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-05T08:02:32.069Z",
+  "matterId": "matter_0138"
+ },
+ {
+  "id": "lead_0328",
+  "firmId": "firm_harbor",
+  "name": "Leila Qureshi",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-08-05T23:14:31.735Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0441",
+  "firmId": "firm_northgate",
+  "name": "Omar Becker",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-08-06T04:02:26.757Z",
+  "matterId": "matter_0311"
+ },
+ {
+  "id": "lead_0160",
+  "firmId": "firm_harbor",
+  "name": "Hannah Fontaine",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-06T13:58:44.059Z",
+  "matterId": "matter_0160"
+ },
+ {
+  "id": "lead_0041",
+  "firmId": "firm_harbor",
+  "name": "Leila Okafor",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-07T07:30:48.820Z",
+  "matterId": "matter_0041"
+ },
+ {
+  "id": "lead_0398",
+  "firmId": "firm_northgate",
+  "name": "Omar Qureshi",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-08-07T18:08:33.163Z",
+  "matterId": "matter_0268"
+ },
+ {
+  "id": "lead_0274",
+  "firmId": "firm_harbor",
+  "name": "Hannah Rahman",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-08-08T13:39:32.713Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0258",
+  "firmId": "firm_harbor",
+  "name": "Yuki Haddad",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-08-08T23:27:48.291Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0080",
+  "firmId": "firm_harbor",
+  "name": "Ravi Qureshi",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-09T10:47:43.055Z",
+  "matterId": "matter_0080"
+ },
+ {
+  "id": "lead_0085",
+  "firmId": "firm_harbor",
+  "name": "Clara Lindqvist",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-09T17:50:08.088Z",
+  "matterId": "matter_0085"
+ },
+ {
+  "id": "lead_0130",
+  "firmId": "firm_harbor",
+  "name": "Dev Okafor",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-09T18:27:31.536Z",
+  "matterId": "matter_0130"
+ },
+ {
+  "id": "lead_0024",
+  "firmId": "firm_harbor",
+  "name": "Mateo Mensah",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-10T15:50:09.977Z",
+  "matterId": "matter_0024"
+ },
+ {
+  "id": "lead_0321",
+  "firmId": "firm_harbor",
+  "name": "Idris Lindqvist",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-08-10T18:34:05.088Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0583",
+  "firmId": "firm_northgate",
+  "name": "Clara Haddad",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-10T21:29:02.017Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0125",
+  "firmId": "firm_harbor",
+  "name": "Sofia Baptiste",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-08-10T23:09:44.406Z",
+  "matterId": "matter_0125"
+ },
+ {
+  "id": "lead_0574",
+  "firmId": "firm_northgate",
+  "name": "Kenji Tanaka",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-08-11T09:49:30.309Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0108",
+  "firmId": "firm_harbor",
+  "name": "Jonah Ricci",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-12T19:44:23.273Z",
+  "matterId": "matter_0108"
+ },
+ {
+  "id": "lead_0451",
+  "firmId": "firm_northgate",
+  "name": "Dev Shah",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-08-13T09:00:09.409Z",
+  "matterId": "matter_0321"
+ },
+ {
+  "id": "lead_0239",
+  "firmId": "firm_harbor",
+  "name": "Hannah Osei",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-08-14T20:29:22.936Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0012",
+  "firmId": "firm_harbor",
+  "name": "Mateo Siddiqui",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-15T13:16:50.071Z",
+  "matterId": "matter_0012"
+ },
+ {
+  "id": "lead_0372",
+  "firmId": "firm_northgate",
+  "name": "Viktor Baptiste",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-08-15T16:40:07.415Z",
+  "matterId": "matter_0242"
+ },
+ {
+  "id": "lead_0406",
+  "firmId": "firm_northgate",
+  "name": "Omar Rahman",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-08-16T20:04:13.087Z",
+  "matterId": "matter_0276"
+ },
+ {
+  "id": "lead_0295",
+  "firmId": "firm_harbor",
+  "name": "Amara Duarte",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-08-17T19:15:23.582Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0006",
+  "firmId": "firm_harbor",
+  "name": "Omar Siddiqui",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-19T00:26:09.227Z",
+  "matterId": "matter_0006"
+ },
+ {
+  "id": "lead_0408",
+  "firmId": "firm_northgate",
+  "name": "Andre Novak",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-08-19T16:41:35.962Z",
+  "matterId": "matter_0278"
+ },
+ {
+  "id": "lead_0043",
+  "firmId": "firm_harbor",
+  "name": "Ines Abrams",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-20T09:50:00.228Z",
+  "matterId": "matter_0043"
+ },
+ {
+  "id": "lead_0418",
+  "firmId": "firm_northgate",
+  "name": "Mei Haddad",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-08-20T12:51:25.132Z",
+  "matterId": "matter_0288"
+ },
+ {
+  "id": "lead_0157",
+  "firmId": "firm_harbor",
+  "name": "Tariq Fontaine",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-08-21T01:05:21.300Z",
+  "matterId": "matter_0157"
+ },
+ {
+  "id": "lead_0492",
+  "firmId": "firm_northgate",
+  "name": "Sofia Novak",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-08-22T20:13:39.117Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0567",
+  "firmId": "firm_northgate",
+  "name": "Mei Qureshi",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-08-22T23:38:45.692Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0233",
+  "firmId": "firm_harbor",
+  "name": "Clara Becker",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-08-22T23:44:04.184Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0018",
+  "firmId": "firm_harbor",
+  "name": "Sofia Chen",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-23T08:20:28.924Z",
+  "matterId": "matter_0018"
+ },
+ {
+  "id": "lead_0146",
+  "firmId": "firm_harbor",
+  "name": "Paolo Abrams",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-08-23T10:48:44.308Z",
+  "matterId": "matter_0146"
+ },
+ {
+  "id": "lead_0357",
+  "firmId": "firm_northgate",
+  "name": "Paolo Chen",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-08-23T17:45:32.015Z",
+  "matterId": "matter_0227"
+ },
+ {
+  "id": "lead_0324",
+  "firmId": "firm_harbor",
+  "name": "Amara Petrova",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-24T00:50:03.358Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0496",
+  "firmId": "firm_northgate",
+  "name": "Kenji Ricci",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-24T05:22:28.537Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0394",
+  "firmId": "firm_northgate",
+  "name": "Marta Becker",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-08-24T08:05:42.942Z",
+  "matterId": "matter_0264"
+ },
+ {
+  "id": "lead_0302",
+  "firmId": "firm_harbor",
+  "name": "Zainab Moretti",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-08-24T14:14:43.652Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0343",
+  "firmId": "firm_northgate",
+  "name": "Hannah Kowalski",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-08-25T01:29:54.846Z",
+  "matterId": "matter_0213"
+ },
+ {
+  "id": "lead_0101",
+  "firmId": "firm_harbor",
+  "name": "Tariq Becker",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-08-25T16:16:39.090Z",
+  "matterId": "matter_0101"
+ },
+ {
+  "id": "lead_0143",
+  "firmId": "firm_harbor",
+  "name": "Tariq Lindqvist",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-08-26T03:59:34.544Z",
+  "matterId": "matter_0143"
+ },
+ {
+  "id": "lead_0094",
+  "firmId": "firm_harbor",
+  "name": "Maya Lindqvist",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-08-26T06:50:32.044Z",
+  "matterId": "matter_0094"
+ },
+ {
+  "id": "lead_0271",
+  "firmId": "firm_harbor",
+  "name": "Fatima Qureshi",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-08-28T21:42:03.647Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0290",
+  "firmId": "firm_harbor",
+  "name": "Omar Hussain",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-08-29T00:37:20.525Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0586",
+  "firmId": "firm_northgate",
+  "name": "Noor Reyes",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-08-29T01:52:24.177Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0345",
+  "firmId": "firm_northgate",
+  "name": "Clara Novak",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-08-31T00:49:50.461Z",
+  "matterId": "matter_0215"
+ },
+ {
+  "id": "lead_0323",
+  "firmId": "firm_harbor",
+  "name": "Idris Bello",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-08-31T19:56:10.688Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0145",
+  "firmId": "firm_harbor",
+  "name": "Luis Duarte",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-01T02:52:31.375Z",
+  "matterId": "matter_0145"
+ },
+ {
+  "id": "lead_0416",
+  "firmId": "firm_northgate",
+  "name": "Mateo Tanaka",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-01T07:02:27.256Z",
+  "matterId": "matter_0286"
+ },
+ {
+  "id": "lead_0063",
+  "firmId": "firm_harbor",
+  "name": "Ines Reyes",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-01T12:07:06.946Z",
+  "matterId": "matter_0063"
+ },
+ {
+  "id": "lead_0114",
+  "firmId": "firm_harbor",
+  "name": "Sofia Baptiste",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-01T23:28:08.719Z",
+  "matterId": "matter_0114"
+ },
+ {
+  "id": "lead_0462",
+  "firmId": "firm_northgate",
+  "name": "Yuki Kowalski",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-02T22:36:31.994Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0051",
+  "firmId": "firm_harbor",
+  "name": "Clara Novak",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-02T23:02:23.806Z",
+  "matterId": "matter_0051"
+ },
+ {
+  "id": "lead_0478",
+  "firmId": "firm_northgate",
+  "name": "Amara Abrams",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-09-03T22:08:59.265Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0517",
+  "firmId": "firm_northgate",
+  "name": "Hannah Shah",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-09-04T02:23:02.274Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0112",
+  "firmId": "firm_harbor",
+  "name": "Ravi Rahman",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-04T05:46:59.495Z",
+  "matterId": "matter_0112"
+ },
+ {
+  "id": "lead_0311",
+  "firmId": "firm_harbor",
+  "name": "Samuel Petrova",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-04T11:36:40.436Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0361",
+  "firmId": "firm_northgate",
+  "name": "Zainab Alvarez",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-09-05T11:09:10.444Z",
+  "matterId": "matter_0231"
+ },
+ {
+  "id": "lead_0058",
+  "firmId": "firm_harbor",
+  "name": "Zainab Farouk",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-06T01:26:32.296Z",
+  "matterId": "matter_0058"
+ },
+ {
+  "id": "lead_0438",
+  "firmId": "firm_northgate",
+  "name": "Jonah Ricci",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-06T06:52:18.610Z",
+  "matterId": "matter_0308"
+ },
+ {
+  "id": "lead_0250",
+  "firmId": "firm_harbor",
+  "name": "Noor Abrams",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-09-06T08:02:41.801Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0073",
+  "firmId": "firm_harbor",
+  "name": "Mateo Sato",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-06T15:06:41.109Z",
+  "matterId": "matter_0073"
+ },
+ {
+  "id": "lead_0133",
+  "firmId": "firm_harbor",
+  "name": "Dev Ricci",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-07T00:40:13.627Z",
+  "matterId": "matter_0133"
+ },
+ {
+  "id": "lead_0514",
+  "firmId": "firm_northgate",
+  "name": "Jonah Becker",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-09-07T01:53:36.600Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0144",
+  "firmId": "firm_harbor",
+  "name": "Zainab Kowalski",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-07T20:22:48.158Z",
+  "matterId": "matter_0144"
+ },
+ {
+  "id": "lead_0171",
+  "firmId": "firm_harbor",
+  "name": "Ines Siddiqui",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-07T23:23:55.006Z",
+  "matterId": "matter_0171"
+ },
+ {
+  "id": "lead_0232",
+  "firmId": "firm_harbor",
+  "name": "Ines Fontaine",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-09-08T13:45:13.719Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0355",
+  "firmId": "firm_northgate",
+  "name": "Zainab Ricci",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-08T17:05:02.159Z",
+  "matterId": "matter_0225"
+ },
+ {
+  "id": "lead_0099",
+  "firmId": "firm_harbor",
+  "name": "Paolo Becker",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-08T21:00:49.410Z",
+  "matterId": "matter_0099"
+ },
+ {
+  "id": "lead_0257",
+  "firmId": "firm_harbor",
+  "name": "Ines Duarte",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-09-09T06:45:01.709Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0468",
+  "firmId": "firm_northgate",
+  "name": "Amara Tanaka",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-09-09T11:49:09.605Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0214",
+  "firmId": "firm_harbor",
+  "name": "Tariq Siddiqui",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-09-09T14:16:06.931Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0381",
+  "firmId": "firm_northgate",
+  "name": "Luis Ricci",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-09T18:12:21.074Z",
+  "matterId": "matter_0251"
+ },
+ {
+  "id": "lead_0167",
+  "firmId": "firm_harbor",
+  "name": "Andre Kowalski",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-10T11:33:55.276Z",
+  "matterId": "matter_0167"
+ },
+ {
+  "id": "lead_0261",
+  "firmId": "firm_harbor",
+  "name": "Fatima Kapoor",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-10T18:38:41.401Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0123",
+  "firmId": "firm_harbor",
+  "name": "Tariq Moretti",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-10T19:41:53.720Z",
+  "matterId": "matter_0123"
+ },
+ {
+  "id": "lead_0151",
+  "firmId": "firm_harbor",
+  "name": "Jonah Mensah",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-11T06:05:47.482Z",
+  "matterId": "matter_0151"
+ },
+ {
+  "id": "lead_0092",
+  "firmId": "firm_harbor",
+  "name": "Samuel Okafor",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-12T07:32:19.521Z",
+  "matterId": "matter_0092"
+ },
+ {
+  "id": "lead_0531",
+  "firmId": "firm_northgate",
+  "name": "Zainab Mensah",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-09-12T11:24:45.674Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0178",
+  "firmId": "firm_harbor",
+  "name": "Noor Moretti",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-13T07:20:27.700Z",
+  "matterId": "matter_0178"
+ },
+ {
+  "id": "lead_0044",
+  "firmId": "firm_harbor",
+  "name": "Grace Lindqvist",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-13T07:35:51.277Z",
+  "matterId": "matter_0044"
+ },
+ {
+  "id": "lead_0459",
+  "firmId": "firm_northgate",
+  "name": "Elena Iyer",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-14T15:05:20.255Z",
+  "matterId": "matter_0329"
+ },
+ {
+  "id": "lead_0446",
+  "firmId": "firm_northgate",
+  "name": "Andre Ricci",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-14T19:52:01.040Z",
+  "matterId": "matter_0316"
+ },
+ {
+  "id": "lead_0439",
+  "firmId": "firm_northgate",
+  "name": "Viktor Moretti",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-15T06:58:47.475Z",
+  "matterId": "matter_0309"
+ },
+ {
+  "id": "lead_0389",
+  "firmId": "firm_northgate",
+  "name": "Andre Chen",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-09-15T15:28:43.668Z",
+  "matterId": "matter_0259"
+ },
+ {
+  "id": "lead_0458",
+  "firmId": "firm_northgate",
+  "name": "Grace Bello",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-15T21:21:37.505Z",
+  "matterId": "matter_0328"
+ },
+ {
+  "id": "lead_0535",
+  "firmId": "firm_northgate",
+  "name": "Ravi Shah",
+  "source": "Mobile app",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-09-16T15:52:24.154Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0457",
+  "firmId": "firm_northgate",
+  "name": "Elena Qureshi",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-09-16T18:52:48.145Z",
+  "matterId": "matter_0327"
+ },
+ {
+  "id": "lead_0223",
+  "firmId": "firm_harbor",
+  "name": "Dev Shah",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-09-17T05:32:06.594Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0434",
+  "firmId": "firm_northgate",
+  "name": "Elena Okafor",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-09-18T19:05:25.336Z",
+  "matterId": "matter_0304"
+ },
+ {
+  "id": "lead_0020",
+  "firmId": "firm_harbor",
+  "name": "Paolo Duarte",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-18T19:13:12.112Z",
+  "matterId": "matter_0020"
+ },
+ {
+  "id": "lead_0091",
+  "firmId": "firm_harbor",
+  "name": "Yuki Rahman",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-19T10:54:42.517Z",
+  "matterId": "matter_0091"
+ },
+ {
+  "id": "lead_0156",
+  "firmId": "firm_harbor",
+  "name": "Zainab Okafor",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-19T14:15:49.525Z",
+  "matterId": "matter_0156"
+ },
+ {
+  "id": "lead_0095",
+  "firmId": "firm_harbor",
+  "name": "Elena Hussain",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-20T09:34:22.121Z",
+  "matterId": "matter_0095"
+ },
+ {
+  "id": "lead_0432",
+  "firmId": "firm_northgate",
+  "name": "Yuki Bello",
+  "source": "Phone",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-09-20T23:30:34.345Z",
+  "matterId": "matter_0302"
+ },
+ {
+  "id": "lead_0573",
+  "firmId": "firm_northgate",
+  "name": "Luis Petrova",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-09-22T08:56:03.842Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0450",
+  "firmId": "firm_northgate",
+  "name": "Omar Farouk",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-22T09:39:26.615Z",
+  "matterId": "matter_0320"
+ },
+ {
+  "id": "lead_0203",
+  "firmId": "firm_harbor",
+  "name": "Ravi Hussain",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-22T12:05:11.776Z",
+  "matterId": "matter_0203"
+ },
+ {
+  "id": "lead_0282",
+  "firmId": "firm_harbor",
+  "name": "Hannah Kapoor",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-09-22T12:13:59.887Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0473",
+  "firmId": "firm_northgate",
+  "name": "Yuki Iyer",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-09-23T04:14:42.566Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0009",
+  "firmId": "firm_harbor",
+  "name": "Zainab Kapoor",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-25T05:35:04.857Z",
+  "matterId": "matter_0009"
+ },
+ {
+  "id": "lead_0186",
+  "firmId": "firm_harbor",
+  "name": "Fatima Whitfield",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-25T07:45:57.867Z",
+  "matterId": "matter_0186"
+ },
+ {
+  "id": "lead_0090",
+  "firmId": "firm_harbor",
+  "name": "Priya Haddad",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-25T20:47:05.758Z",
+  "matterId": "matter_0090"
+ },
+ {
+  "id": "lead_0253",
+  "firmId": "firm_harbor",
+  "name": "Maya Siddiqui",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-26T01:52:18.714Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0087",
+  "firmId": "firm_harbor",
+  "name": "Tariq Petrova",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-26T08:54:19.428Z",
+  "matterId": "matter_0087"
+ },
+ {
+  "id": "lead_0276",
+  "firmId": "firm_harbor",
+  "name": "Omar Tanaka",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-09-27T00:33:22.566Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0088",
+  "firmId": "firm_harbor",
+  "name": "Zainab Qureshi",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-09-27T02:08:48.133Z",
+  "matterId": "matter_0088"
+ },
+ {
+  "id": "lead_0096",
+  "firmId": "firm_harbor",
+  "name": "Fatima Ricci",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-27T13:00:19.528Z",
+  "matterId": "matter_0096"
+ },
+ {
+  "id": "lead_0213",
+  "firmId": "firm_harbor",
+  "name": "Idris Ricci",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-09-27T18:24:20.442Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0228",
+  "firmId": "firm_harbor",
+  "name": "Ines Alvarez",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-09-27T23:22:38.759Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0452",
+  "firmId": "firm_northgate",
+  "name": "Paolo Bello",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-09-28T06:07:45.602Z",
+  "matterId": "matter_0322"
+ },
+ {
+  "id": "lead_0598",
+  "firmId": "firm_northgate",
+  "name": "Marta Novak",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-09-28T09:14:14.538Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0007",
+  "firmId": "firm_harbor",
+  "name": "Omar Becker",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-28T12:17:59.460Z",
+  "matterId": "matter_0007"
+ },
+ {
+  "id": "lead_0303",
+  "firmId": "firm_harbor",
+  "name": "Kenji Chen",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-09-28T22:23:56.635Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0105",
+  "firmId": "firm_harbor",
+  "name": "Samuel Hussain",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-09-29T01:13:34.228Z",
+  "matterId": "matter_0105"
+ },
+ {
+  "id": "lead_0023",
+  "firmId": "firm_harbor",
+  "name": "Elena Kapoor",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-29T04:12:13.585Z",
+  "matterId": "matter_0023"
+ },
+ {
+  "id": "lead_0475",
+  "firmId": "firm_northgate",
+  "name": "Idris Mensah",
+  "source": "Mobile app",
+  "caseType": "Asylum",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-09-29T12:35:57.661Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0494",
+  "firmId": "firm_northgate",
+  "name": "Clara Chen",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-09-30T01:14:18.879Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0011",
+  "firmId": "firm_harbor",
+  "name": "Maya Siddiqui",
+  "source": "Phone",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-09-30T02:33:28.408Z",
+  "matterId": "matter_0011"
+ },
+ {
+  "id": "lead_0306",
+  "firmId": "firm_harbor",
+  "name": "Yuki Abrams",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-30T06:04:51.327Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0163",
+  "firmId": "firm_harbor",
+  "name": "Sofia Abrams",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-09-30T10:43:41.517Z",
+  "matterId": "matter_0163"
+ },
+ {
+  "id": "lead_0594",
+  "firmId": "firm_northgate",
+  "name": "Yuki Reyes",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-09-30T14:40:53.819Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0454",
+  "firmId": "firm_northgate",
+  "name": "Yuki Farouk",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-01T12:21:57.041Z",
+  "matterId": "matter_0324"
+ },
+ {
+  "id": "lead_0305",
+  "firmId": "firm_harbor",
+  "name": "Amara Chen",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-10-01T19:14:09.392Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0227",
+  "firmId": "firm_harbor",
+  "name": "Omar Reyes",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-10-02T11:29:00.892Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0139",
+  "firmId": "firm_harbor",
+  "name": "Tariq Tanaka",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-03T08:41:52.090Z",
+  "matterId": "matter_0139"
+ },
+ {
+  "id": "lead_0109",
+  "firmId": "firm_harbor",
+  "name": "Ines Tanaka",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-03T08:47:06.065Z",
+  "matterId": "matter_0109"
+ },
+ {
+  "id": "lead_0405",
+  "firmId": "firm_northgate",
+  "name": "Mateo Alvarez",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-03T21:11:07.203Z",
+  "matterId": "matter_0275"
+ },
+ {
+  "id": "lead_0367",
+  "firmId": "firm_northgate",
+  "name": "Daniel Lindqvist",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-10-04T00:12:00.867Z",
+  "matterId": "matter_0237"
+ },
+ {
+  "id": "lead_0221",
+  "firmId": "firm_harbor",
+  "name": "Daniel Petrova",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-10-04T14:18:54.268Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0209",
+  "firmId": "firm_harbor",
+  "name": "Sofia Hussain",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-06T00:57:22.902Z",
+  "matterId": "matter_0209"
+ },
+ {
+  "id": "lead_0136",
+  "firmId": "firm_harbor",
+  "name": "Jonah Kapoor",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-06T05:28:30.218Z",
+  "matterId": "matter_0136"
+ },
+ {
+  "id": "lead_0235",
+  "firmId": "firm_harbor",
+  "name": "Maya Tanaka",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-07T08:44:08.906Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0121",
+  "firmId": "firm_harbor",
+  "name": "Fatima Shah",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-08T03:35:12.094Z",
+  "matterId": "matter_0121"
+ },
+ {
+  "id": "lead_0600",
+  "firmId": "firm_northgate",
+  "name": "Mei Haddad",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-10-08T11:38:46.317Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0052",
+  "firmId": "firm_harbor",
+  "name": "Dev Petrova",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-09T13:20:45.339Z",
+  "matterId": "matter_0052"
+ },
+ {
+  "id": "lead_0298",
+  "firmId": "firm_harbor",
+  "name": "Kenji Sato",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-10-09T15:47:27.308Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0556",
+  "firmId": "firm_northgate",
+  "name": "Jonah Haddad",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-10-10T19:36:05.218Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0159",
+  "firmId": "firm_harbor",
+  "name": "Jonah Mensah",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-11T09:05:19.500Z",
+  "matterId": "matter_0159"
+ },
+ {
+  "id": "lead_0197",
+  "firmId": "firm_harbor",
+  "name": "Sofia Farouk",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-11T09:24:43.292Z",
+  "matterId": "matter_0197"
+ },
+ {
+  "id": "lead_0265",
+  "firmId": "firm_harbor",
+  "name": "Luis Reyes",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-10-12T15:07:56.910Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0031",
+  "firmId": "firm_harbor",
+  "name": "Viktor Osei",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-12T18:30:07.068Z",
+  "matterId": "matter_0031"
+ },
+ {
+  "id": "lead_0140",
+  "firmId": "firm_harbor",
+  "name": "Yuki Whitfield",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-13T05:05:43.414Z",
+  "matterId": "matter_0140"
+ },
+ {
+  "id": "lead_0288",
+  "firmId": "firm_harbor",
+  "name": "Ines Okafor",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-13T18:27:34.683Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0278",
+  "firmId": "firm_harbor",
+  "name": "Paolo Mensah",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-10-14T15:09:47.696Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0259",
+  "firmId": "firm_harbor",
+  "name": "Paolo Hussain",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-10-15T01:34:29.599Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0287",
+  "firmId": "firm_harbor",
+  "name": "Viktor Alvarez",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-15T02:44:20.600Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0520",
+  "firmId": "firm_northgate",
+  "name": "Elena Farouk",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-16T18:15:39.215Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0460",
+  "firmId": "firm_northgate",
+  "name": "Luis Lindqvist",
+  "source": "Referral",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-10-17T03:14:33.691Z",
+  "matterId": "matter_0330"
+ },
+ {
+  "id": "lead_0472",
+  "firmId": "firm_northgate",
+  "name": "Leila Bello",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-17T11:58:18.291Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0210",
+  "firmId": "firm_harbor",
+  "name": "Dev Abrams",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-18T06:27:15.422Z",
+  "matterId": "matter_0210"
+ },
+ {
+  "id": "lead_0001",
+  "firmId": "firm_harbor",
+  "name": "Viktor Tanaka",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-18T10:34:44.618Z",
+  "matterId": "matter_0001"
+ },
+ {
+  "id": "lead_0204",
+  "firmId": "firm_harbor",
+  "name": "Elena Farouk",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-10-18T22:02:53.533Z",
+  "matterId": "matter_0204"
+ },
+ {
+  "id": "lead_0231",
+  "firmId": "firm_harbor",
+  "name": "Ines Mensah",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-19T02:19:08.636Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0184",
+  "firmId": "firm_harbor",
+  "name": "Priya Duarte",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-19T15:46:58.506Z",
+  "matterId": "matter_0184"
+ },
+ {
+  "id": "lead_0117",
+  "firmId": "firm_harbor",
+  "name": "Yuki Rahman",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-19T17:56:48.813Z",
+  "matterId": "matter_0117"
+ },
+ {
+  "id": "lead_0294",
+  "firmId": "firm_harbor",
+  "name": "Amara Alvarez",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-10-20T07:14:20.767Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0026",
+  "firmId": "firm_harbor",
+  "name": "Daniel Baptiste",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-20T13:10:00.082Z",
+  "matterId": "matter_0026"
+ },
+ {
+  "id": "lead_0243",
+  "firmId": "firm_harbor",
+  "name": "Viktor Qureshi",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-10-21T18:36:55.319Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0292",
+  "firmId": "firm_harbor",
+  "name": "Andre Farouk",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "LOST",
+  "createdAt": "2026-10-21T23:40:22.893Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0329",
+  "firmId": "firm_harbor",
+  "name": "Jonah Reyes",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-22T07:28:40.006Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0392",
+  "firmId": "firm_northgate",
+  "name": "Marta Petrova",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-10-22T09:54:09.013Z",
+  "matterId": "matter_0262"
+ },
+ {
+  "id": "lead_0576",
+  "firmId": "firm_northgate",
+  "name": "Hannah Shah",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-22T10:34:00.304Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0181",
+  "firmId": "firm_harbor",
+  "name": "Noor Kowalski",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-10-22T15:38:47.201Z",
+  "matterId": "matter_0181"
+ },
+ {
+  "id": "lead_0373",
+  "firmId": "firm_northgate",
+  "name": "Tariq Reyes",
+  "source": "Phone",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-10-22T16:04:47.414Z",
+  "matterId": "matter_0243"
+ },
+ {
+  "id": "lead_0179",
+  "firmId": "firm_harbor",
+  "name": "Fatima Lindqvist",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-22T20:17:19.660Z",
+  "matterId": "matter_0179"
+ },
+ {
+  "id": "lead_0270",
+  "firmId": "firm_harbor",
+  "name": "Clara Qureshi",
+  "source": "Phone",
+  "caseType": "EB-1A",
+  "status": "LOST",
+  "createdAt": "2026-10-23T03:15:49.825Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0081",
+  "firmId": "firm_harbor",
+  "name": "Maya Abrams",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-10-23T08:23:33.269Z",
+  "matterId": "matter_0081"
+ },
+ {
+  "id": "lead_0174",
+  "firmId": "firm_harbor",
+  "name": "Andre Shah",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-23T19:40:11.948Z",
+  "matterId": "matter_0174"
+ },
+ {
+  "id": "lead_0521",
+  "firmId": "firm_northgate",
+  "name": "Jonah Reyes",
+  "source": "Phone",
+  "caseType": "Naturalization",
+  "status": "LOST",
+  "createdAt": "2026-10-23T22:17:29.930Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0036",
+  "firmId": "firm_harbor",
+  "name": "Grace Chen",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-23T22:27:08.458Z",
+  "matterId": "matter_0036"
+ },
+ {
+  "id": "lead_0539",
+  "firmId": "firm_northgate",
+  "name": "Maya Alvarez",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-10-24T04:39:02.601Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0307",
+  "firmId": "firm_harbor",
+  "name": "Ravi Iyer",
+  "source": "Phone",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-10-24T18:40:08.663Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0320",
+  "firmId": "firm_harbor",
+  "name": "Mei Lindqvist",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-10-25T09:37:00.577Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0176",
+  "firmId": "firm_harbor",
+  "name": "Yuki Chen",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-10-25T11:56:43.437Z",
+  "matterId": "matter_0176"
+ },
+ {
+  "id": "lead_0242",
+  "firmId": "firm_harbor",
+  "name": "Ravi Petrova",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-10-25T21:16:16.021Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0378",
+  "firmId": "firm_northgate",
+  "name": "Omar Petrova",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-10-26T00:08:51.329Z",
+  "matterId": "matter_0248"
+ },
+ {
+  "id": "lead_0299",
+  "firmId": "firm_harbor",
+  "name": "Luis Bello",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-26T00:09:25.474Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0106",
+  "firmId": "firm_harbor",
+  "name": "Mei Kowalski",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-10-26T01:59:13.757Z",
+  "matterId": "matter_0106"
+ },
+ {
+  "id": "lead_0192",
+  "firmId": "firm_harbor",
+  "name": "Mateo Baptiste",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-26T06:02:29.064Z",
+  "matterId": "matter_0192"
+ },
+ {
+  "id": "lead_0484",
+  "firmId": "firm_northgate",
+  "name": "Marta Alvarez",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-10-27T01:45:55.696Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0362",
+  "firmId": "firm_northgate",
+  "name": "Andre Abrams",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-27T04:48:03.595Z",
+  "matterId": "matter_0232"
+ },
+ {
+  "id": "lead_0566",
+  "firmId": "firm_northgate",
+  "name": "Omar Mensah",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-10-27T18:46:12.256Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0111",
+  "firmId": "firm_harbor",
+  "name": "Priya Qureshi",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-10-28T00:39:15.952Z",
+  "matterId": "matter_0111"
+ },
+ {
+  "id": "lead_0547",
+  "firmId": "firm_northgate",
+  "name": "Viktor Sato",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "LOST",
+  "createdAt": "2026-10-29T10:22:53.268Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0222",
+  "firmId": "firm_harbor",
+  "name": "Idris Bello",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "LOST",
+  "createdAt": "2026-10-29T20:07:57.604Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0351",
+  "firmId": "firm_northgate",
+  "name": "Priya Reyes",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-10-30T00:57:53.442Z",
+  "matterId": "matter_0221"
+ },
+ {
+  "id": "lead_0291",
+  "firmId": "firm_harbor",
+  "name": "Fatima Abrams",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-10-30T07:03:41.127Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0057",
+  "firmId": "firm_harbor",
+  "name": "Noor Abrams",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-30T09:05:59.132Z",
+  "matterId": "matter_0057"
+ },
+ {
+  "id": "lead_0388",
+  "firmId": "firm_northgate",
+  "name": "Amara Okafor",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-10-31T02:03:54.873Z",
+  "matterId": "matter_0258"
+ },
+ {
+  "id": "lead_0551",
+  "firmId": "firm_northgate",
+  "name": "Jonah Shah",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "LOST",
+  "createdAt": "2026-10-31T05:39:14.596Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0196",
+  "firmId": "firm_harbor",
+  "name": "Paolo Baptiste",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-10-31T11:30:13.342Z",
+  "matterId": "matter_0196"
+ },
+ {
+  "id": "lead_0137",
+  "firmId": "firm_harbor",
+  "name": "Mei Tanaka",
+  "source": "Referral",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-01T07:46:14.228Z",
+  "matterId": "matter_0137"
+ },
+ {
+  "id": "lead_0148",
+  "firmId": "firm_harbor",
+  "name": "Leila Abrams",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-11-01T08:03:28.620Z",
+  "matterId": "matter_0148"
+ },
+ {
+  "id": "lead_0182",
+  "firmId": "firm_harbor",
+  "name": "Sofia Rahman",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-01T18:25:08.699Z",
+  "matterId": "matter_0182"
+ },
+ {
+  "id": "lead_0537",
+  "firmId": "firm_northgate",
+  "name": "Leila Novak",
+  "source": "Website",
+  "caseType": "Family",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-01T21:57:33.750Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0164",
+  "firmId": "firm_harbor",
+  "name": "Luis Alvarez",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-02T10:28:41.877Z",
+  "matterId": "matter_0164"
+ },
+ {
+  "id": "lead_0503",
+  "firmId": "firm_northgate",
+  "name": "Mateo Ricci",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "LOST",
+  "createdAt": "2026-11-03T01:16:08.064Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0113",
+  "firmId": "firm_harbor",
+  "name": "Grace Shah",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-03T06:00:08.535Z",
+  "matterId": "matter_0113"
+ },
+ {
+  "id": "lead_0019",
+  "firmId": "firm_harbor",
+  "name": "Mei Sato",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-03T10:37:39.274Z",
+  "matterId": "matter_0019"
+ },
+ {
+  "id": "lead_0152",
+  "firmId": "firm_harbor",
+  "name": "Paolo Farouk",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-03T22:35:33.296Z",
+  "matterId": "matter_0152"
+ },
+ {
+  "id": "lead_0120",
+  "firmId": "firm_harbor",
+  "name": "Paolo Duarte",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-04T06:09:09.512Z",
+  "matterId": "matter_0120"
+ },
+ {
+  "id": "lead_0056",
+  "firmId": "firm_harbor",
+  "name": "Luis Osei",
+  "source": "Referral",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-11-05T06:05:13.293Z",
+  "matterId": "matter_0056"
+ },
+ {
+  "id": "lead_0110",
+  "firmId": "firm_harbor",
+  "name": "Leila Kapoor",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-05T06:59:53.208Z",
+  "matterId": "matter_0110"
+ },
+ {
+  "id": "lead_0068",
+  "firmId": "firm_harbor",
+  "name": "Samuel Reyes",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-05T10:13:41.070Z",
+  "matterId": "matter_0068"
+ },
+ {
+  "id": "lead_0071",
+  "firmId": "firm_harbor",
+  "name": "Maya Bello",
+  "source": "Website",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-05T12:24:07.962Z",
+  "matterId": "matter_0071"
+ },
+ {
+  "id": "lead_0032",
+  "firmId": "firm_harbor",
+  "name": "Jonah Haddad",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-11-07T00:50:32.693Z",
+  "matterId": "matter_0032"
+ },
+ {
+  "id": "lead_0038",
+  "firmId": "firm_harbor",
+  "name": "Maya Osei",
+  "source": "Referral",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-11-07T04:21:44.159Z",
+  "matterId": "matter_0038"
+ },
+ {
+  "id": "lead_0445",
+  "firmId": "firm_northgate",
+  "name": "Mei Farouk",
+  "source": "Website",
+  "caseType": "Naturalization",
+  "status": "RETAINED",
+  "createdAt": "2026-11-07T11:15:34.023Z",
+  "matterId": "matter_0315"
+ },
+ {
+  "id": "lead_0268",
+  "firmId": "firm_harbor",
+  "name": "Tariq Haddad",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "LOST",
+  "createdAt": "2026-11-07T13:30:39.563Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0191",
+  "firmId": "firm_harbor",
+  "name": "Mateo Haddad",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "RETAINED",
+  "createdAt": "2026-11-08T14:46:33.167Z",
+  "matterId": "matter_0191"
+ },
+ {
+  "id": "lead_0319",
+  "firmId": "firm_harbor",
+  "name": "Tariq Kapoor",
+  "source": "Mobile app",
+  "caseType": "O-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-08T20:56:48.712Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0083",
+  "firmId": "firm_harbor",
+  "name": "Noor Okafor",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "RETAINED",
+  "createdAt": "2026-11-10T00:57:48.627Z",
+  "matterId": "matter_0083"
+ },
+ {
+  "id": "lead_0061",
+  "firmId": "firm_harbor",
+  "name": "Priya Okafor",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-11-11T00:45:30.229Z",
+  "matterId": "matter_0061"
+ },
+ {
+  "id": "lead_0333",
+  "firmId": "firm_harbor",
+  "name": "Idris Iyer",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-12T14:37:35.814Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0444",
+  "firmId": "firm_northgate",
+  "name": "Viktor Duarte",
+  "source": "Phone",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-11-12T22:40:28.219Z",
+  "matterId": "matter_0314"
+ },
+ {
+  "id": "lead_0115",
+  "firmId": "firm_harbor",
+  "name": "Yuki Whitfield",
+  "source": "Phone",
+  "caseType": "L-1",
+  "status": "RETAINED",
+  "createdAt": "2026-11-13T12:11:30.278Z",
+  "matterId": "matter_0115"
+ },
+ {
+  "id": "lead_0493",
+  "firmId": "firm_northgate",
+  "name": "Daniel Duarte",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "NEW",
+  "createdAt": "2026-11-13T22:49:44.137Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0284",
+  "firmId": "firm_harbor",
+  "name": "Mei Fontaine",
+  "source": "Phone",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-14T04:16:24.535Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0084",
+  "firmId": "firm_harbor",
+  "name": "Samuel Ricci",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-14T07:40:23.816Z",
+  "matterId": "matter_0084"
+ },
+ {
+  "id": "lead_0286",
+  "firmId": "firm_harbor",
+  "name": "Clara Okafor",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-14T12:31:34.437Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0187",
+  "firmId": "firm_harbor",
+  "name": "Zainab Petrova",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "RETAINED",
+  "createdAt": "2026-11-14T18:01:28.168Z",
+  "matterId": "matter_0187"
+ },
+ {
+  "id": "lead_0236",
+  "firmId": "firm_harbor",
+  "name": "Sofia Duarte",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "NEW",
+  "createdAt": "2026-11-14T23:20:27.476Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0385",
+  "firmId": "firm_northgate",
+  "name": "Maya Mensah",
+  "source": "Phone",
+  "caseType": "Family",
+  "status": "RETAINED",
+  "createdAt": "2026-11-15T08:30:23.319Z",
+  "matterId": "matter_0255"
+ },
+ {
+  "id": "lead_0098",
+  "firmId": "firm_harbor",
+  "name": "Kenji Shah",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "RETAINED",
+  "createdAt": "2026-11-15T12:55:24.114Z",
+  "matterId": "matter_0098"
+ },
+ {
+  "id": "lead_0506",
+  "firmId": "firm_northgate",
+  "name": "Luis Moretti",
+  "source": "Referral",
+  "caseType": "Family",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-16T15:40:43.164Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0558",
+  "firmId": "firm_northgate",
+  "name": "Viktor Osei",
+  "source": "Mobile app",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-17T08:45:43.819Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0364",
+  "firmId": "firm_northgate",
+  "name": "Omar Qureshi",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "RETAINED",
+  "createdAt": "2026-11-19T09:13:03.599Z",
+  "matterId": "matter_0234"
+ },
+ {
+  "id": "lead_0246",
+  "firmId": "firm_harbor",
+  "name": "Daniel Duarte",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-20T06:57:36.844Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0335",
+  "firmId": "firm_harbor",
+  "name": "Jonah Alvarez",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-20T09:53:33.284Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0244",
+  "firmId": "firm_harbor",
+  "name": "Idris Sato",
+  "source": "Mobile app",
+  "caseType": "TN",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-20T22:03:49.890Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0317",
+  "firmId": "firm_harbor",
+  "name": "Ravi Reyes",
+  "source": "Mobile app",
+  "caseType": "EB-1A",
+  "status": "NEW",
+  "createdAt": "2026-11-21T02:40:25.586Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0338",
+  "firmId": "firm_harbor",
+  "name": "Jonah Sato",
+  "source": "Referral",
+  "caseType": "O-1",
+  "status": "NEW",
+  "createdAt": "2026-11-21T04:17:32.647Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0300",
+  "firmId": "firm_harbor",
+  "name": "Zainab Tanaka",
+  "source": "Phone",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-21T04:43:41.527Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0225",
+  "firmId": "firm_harbor",
+  "name": "Marta Siddiqui",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "NEW",
+  "createdAt": "2026-11-21T04:53:39.436Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0332",
+  "firmId": "firm_harbor",
+  "name": "Jonah Osei",
+  "source": "Phone",
+  "caseType": "O-1",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-21T16:56:50.703Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0331",
+  "firmId": "firm_harbor",
+  "name": "Viktor Chen",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-22T02:21:22.151Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0266",
+  "firmId": "firm_harbor",
+  "name": "Noor Petrova",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-22T09:38:04.751Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0240",
+  "firmId": "firm_harbor",
+  "name": "Grace Osei",
+  "source": "Website",
+  "caseType": "L-1",
+  "status": "NEW",
+  "createdAt": "2026-11-23T02:46:30.347Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0599",
+  "firmId": "firm_northgate",
+  "name": "Mateo Becker",
+  "source": "Referral",
+  "caseType": "Naturalization",
+  "status": "NEW",
+  "createdAt": "2026-11-23T09:19:43.810Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0219",
+  "firmId": "firm_harbor",
+  "name": "Idris Becker",
+  "source": "Mobile app",
+  "caseType": "L-1",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-23T23:28:14.909Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0579",
+  "firmId": "firm_northgate",
+  "name": "Daniel Shah",
+  "source": "Website",
+  "caseType": "Asylum",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-25T05:17:43.464Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0552",
+  "firmId": "firm_northgate",
+  "name": "Zainab Alvarez",
+  "source": "Mobile app",
+  "caseType": "Family",
+  "status": "NEW",
+  "createdAt": "2026-11-25T12:21:08.491Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0560",
+  "firmId": "firm_northgate",
+  "name": "Leila Duarte",
+  "source": "Website",
+  "caseType": "H-1B",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-25T17:08:10.708Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0269",
+  "firmId": "firm_harbor",
+  "name": "Idris Farouk",
+  "source": "Referral",
+  "caseType": "H-1B",
+  "status": "CONSULT_BOOKED",
+  "createdAt": "2026-11-26T22:39:03.848Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0220",
+  "firmId": "firm_harbor",
+  "name": "Marta Farouk",
+  "source": "Website",
+  "caseType": "O-1",
+  "status": "NEW",
+  "createdAt": "2026-11-28T06:04:25.977Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0322",
+  "firmId": "firm_harbor",
+  "name": "Daniel Moretti",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-29T07:51:44.272Z",
+  "matterId": null
+ },
+ {
+  "id": "lead_0289",
+  "firmId": "firm_harbor",
+  "name": "Leila Osei",
+  "source": "Website",
+  "caseType": "EB-1A",
+  "status": "CONTACTED",
+  "createdAt": "2026-11-29T11:40:32.430Z",
+  "matterId": null
+ }
+]

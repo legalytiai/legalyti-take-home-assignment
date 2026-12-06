@@ -1,0 +1,5942 @@
+[
+ {
+  "id": "payment_0001",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0001",
+  "amount": 4375,
+  "status": "PAID",
+  "dueAt": "2026-11-10T10:34:44.618Z",
+  "paidAt": "2026-11-12T10:34:44.618Z"
+ },
+ {
+  "id": "payment_0002",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0001",
+  "amount": 4375,
+  "status": "PENDING",
+  "dueAt": "2027-01-17T10:34:44.618Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0003",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0002",
+  "amount": 1425,
+  "status": "PAID",
+  "dueAt": "2026-06-13T03:08:36.813Z",
+  "paidAt": "2026-06-24T03:08:36.813Z"
+ },
+ {
+  "id": "payment_0004",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0002",
+  "amount": 1425,
+  "status": "PAID",
+  "dueAt": "2026-08-20T03:08:36.813Z",
+  "paidAt": "2026-09-01T03:08:36.813Z"
+ },
+ {
+  "id": "payment_0005",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0003",
+  "amount": 1925,
+  "status": "PAID",
+  "dueAt": "2026-03-11T10:29:27.863Z",
+  "paidAt": "2026-03-11T10:29:27.863Z"
+ },
+ {
+  "id": "payment_0006",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0003",
+  "amount": 1925,
+  "status": "FAILED",
+  "dueAt": "2026-05-18T10:29:27.863Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0007",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0004",
+  "amount": 5075,
+  "status": "PAID",
+  "dueAt": "2026-02-23T13:30:10.258Z",
+  "paidAt": "2026-02-26T13:30:10.258Z"
+ },
+ {
+  "id": "payment_0008",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0004",
+  "amount": 5075,
+  "status": "FAILED",
+  "dueAt": "2026-05-02T13:30:10.258Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0009",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0005",
+  "amount": 1225,
+  "status": "PAID",
+  "dueAt": "2026-07-06T16:28:19.947Z",
+  "paidAt": "2026-07-12T16:28:19.947Z"
+ },
+ {
+  "id": "payment_0010",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0005",
+  "amount": 1225,
+  "status": "PAID",
+  "dueAt": "2026-09-12T16:28:19.947Z",
+  "paidAt": "2026-09-22T16:28:19.947Z"
+ },
+ {
+  "id": "payment_0011",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0006",
+  "amount": 1200,
+  "status": "PAID",
+  "dueAt": "2026-09-15T00:26:09.227Z",
+  "paidAt": "2026-09-18T00:26:09.227Z"
+ },
+ {
+  "id": "payment_0012",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0006",
+  "amount": 1200,
+  "status": "PAID",
+  "dueAt": "2026-11-22T00:26:09.227Z",
+  "paidAt": "2026-11-22T00:26:09.227Z"
+ },
+ {
+  "id": "payment_0013",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0007",
+  "amount": 5025,
+  "status": "PAID",
+  "dueAt": "2026-11-02T12:17:59.460Z",
+  "paidAt": "2026-11-12T12:17:59.460Z"
+ },
+ {
+  "id": "payment_0014",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0007",
+  "amount": 5025,
+  "status": "PENDING",
+  "dueAt": "2027-01-09T12:17:59.460Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0015",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0008",
+  "amount": 2250,
+  "status": "FAILED",
+  "dueAt": "2026-07-13T06:06:59.550Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0016",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0008",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-09-19T06:06:59.550Z",
+  "paidAt": "2026-09-18T06:06:59.550Z"
+ },
+ {
+  "id": "payment_0017",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0009",
+  "amount": 4075,
+  "status": "PAID",
+  "dueAt": "2026-10-15T05:35:04.857Z",
+  "paidAt": "2026-10-12T05:35:04.857Z"
+ },
+ {
+  "id": "payment_0018",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0009",
+  "amount": 4075,
+  "status": "PENDING",
+  "dueAt": "2026-12-22T05:35:04.857Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0019",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0010",
+  "amount": 1200,
+  "status": "PAID",
+  "dueAt": "2026-08-22T00:43:46.821Z",
+  "paidAt": "2026-08-27T00:43:46.821Z"
+ },
+ {
+  "id": "payment_0020",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0010",
+  "amount": 1200,
+  "status": "PAID",
+  "dueAt": "2026-10-29T00:43:46.821Z",
+  "paidAt": "2026-11-03T00:43:46.821Z"
+ },
+ {
+  "id": "payment_0021",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0011",
+  "amount": 5775,
+  "status": "FAILED",
+  "dueAt": "2026-10-25T02:33:28.408Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0022",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0011",
+  "amount": 5775,
+  "status": "PENDING",
+  "dueAt": "2027-01-01T02:33:28.408Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0023",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0012",
+  "amount": 4150,
+  "status": "REFUNDED",
+  "dueAt": "2026-09-14T13:16:50.071Z",
+  "paidAt": "2026-09-25T13:16:50.071Z"
+ },
+ {
+  "id": "payment_0024",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0012",
+  "amount": 4150,
+  "status": "PAID",
+  "dueAt": "2026-11-21T13:16:50.071Z",
+  "paidAt": "2026-11-26T13:16:50.071Z"
+ },
+ {
+  "id": "payment_0025",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0013",
+  "amount": 3725,
+  "status": "PAID",
+  "dueAt": "2026-04-29T01:52:16.613Z",
+  "paidAt": "2026-05-08T01:52:16.613Z"
+ },
+ {
+  "id": "payment_0026",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0013",
+  "amount": 3725,
+  "status": "PAID",
+  "dueAt": "2026-07-06T01:52:16.613Z",
+  "paidAt": "2026-07-12T01:52:16.613Z"
+ },
+ {
+  "id": "payment_0027",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0014",
+  "amount": 5900,
+  "status": "PAID",
+  "dueAt": "2026-07-12T03:58:22.778Z",
+  "paidAt": "2026-07-13T03:58:22.778Z"
+ },
+ {
+  "id": "payment_0028",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0014",
+  "amount": 5900,
+  "status": "PAID",
+  "dueAt": "2026-09-18T03:58:22.778Z",
+  "paidAt": "2026-09-26T03:58:22.778Z"
+ },
+ {
+  "id": "payment_0029",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0015",
+  "amount": 1175,
+  "status": "PAID",
+  "dueAt": "2026-01-14T21:18:35.379Z",
+  "paidAt": "2026-01-14T21:18:35.379Z"
+ },
+ {
+  "id": "payment_0030",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0015",
+  "amount": 1175,
+  "status": "PAID",
+  "dueAt": "2026-03-23T21:18:35.379Z",
+  "paidAt": "2026-03-29T21:18:35.379Z"
+ },
+ {
+  "id": "payment_0031",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0016",
+  "amount": 1975,
+  "status": "PAID",
+  "dueAt": "2026-05-12T10:05:17.494Z",
+  "paidAt": "2026-05-18T10:05:17.494Z"
+ },
+ {
+  "id": "payment_0032",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0016",
+  "amount": 1975,
+  "status": "PAID",
+  "dueAt": "2026-07-19T10:05:17.494Z",
+  "paidAt": "2026-07-20T10:05:17.494Z"
+ },
+ {
+  "id": "payment_0033",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0017",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-06-13T17:41:24.103Z",
+  "paidAt": "2026-06-19T17:41:24.103Z"
+ },
+ {
+  "id": "payment_0034",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0017",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-08-20T17:41:24.103Z",
+  "paidAt": "2026-08-22T17:41:24.103Z"
+ },
+ {
+  "id": "payment_0035",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0018",
+  "amount": 3275,
+  "status": "PAID",
+  "dueAt": "2026-09-28T08:20:28.924Z",
+  "paidAt": "2026-09-27T08:20:28.924Z"
+ },
+ {
+  "id": "payment_0036",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0018",
+  "amount": 3275,
+  "status": "PENDING",
+  "dueAt": "2026-12-05T08:20:28.924Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0037",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0019",
+  "amount": 1250,
+  "status": "PAID",
+  "dueAt": "2026-11-14T10:37:39.274Z",
+  "paidAt": "2026-11-18T10:37:39.274Z"
+ },
+ {
+  "id": "payment_0038",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0019",
+  "amount": 1250,
+  "status": "PENDING",
+  "dueAt": "2027-01-21T10:37:39.274Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0039",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0020",
+  "amount": 1200,
+  "status": "FAILED",
+  "dueAt": "2026-09-29T19:13:12.112Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0040",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0020",
+  "amount": 1200,
+  "status": "PENDING",
+  "dueAt": "2026-12-06T19:13:12.112Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0041",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0021",
+  "amount": 4950,
+  "status": "PAID",
+  "dueAt": "2026-02-24T05:32:25.216Z",
+  "paidAt": "2026-02-28T05:32:25.216Z"
+ },
+ {
+  "id": "payment_0042",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0021",
+  "amount": 4950,
+  "status": "PAID",
+  "dueAt": "2026-05-03T05:32:25.216Z",
+  "paidAt": "2026-05-10T05:32:25.216Z"
+ },
+ {
+  "id": "payment_0043",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0022",
+  "amount": 5875,
+  "status": "FAILED",
+  "dueAt": "2026-05-02T00:03:10.862Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0044",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0022",
+  "amount": 5875,
+  "status": "PAID",
+  "dueAt": "2026-07-09T00:03:10.862Z",
+  "paidAt": "2026-07-09T00:03:10.862Z"
+ },
+ {
+  "id": "payment_0045",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0023",
+  "amount": 5750,
+  "status": "PAID",
+  "dueAt": "2026-10-09T04:12:13.585Z",
+  "paidAt": "2026-10-19T04:12:13.585Z"
+ },
+ {
+  "id": "payment_0046",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0023",
+  "amount": 5750,
+  "status": "PENDING",
+  "dueAt": "2026-12-16T04:12:13.585Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0047",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0024",
+  "amount": 2925,
+  "status": "PENDING",
+  "dueAt": "2026-09-05T15:50:09.977Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0048",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0024",
+  "amount": 2925,
+  "status": "PAID",
+  "dueAt": "2026-11-12T15:50:09.977Z",
+  "paidAt": "2026-11-10T15:50:09.977Z"
+ },
+ {
+  "id": "payment_0049",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0025",
+  "amount": 3750,
+  "status": "PAID",
+  "dueAt": "2026-06-24T06:03:51.576Z",
+  "paidAt": "2026-06-30T06:03:51.576Z"
+ },
+ {
+  "id": "payment_0050",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0025",
+  "amount": 3750,
+  "status": "PAID",
+  "dueAt": "2026-08-31T06:03:51.576Z",
+  "paidAt": "2026-09-04T06:03:51.576Z"
+ },
+ {
+  "id": "payment_0051",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0026",
+  "amount": 2125,
+  "status": "FAILED",
+  "dueAt": "2026-11-04T13:10:00.082Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0052",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0026",
+  "amount": 2125,
+  "status": "PENDING",
+  "dueAt": "2027-01-11T13:10:00.082Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0053",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0027",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-05-01T13:14:05.332Z",
+  "paidAt": "2026-05-13T13:14:05.332Z"
+ },
+ {
+  "id": "payment_0054",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0027",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-07-08T13:14:05.332Z",
+  "paidAt": "2026-07-16T13:14:05.332Z"
+ },
+ {
+  "id": "payment_0055",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0028",
+  "amount": 1400,
+  "status": "PENDING",
+  "dueAt": "2026-06-18T04:04:15.517Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0056",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0028",
+  "amount": 1400,
+  "status": "PAID",
+  "dueAt": "2026-08-25T04:04:15.517Z",
+  "paidAt": "2026-08-31T04:04:15.517Z"
+ },
+ {
+  "id": "payment_0057",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0029",
+  "amount": 1175,
+  "status": "PAID",
+  "dueAt": "2026-04-14T17:14:04.124Z",
+  "paidAt": "2026-04-14T17:14:04.124Z"
+ },
+ {
+  "id": "payment_0058",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0029",
+  "amount": 1175,
+  "status": "PAID",
+  "dueAt": "2026-06-21T17:14:04.124Z",
+  "paidAt": "2026-06-26T17:14:04.124Z"
+ },
+ {
+  "id": "payment_0059",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0030",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-02-13T10:42:41.295Z",
+  "paidAt": "2026-02-19T10:42:41.295Z"
+ },
+ {
+  "id": "payment_0060",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0030",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-04-22T10:42:41.295Z",
+  "paidAt": "2026-04-23T10:42:41.295Z"
+ },
+ {
+  "id": "payment_0061",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0031",
+  "amount": 6525,
+  "status": "PAID",
+  "dueAt": "2026-10-27T18:30:07.068Z",
+  "paidAt": "2026-11-01T18:30:07.068Z"
+ },
+ {
+  "id": "payment_0062",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0031",
+  "amount": 6525,
+  "status": "PENDING",
+  "dueAt": "2027-01-03T18:30:07.068Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0063",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0032",
+  "amount": 3250,
+  "status": "PENDING",
+  "dueAt": "2026-12-01T00:50:32.693Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0064",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0032",
+  "amount": 3250,
+  "status": "PENDING",
+  "dueAt": "2027-02-07T00:50:32.693Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0065",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0033",
+  "amount": 2925,
+  "status": "PAID",
+  "dueAt": "2026-04-19T04:24:26.719Z",
+  "paidAt": "2026-04-28T04:24:26.719Z"
+ },
+ {
+  "id": "payment_0066",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0033",
+  "amount": 2925,
+  "status": "PAID",
+  "dueAt": "2026-06-26T04:24:26.719Z",
+  "paidAt": "2026-06-24T04:24:26.719Z"
+ },
+ {
+  "id": "payment_0067",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0034",
+  "amount": 6450,
+  "status": "PAID",
+  "dueAt": "2026-08-16T22:36:59.960Z",
+  "paidAt": "2026-08-15T22:36:59.960Z"
+ },
+ {
+  "id": "payment_0068",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0034",
+  "amount": 6450,
+  "status": "PAID",
+  "dueAt": "2026-10-23T22:36:59.960Z",
+  "paidAt": "2026-10-26T22:36:59.960Z"
+ },
+ {
+  "id": "payment_0069",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0035",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-06-05T04:19:14.782Z",
+  "paidAt": "2026-06-08T04:19:14.782Z"
+ },
+ {
+  "id": "payment_0070",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0035",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-08-12T04:19:14.782Z",
+  "paidAt": "2026-08-10T04:19:14.782Z"
+ },
+ {
+  "id": "payment_0071",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0036",
+  "amount": 2100,
+  "status": "FAILED",
+  "dueAt": "2026-11-13T22:27:08.458Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0072",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0036",
+  "amount": 2100,
+  "status": "PENDING",
+  "dueAt": "2027-01-20T22:27:08.458Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0073",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0037",
+  "amount": 1475,
+  "status": "PENDING",
+  "dueAt": "2026-07-16T14:40:45.855Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0074",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0037",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-09-22T14:40:45.855Z",
+  "paidAt": "2026-09-30T14:40:45.855Z"
+ },
+ {
+  "id": "payment_0075",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0038",
+  "amount": 3450,
+  "status": "PENDING",
+  "dueAt": "2026-12-04T04:21:44.159Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0076",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0038",
+  "amount": 3450,
+  "status": "PENDING",
+  "dueAt": "2027-02-10T04:21:44.159Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0077",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0039",
+  "amount": 3600,
+  "status": "PAID",
+  "dueAt": "2026-09-06T14:47:48.699Z",
+  "paidAt": "2026-09-03T14:47:48.699Z"
+ },
+ {
+  "id": "payment_0078",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0039",
+  "amount": 3600,
+  "status": "REFUNDED",
+  "dueAt": "2026-11-13T14:47:48.699Z",
+  "paidAt": "2026-11-13T14:47:48.699Z"
+ },
+ {
+  "id": "payment_0079",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0040",
+  "amount": 4275,
+  "status": "PAID",
+  "dueAt": "2026-07-31T08:42:28.502Z",
+  "paidAt": "2026-08-10T08:42:28.502Z"
+ },
+ {
+  "id": "payment_0080",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0040",
+  "amount": 4275,
+  "status": "FAILED",
+  "dueAt": "2026-10-07T08:42:28.502Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0081",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0041",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-08-27T07:30:48.820Z",
+  "paidAt": "2026-09-04T07:30:48.820Z"
+ },
+ {
+  "id": "payment_0082",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0041",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-11-03T07:30:48.820Z",
+  "paidAt": "2026-11-08T07:30:48.820Z"
+ },
+ {
+  "id": "payment_0083",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0042",
+  "amount": 3650,
+  "status": "FAILED",
+  "dueAt": "2026-06-24T14:32:50.472Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0084",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0042",
+  "amount": 3650,
+  "status": "PAID",
+  "dueAt": "2026-08-31T14:32:50.472Z",
+  "paidAt": "2026-09-02T14:32:50.472Z"
+ },
+ {
+  "id": "payment_0085",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0043",
+  "amount": 1175,
+  "status": "PENDING",
+  "dueAt": "2026-09-18T09:50:00.228Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0086",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0043",
+  "amount": 1175,
+  "status": "PAID",
+  "dueAt": "2026-11-25T09:50:00.228Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0087",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0044",
+  "amount": 1850,
+  "status": "PAID",
+  "dueAt": "2026-10-20T07:35:51.277Z",
+  "paidAt": "2026-10-17T07:35:51.277Z"
+ },
+ {
+  "id": "payment_0088",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0044",
+  "amount": 1850,
+  "status": "PENDING",
+  "dueAt": "2026-12-27T07:35:51.277Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0089",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0045",
+  "amount": 6350,
+  "status": "PAID",
+  "dueAt": "2026-04-13T00:46:42.931Z",
+  "paidAt": "2026-04-10T00:46:42.931Z"
+ },
+ {
+  "id": "payment_0090",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0045",
+  "amount": 6350,
+  "status": "PAID",
+  "dueAt": "2026-06-20T00:46:42.931Z",
+  "paidAt": "2026-06-23T00:46:42.931Z"
+ },
+ {
+  "id": "payment_0091",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0046",
+  "amount": 3275,
+  "status": "PAID",
+  "dueAt": "2026-04-08T18:54:16.823Z",
+  "paidAt": "2026-04-08T18:54:16.823Z"
+ },
+ {
+  "id": "payment_0092",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0046",
+  "amount": 3275,
+  "status": "PAID",
+  "dueAt": "2026-06-15T18:54:16.823Z",
+  "paidAt": "2026-06-20T18:54:16.823Z"
+ },
+ {
+  "id": "payment_0093",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0047",
+  "amount": 5250,
+  "status": "FAILED",
+  "dueAt": "2026-04-14T17:55:17.503Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0094",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0047",
+  "amount": 5250,
+  "status": "PAID",
+  "dueAt": "2026-06-21T17:55:17.503Z",
+  "paidAt": "2026-06-21T17:55:17.503Z"
+ },
+ {
+  "id": "payment_0095",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0048",
+  "amount": 2200,
+  "status": "PAID",
+  "dueAt": "2026-07-29T10:03:00.015Z",
+  "paidAt": "2026-07-28T10:03:00.015Z"
+ },
+ {
+  "id": "payment_0096",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0048",
+  "amount": 2200,
+  "status": "PAID",
+  "dueAt": "2026-10-05T10:03:00.015Z",
+  "paidAt": "2026-10-09T10:03:00.015Z"
+ },
+ {
+  "id": "payment_0097",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0049",
+  "amount": 3925,
+  "status": "PAID",
+  "dueAt": "2026-04-25T00:16:50.709Z",
+  "paidAt": "2026-05-06T00:16:50.709Z"
+ },
+ {
+  "id": "payment_0098",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0049",
+  "amount": 3925,
+  "status": "FAILED",
+  "dueAt": "2026-07-02T00:16:50.709Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0099",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0050",
+  "amount": 6100,
+  "status": "PAID",
+  "dueAt": "2026-03-17T09:24:18.875Z",
+  "paidAt": "2026-03-23T09:24:18.875Z"
+ },
+ {
+  "id": "payment_0100",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0050",
+  "amount": 6100,
+  "status": "PAID",
+  "dueAt": "2026-05-24T09:24:18.875Z",
+  "paidAt": "2026-05-26T09:24:18.875Z"
+ },
+ {
+  "id": "payment_0101",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0051",
+  "amount": 3575,
+  "status": "PAID",
+  "dueAt": "2026-10-08T23:02:23.806Z",
+  "paidAt": "2026-10-10T23:02:23.806Z"
+ },
+ {
+  "id": "payment_0102",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0051",
+  "amount": 3575,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T23:02:23.806Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0103",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0052",
+  "amount": 5975,
+  "status": "PAID",
+  "dueAt": "2026-10-25T13:20:45.339Z",
+  "paidAt": "2026-10-24T13:20:45.339Z"
+ },
+ {
+  "id": "payment_0104",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0052",
+  "amount": 5975,
+  "status": "PENDING",
+  "dueAt": "2027-01-01T13:20:45.339Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0105",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0053",
+  "amount": 6125,
+  "status": "PAID",
+  "dueAt": "2026-01-06T04:30:09.208Z",
+  "paidAt": "2026-01-03T04:30:09.208Z"
+ },
+ {
+  "id": "payment_0106",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0053",
+  "amount": 6125,
+  "status": "PAID",
+  "dueAt": "2026-03-15T04:30:09.208Z",
+  "paidAt": "2026-03-22T04:30:09.208Z"
+ },
+ {
+  "id": "payment_0107",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0054",
+  "amount": 4150,
+  "status": "PAID",
+  "dueAt": "2026-02-23T11:04:36.239Z",
+  "paidAt": "2026-02-25T11:04:36.239Z"
+ },
+ {
+  "id": "payment_0108",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0054",
+  "amount": 4150,
+  "status": "PAID",
+  "dueAt": "2026-05-02T11:04:36.239Z",
+  "paidAt": "2026-05-06T11:04:36.239Z"
+ },
+ {
+  "id": "payment_0109",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0055",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-04-24T00:06:10.386Z",
+  "paidAt": "2026-04-27T00:06:10.386Z"
+ },
+ {
+  "id": "payment_0110",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0055",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-07-01T00:06:10.386Z",
+  "paidAt": "2026-07-09T00:06:10.386Z"
+ },
+ {
+  "id": "payment_0111",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0056",
+  "amount": 5200,
+  "status": "PAID",
+  "dueAt": "2026-11-22T06:05:13.293Z",
+  "paidAt": "2026-11-22T06:05:13.293Z"
+ },
+ {
+  "id": "payment_0112",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0056",
+  "amount": 5200,
+  "status": "PENDING",
+  "dueAt": "2027-01-29T06:05:13.293Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0113",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0057",
+  "amount": 2325,
+  "status": "PAID",
+  "dueAt": "2026-11-18T09:05:59.132Z",
+  "paidAt": "2026-11-27T09:05:59.132Z"
+ },
+ {
+  "id": "payment_0114",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0057",
+  "amount": 2325,
+  "status": "PENDING",
+  "dueAt": "2027-01-25T09:05:59.132Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0115",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0058",
+  "amount": 1500,
+  "status": "PAID",
+  "dueAt": "2026-09-29T01:26:32.296Z",
+  "paidAt": "2026-10-10T01:26:32.296Z"
+ },
+ {
+  "id": "payment_0116",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0058",
+  "amount": 1500,
+  "status": "PENDING",
+  "dueAt": "2026-12-06T01:26:32.296Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0117",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0059",
+  "amount": 2650,
+  "status": "PAID",
+  "dueAt": "2026-09-03T11:53:23.605Z",
+  "paidAt": "2026-09-15T11:53:23.605Z"
+ },
+ {
+  "id": "payment_0118",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0059",
+  "amount": 2650,
+  "status": "PAID",
+  "dueAt": "2026-11-10T11:53:23.605Z",
+  "paidAt": "2026-11-11T11:53:23.605Z"
+ },
+ {
+  "id": "payment_0119",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0060",
+  "amount": 2175,
+  "status": "PAID",
+  "dueAt": "2026-06-14T14:35:34.650Z",
+  "paidAt": "2026-06-12T14:35:34.650Z"
+ },
+ {
+  "id": "payment_0120",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0060",
+  "amount": 2175,
+  "status": "PAID",
+  "dueAt": "2026-08-21T14:35:34.650Z",
+  "paidAt": "2026-08-21T14:35:34.650Z"
+ },
+ {
+  "id": "payment_0121",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0061",
+  "amount": 4350,
+  "status": "PAID",
+  "dueAt": "2026-11-25T00:45:30.229Z",
+  "paidAt": "2026-11-25T00:45:30.229Z"
+ },
+ {
+  "id": "payment_0122",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0061",
+  "amount": 4350,
+  "status": "PENDING",
+  "dueAt": "2027-02-01T00:45:30.229Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0123",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0062",
+  "amount": 6225,
+  "status": "PAID",
+  "dueAt": "2026-03-14T19:40:35.826Z",
+  "paidAt": "2026-03-23T19:40:35.826Z"
+ },
+ {
+  "id": "payment_0124",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0062",
+  "amount": 6225,
+  "status": "PAID",
+  "dueAt": "2026-05-21T19:40:35.826Z",
+  "paidAt": "2026-05-25T19:40:35.826Z"
+ },
+ {
+  "id": "payment_0125",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0063",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-09-11T12:07:06.946Z",
+  "paidAt": "2026-09-09T12:07:06.946Z"
+ },
+ {
+  "id": "payment_0126",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0063",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-11-18T12:07:06.946Z",
+  "paidAt": "2026-11-15T12:07:06.946Z"
+ },
+ {
+  "id": "payment_0127",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0064",
+  "amount": 5700,
+  "status": "PAID",
+  "dueAt": "2025-12-23T18:57:17.339Z",
+  "paidAt": "2025-12-27T18:57:17.339Z"
+ },
+ {
+  "id": "payment_0128",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0064",
+  "amount": 5700,
+  "status": "PAID",
+  "dueAt": "2026-03-01T18:57:17.339Z",
+  "paidAt": "2026-03-04T18:57:17.339Z"
+ },
+ {
+  "id": "payment_0129",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0065",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-06-28T19:21:05.007Z",
+  "paidAt": "2026-06-28T19:21:05.007Z"
+ },
+ {
+  "id": "payment_0130",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0065",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-09-04T19:21:05.007Z",
+  "paidAt": "2026-09-01T19:21:05.007Z"
+ },
+ {
+  "id": "payment_0131",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0066",
+  "amount": 4250,
+  "status": "PENDING",
+  "dueAt": "2026-01-25T13:14:00.490Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0132",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0066",
+  "amount": 4250,
+  "status": "PAID",
+  "dueAt": "2026-04-03T13:14:00.490Z",
+  "paidAt": "2026-04-01T13:14:00.490Z"
+ },
+ {
+  "id": "payment_0133",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0067",
+  "amount": 1300,
+  "status": "FAILED",
+  "dueAt": "2026-03-20T14:40:15.659Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0134",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0067",
+  "amount": 1300,
+  "status": "PAID",
+  "dueAt": "2026-05-27T14:40:15.659Z",
+  "paidAt": "2026-05-29T14:40:15.659Z"
+ },
+ {
+  "id": "payment_0135",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0068",
+  "amount": 1375,
+  "status": "PAID",
+  "dueAt": "2026-11-16T10:13:41.070Z",
+  "paidAt": "2026-11-13T10:13:41.070Z"
+ },
+ {
+  "id": "payment_0136",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0068",
+  "amount": 1375,
+  "status": "PENDING",
+  "dueAt": "2027-01-23T10:13:41.070Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0137",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0069",
+  "amount": 2025,
+  "status": "FAILED",
+  "dueAt": "2026-02-13T16:50:47.795Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0138",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0069",
+  "amount": 2025,
+  "status": "PAID",
+  "dueAt": "2026-04-22T16:50:47.795Z",
+  "paidAt": "2026-04-30T16:50:47.795Z"
+ },
+ {
+  "id": "payment_0139",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0070",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-05-15T10:59:02.841Z",
+  "paidAt": "2026-05-24T10:59:02.841Z"
+ },
+ {
+  "id": "payment_0140",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0070",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-07-22T10:59:02.841Z",
+  "paidAt": "2026-07-28T10:59:02.841Z"
+ },
+ {
+  "id": "payment_0141",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0071",
+  "amount": 1050,
+  "status": "PAID",
+  "dueAt": "2026-11-29T12:24:07.962Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0142",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0071",
+  "amount": 1050,
+  "status": "PENDING",
+  "dueAt": "2027-02-05T12:24:07.962Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0143",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0072",
+  "amount": 4850,
+  "status": "PAID",
+  "dueAt": "2026-07-02T08:53:43.944Z",
+  "paidAt": "2026-07-09T08:53:43.944Z"
+ },
+ {
+  "id": "payment_0144",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0072",
+  "amount": 4850,
+  "status": "PAID",
+  "dueAt": "2026-09-08T08:53:43.944Z",
+  "paidAt": "2026-09-06T08:53:43.944Z"
+ },
+ {
+  "id": "payment_0145",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0073",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-09-16T15:06:41.109Z",
+  "paidAt": "2026-09-16T15:06:41.109Z"
+ },
+ {
+  "id": "payment_0146",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0073",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-11-23T15:06:41.109Z",
+  "paidAt": "2026-11-26T15:06:41.109Z"
+ },
+ {
+  "id": "payment_0147",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0074",
+  "amount": 3250,
+  "status": "PAID",
+  "dueAt": "2026-03-16T21:18:56.473Z",
+  "paidAt": "2026-03-25T21:18:56.473Z"
+ },
+ {
+  "id": "payment_0148",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0074",
+  "amount": 3250,
+  "status": "PAID",
+  "dueAt": "2026-05-23T21:18:56.473Z",
+  "paidAt": "2026-05-29T21:18:56.473Z"
+ },
+ {
+  "id": "payment_0149",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0075",
+  "amount": 3425,
+  "status": "PAID",
+  "dueAt": "2026-08-28T00:10:15.926Z",
+  "paidAt": "2026-09-05T00:10:15.926Z"
+ },
+ {
+  "id": "payment_0150",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0075",
+  "amount": 3425,
+  "status": "PAID",
+  "dueAt": "2026-11-04T00:10:15.926Z",
+  "paidAt": "2026-11-06T00:10:15.926Z"
+ },
+ {
+  "id": "payment_0151",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0076",
+  "amount": 4450,
+  "status": "PAID",
+  "dueAt": "2026-05-06T05:16:22.912Z",
+  "paidAt": "2026-05-07T05:16:22.912Z"
+ },
+ {
+  "id": "payment_0152",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0076",
+  "amount": 4450,
+  "status": "PAID",
+  "dueAt": "2026-07-13T05:16:22.912Z",
+  "paidAt": "2026-07-21T05:16:22.912Z"
+ },
+ {
+  "id": "payment_0153",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0077",
+  "amount": 2125,
+  "status": "PAID",
+  "dueAt": "2026-03-02T16:45:04.685Z",
+  "paidAt": "2026-03-12T16:45:04.685Z"
+ },
+ {
+  "id": "payment_0154",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0077",
+  "amount": 2125,
+  "status": "FAILED",
+  "dueAt": "2026-05-09T16:45:04.685Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0155",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0078",
+  "amount": 3100,
+  "status": "PAID",
+  "dueAt": "2026-02-07T13:56:41.693Z",
+  "paidAt": "2026-02-13T13:56:41.693Z"
+ },
+ {
+  "id": "payment_0156",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0078",
+  "amount": 3100,
+  "status": "PAID",
+  "dueAt": "2026-04-16T13:56:41.693Z",
+  "paidAt": "2026-04-28T13:56:41.693Z"
+ },
+ {
+  "id": "payment_0157",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0079",
+  "amount": 3775,
+  "status": "PAID",
+  "dueAt": "2026-01-12T22:37:36.244Z",
+  "paidAt": "2026-01-17T22:37:36.244Z"
+ },
+ {
+  "id": "payment_0158",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0079",
+  "amount": 3775,
+  "status": "PAID",
+  "dueAt": "2026-03-21T22:37:36.244Z",
+  "paidAt": "2026-03-28T22:37:36.244Z"
+ },
+ {
+  "id": "payment_0159",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0080",
+  "amount": 1225,
+  "status": "PENDING",
+  "dueAt": "2026-09-11T10:47:43.055Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0160",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0080",
+  "amount": 1225,
+  "status": "PAID",
+  "dueAt": "2026-11-18T10:47:43.055Z",
+  "paidAt": "2026-11-20T10:47:43.055Z"
+ },
+ {
+  "id": "payment_0161",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0081",
+  "amount": 1250,
+  "status": "PAID",
+  "dueAt": "2026-11-26T08:23:33.269Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0162",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0081",
+  "amount": 1250,
+  "status": "PENDING",
+  "dueAt": "2027-02-02T08:23:33.269Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0163",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0082",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-04-19T15:29:26.762Z",
+  "paidAt": "2026-04-28T15:29:26.762Z"
+ },
+ {
+  "id": "payment_0164",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0082",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-06-26T15:29:26.762Z",
+  "paidAt": "2026-07-01T15:29:26.762Z"
+ },
+ {
+  "id": "payment_0165",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0083",
+  "amount": 6675,
+  "status": "PENDING",
+  "dueAt": "2026-12-05T00:57:48.627Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0166",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0083",
+  "amount": 6675,
+  "status": "PENDING",
+  "dueAt": "2027-02-11T00:57:48.627Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0167",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0084",
+  "amount": 2300,
+  "status": "PENDING",
+  "dueAt": "2026-12-07T07:40:23.816Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0168",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0084",
+  "amount": 2300,
+  "status": "PENDING",
+  "dueAt": "2027-02-13T07:40:23.816Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0169",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0085",
+  "amount": 4300,
+  "status": "PAID",
+  "dueAt": "2026-08-23T17:50:08.088Z",
+  "paidAt": "2026-08-21T17:50:08.088Z"
+ },
+ {
+  "id": "payment_0170",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0085",
+  "amount": 4300,
+  "status": "PAID",
+  "dueAt": "2026-10-30T17:50:08.088Z",
+  "paidAt": "2026-10-27T17:50:08.088Z"
+ },
+ {
+  "id": "payment_0171",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0086",
+  "amount": 3250,
+  "status": "PAID",
+  "dueAt": "2026-07-06T09:39:44.420Z",
+  "paidAt": "2026-07-10T09:39:44.420Z"
+ },
+ {
+  "id": "payment_0172",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0086",
+  "amount": 3250,
+  "status": "FAILED",
+  "dueAt": "2026-09-12T09:39:44.420Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0173",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0087",
+  "amount": 3300,
+  "status": "PAID",
+  "dueAt": "2026-10-15T08:54:19.428Z",
+  "paidAt": "2026-10-12T08:54:19.428Z"
+ },
+ {
+  "id": "payment_0174",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0087",
+  "amount": 3300,
+  "status": "PENDING",
+  "dueAt": "2026-12-22T08:54:19.428Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0175",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0088",
+  "amount": 3625,
+  "status": "PAID",
+  "dueAt": "2026-10-29T02:08:48.133Z",
+  "paidAt": "2026-10-27T02:08:48.133Z"
+ },
+ {
+  "id": "payment_0176",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0088",
+  "amount": 3625,
+  "status": "PENDING",
+  "dueAt": "2027-01-05T02:08:48.133Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0177",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0089",
+  "amount": 3650,
+  "status": "PAID",
+  "dueAt": "2026-05-30T05:34:08.789Z",
+  "paidAt": "2026-05-28T05:34:08.789Z"
+ },
+ {
+  "id": "payment_0178",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0089",
+  "amount": 3650,
+  "status": "REFUNDED",
+  "dueAt": "2026-08-06T05:34:08.789Z",
+  "paidAt": "2026-08-04T05:34:08.789Z"
+ },
+ {
+  "id": "payment_0179",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0090",
+  "amount": 3300,
+  "status": "PAID",
+  "dueAt": "2026-10-11T20:47:05.758Z",
+  "paidAt": "2026-10-18T20:47:05.758Z"
+ },
+ {
+  "id": "payment_0180",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0090",
+  "amount": 3300,
+  "status": "PENDING",
+  "dueAt": "2026-12-18T20:47:05.758Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0181",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0091",
+  "amount": 4300,
+  "status": "PAID",
+  "dueAt": "2026-10-18T10:54:42.517Z",
+  "paidAt": "2026-10-28T10:54:42.517Z"
+ },
+ {
+  "id": "payment_0182",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0091",
+  "amount": 4300,
+  "status": "PENDING",
+  "dueAt": "2026-12-25T10:54:42.517Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0183",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0092",
+  "amount": 2875,
+  "status": "PAID",
+  "dueAt": "2026-10-10T07:32:19.521Z",
+  "paidAt": "2026-10-20T07:32:19.521Z"
+ },
+ {
+  "id": "payment_0184",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0092",
+  "amount": 2875,
+  "status": "PENDING",
+  "dueAt": "2026-12-17T07:32:19.521Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0185",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0093",
+  "amount": 3400,
+  "status": "FAILED",
+  "dueAt": "2026-04-20T08:34:41.415Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0186",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0093",
+  "amount": 3400,
+  "status": "FAILED",
+  "dueAt": "2026-06-27T08:34:41.415Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0187",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0094",
+  "amount": 2200,
+  "status": "PAID",
+  "dueAt": "2026-09-18T06:50:32.044Z",
+  "paidAt": "2026-09-30T06:50:32.044Z"
+ },
+ {
+  "id": "payment_0188",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0094",
+  "amount": 2200,
+  "status": "PAID",
+  "dueAt": "2026-11-25T06:50:32.044Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0189",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0095",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-10-20T09:34:22.121Z",
+  "paidAt": "2026-10-25T09:34:22.121Z"
+ },
+ {
+  "id": "payment_0190",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0095",
+  "amount": 1700,
+  "status": "PENDING",
+  "dueAt": "2026-12-27T09:34:22.121Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0191",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0096",
+  "amount": 1200,
+  "status": "PAID",
+  "dueAt": "2026-11-02T13:00:19.528Z",
+  "paidAt": "2026-10-30T13:00:19.528Z"
+ },
+ {
+  "id": "payment_0192",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0096",
+  "amount": 1200,
+  "status": "PENDING",
+  "dueAt": "2027-01-09T13:00:19.528Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0193",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0097",
+  "amount": 1450,
+  "status": "PENDING",
+  "dueAt": "2026-02-17T03:09:44.295Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0194",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0097",
+  "amount": 1450,
+  "status": "PAID",
+  "dueAt": "2026-04-26T03:09:44.295Z",
+  "paidAt": "2026-05-03T03:09:44.295Z"
+ },
+ {
+  "id": "payment_0195",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0098",
+  "amount": 2350,
+  "status": "PENDING",
+  "dueAt": "2026-12-06T12:55:24.114Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0196",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0098",
+  "amount": 2350,
+  "status": "PENDING",
+  "dueAt": "2027-02-12T12:55:24.114Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0197",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0099",
+  "amount": 1400,
+  "status": "PAID",
+  "dueAt": "2026-09-28T21:00:49.410Z",
+  "paidAt": "2026-09-25T21:00:49.410Z"
+ },
+ {
+  "id": "payment_0198",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0099",
+  "amount": 1400,
+  "status": "PENDING",
+  "dueAt": "2026-12-05T21:00:49.410Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0199",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0100",
+  "amount": 6325,
+  "status": "PAID",
+  "dueAt": "2025-12-24T18:59:19.054Z",
+  "paidAt": "2025-12-24T18:59:19.054Z"
+ },
+ {
+  "id": "payment_0200",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0100",
+  "amount": 6325,
+  "status": "PAID",
+  "dueAt": "2026-03-02T18:59:19.054Z",
+  "paidAt": "2026-03-14T18:59:19.054Z"
+ },
+ {
+  "id": "payment_0201",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0101",
+  "amount": 6750,
+  "status": "PAID",
+  "dueAt": "2026-09-13T16:16:39.090Z",
+  "paidAt": "2026-09-23T16:16:39.090Z"
+ },
+ {
+  "id": "payment_0202",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0101",
+  "amount": 6750,
+  "status": "PAID",
+  "dueAt": "2026-11-20T16:16:39.090Z",
+  "paidAt": "2026-11-18T16:16:39.090Z"
+ },
+ {
+  "id": "payment_0203",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0102",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-08-13T05:56:28.235Z",
+  "paidAt": "2026-08-12T05:56:28.235Z"
+ },
+ {
+  "id": "payment_0204",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0102",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-10-20T05:56:28.235Z",
+  "paidAt": "2026-10-31T05:56:28.235Z"
+ },
+ {
+  "id": "payment_0205",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0103",
+  "amount": 4475,
+  "status": "FAILED",
+  "dueAt": "2026-03-28T02:22:43.103Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0206",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0103",
+  "amount": 4475,
+  "status": "PAID",
+  "dueAt": "2026-06-04T02:22:43.103Z",
+  "paidAt": "2026-06-13T02:22:43.103Z"
+ },
+ {
+  "id": "payment_0207",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0104",
+  "amount": 3200,
+  "status": "FAILED",
+  "dueAt": "2026-03-05T05:52:01.540Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0208",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0104",
+  "amount": 3200,
+  "status": "PAID",
+  "dueAt": "2026-05-12T05:52:01.540Z",
+  "paidAt": "2026-05-24T05:52:01.540Z"
+ },
+ {
+  "id": "payment_0209",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0105",
+  "amount": 1375,
+  "status": "PAID",
+  "dueAt": "2026-11-02T01:13:34.228Z",
+  "paidAt": "2026-11-07T01:13:34.228Z"
+ },
+ {
+  "id": "payment_0210",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0105",
+  "amount": 1375,
+  "status": "PENDING",
+  "dueAt": "2027-01-09T01:13:34.228Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0211",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0106",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-11-27T01:59:13.757Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0212",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0106",
+  "amount": 1475,
+  "status": "PENDING",
+  "dueAt": "2027-02-03T01:59:13.757Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0213",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0107",
+  "amount": 2775,
+  "status": "PAID",
+  "dueAt": "2026-03-13T18:37:29.598Z",
+  "paidAt": "2026-03-15T18:37:29.598Z"
+ },
+ {
+  "id": "payment_0214",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0107",
+  "amount": 2775,
+  "status": "PAID",
+  "dueAt": "2026-05-20T18:37:29.598Z",
+  "paidAt": "2026-05-25T18:37:29.598Z"
+ },
+ {
+  "id": "payment_0215",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0108",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-09-18T19:44:23.273Z",
+  "paidAt": "2026-09-19T19:44:23.273Z"
+ },
+ {
+  "id": "payment_0216",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0108",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-11-25T19:44:23.273Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0217",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0109",
+  "amount": 1725,
+  "status": "PAID",
+  "dueAt": "2026-10-24T08:47:06.065Z",
+  "paidAt": "2026-10-25T08:47:06.065Z"
+ },
+ {
+  "id": "payment_0218",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0109",
+  "amount": 1725,
+  "status": "PENDING",
+  "dueAt": "2026-12-31T08:47:06.065Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0219",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0110",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-11-27T06:59:53.208Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0220",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0110",
+  "amount": 1900,
+  "status": "PENDING",
+  "dueAt": "2027-02-03T06:59:53.208Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0221",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0111",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-11-15T00:39:15.952Z",
+  "paidAt": "2026-11-17T00:39:15.952Z"
+ },
+ {
+  "id": "payment_0222",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0111",
+  "amount": 2675,
+  "status": "PENDING",
+  "dueAt": "2027-01-22T00:39:15.952Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0223",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0112",
+  "amount": 3675,
+  "status": "PAID",
+  "dueAt": "2026-09-22T05:46:59.495Z",
+  "paidAt": "2026-09-24T05:46:59.495Z"
+ },
+ {
+  "id": "payment_0224",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0112",
+  "amount": 3675,
+  "status": "PAID",
+  "dueAt": "2026-11-29T05:46:59.495Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0225",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0113",
+  "amount": 1350,
+  "status": "PAID",
+  "dueAt": "2026-11-20T06:00:08.535Z",
+  "paidAt": "2026-11-27T06:00:08.535Z"
+ },
+ {
+  "id": "payment_0226",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0113",
+  "amount": 1350,
+  "status": "PENDING",
+  "dueAt": "2027-01-27T06:00:08.535Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0227",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0114",
+  "amount": 2025,
+  "status": "PAID",
+  "dueAt": "2026-10-02T23:28:08.719Z",
+  "paidAt": "2026-10-02T23:28:08.719Z"
+ },
+ {
+  "id": "payment_0228",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0114",
+  "amount": 2025,
+  "status": "PENDING",
+  "dueAt": "2026-12-09T23:28:08.719Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0229",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0115",
+  "amount": 3175,
+  "status": "PENDING",
+  "dueAt": "2026-12-06T12:11:30.278Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0230",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0115",
+  "amount": 3175,
+  "status": "PENDING",
+  "dueAt": "2027-02-12T12:11:30.278Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0231",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0116",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-08-15T05:31:20.154Z",
+  "paidAt": "2026-08-18T05:31:20.154Z"
+ },
+ {
+  "id": "payment_0232",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0116",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-10-22T05:31:20.154Z",
+  "paidAt": "2026-10-31T05:31:20.154Z"
+ },
+ {
+  "id": "payment_0233",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0117",
+  "amount": 4400,
+  "status": "PAID",
+  "dueAt": "2026-11-01T17:56:48.813Z",
+  "paidAt": "2026-11-04T17:56:48.813Z"
+ },
+ {
+  "id": "payment_0234",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0117",
+  "amount": 4400,
+  "status": "PENDING",
+  "dueAt": "2027-01-08T17:56:48.813Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0235",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0118",
+  "amount": 1825,
+  "status": "PAID",
+  "dueAt": "2026-01-04T02:17:56.456Z",
+  "paidAt": "2026-01-14T02:17:56.456Z"
+ },
+ {
+  "id": "payment_0236",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0118",
+  "amount": 1825,
+  "status": "FAILED",
+  "dueAt": "2026-03-13T02:17:56.456Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0237",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0119",
+  "amount": 3050,
+  "status": "PAID",
+  "dueAt": "2026-01-07T02:07:12.970Z",
+  "paidAt": "2026-01-19T02:07:12.970Z"
+ },
+ {
+  "id": "payment_0238",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0119",
+  "amount": 3050,
+  "status": "PAID",
+  "dueAt": "2026-03-16T02:07:12.970Z",
+  "paidAt": "2026-03-15T02:07:12.970Z"
+ },
+ {
+  "id": "payment_0239",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0120",
+  "amount": 2325,
+  "status": "PAID",
+  "dueAt": "2026-11-26T06:09:09.512Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0240",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0120",
+  "amount": 2325,
+  "status": "PENDING",
+  "dueAt": "2027-02-02T06:09:09.512Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0241",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0121",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-10-21T03:35:12.094Z",
+  "paidAt": "2026-11-01T03:35:12.094Z"
+ },
+ {
+  "id": "payment_0242",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0121",
+  "amount": 1700,
+  "status": "PENDING",
+  "dueAt": "2026-12-28T03:35:12.094Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0243",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0122",
+  "amount": 1625,
+  "status": "PAID",
+  "dueAt": "2026-08-08T06:19:50.470Z",
+  "paidAt": "2026-08-08T06:19:50.470Z"
+ },
+ {
+  "id": "payment_0244",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0122",
+  "amount": 1625,
+  "status": "PAID",
+  "dueAt": "2026-10-15T06:19:50.470Z",
+  "paidAt": "2026-10-20T06:19:50.470Z"
+ },
+ {
+  "id": "payment_0245",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0123",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-10-03T19:41:53.720Z",
+  "paidAt": "2026-10-10T19:41:53.720Z"
+ },
+ {
+  "id": "payment_0246",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0123",
+  "amount": 1125,
+  "status": "PENDING",
+  "dueAt": "2026-12-10T19:41:53.720Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0247",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0124",
+  "amount": 4975,
+  "status": "PAID",
+  "dueAt": "2026-01-08T08:02:20.423Z",
+  "paidAt": "2026-01-14T08:02:20.423Z"
+ },
+ {
+  "id": "payment_0248",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0124",
+  "amount": 4975,
+  "status": "PAID",
+  "dueAt": "2026-03-17T08:02:20.423Z",
+  "paidAt": "2026-03-15T08:02:20.423Z"
+ },
+ {
+  "id": "payment_0249",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0125",
+  "amount": 5725,
+  "status": "PENDING",
+  "dueAt": "2026-09-04T23:09:44.406Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0250",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0125",
+  "amount": 5725,
+  "status": "PAID",
+  "dueAt": "2026-11-11T23:09:44.406Z",
+  "paidAt": "2026-11-19T23:09:44.406Z"
+ },
+ {
+  "id": "payment_0251",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0126",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-05-24T11:49:27.010Z",
+  "paidAt": "2026-05-27T11:49:27.010Z"
+ },
+ {
+  "id": "payment_0252",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0126",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-07-31T11:49:27.010Z",
+  "paidAt": "2026-08-06T11:49:27.010Z"
+ },
+ {
+  "id": "payment_0253",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0127",
+  "amount": 5325,
+  "status": "PAID",
+  "dueAt": "2026-08-05T02:14:31.259Z",
+  "paidAt": "2026-08-12T02:14:31.259Z"
+ },
+ {
+  "id": "payment_0254",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0127",
+  "amount": 5325,
+  "status": "PAID",
+  "dueAt": "2026-10-12T02:14:31.259Z",
+  "paidAt": "2026-10-12T02:14:31.259Z"
+ },
+ {
+  "id": "payment_0255",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0128",
+  "amount": 1375,
+  "status": "PAID",
+  "dueAt": "2026-02-21T11:04:07.783Z",
+  "paidAt": "2026-02-25T11:04:07.783Z"
+ },
+ {
+  "id": "payment_0256",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0128",
+  "amount": 1375,
+  "status": "PAID",
+  "dueAt": "2026-04-30T11:04:07.783Z",
+  "paidAt": "2026-04-29T11:04:07.783Z"
+ },
+ {
+  "id": "payment_0257",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0129",
+  "amount": 3800,
+  "status": "PAID",
+  "dueAt": "2026-08-14T19:54:18.646Z",
+  "paidAt": "2026-08-14T19:54:18.646Z"
+ },
+ {
+  "id": "payment_0258",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0129",
+  "amount": 3800,
+  "status": "PAID",
+  "dueAt": "2026-10-21T19:54:18.646Z",
+  "paidAt": "2026-10-26T19:54:18.646Z"
+ },
+ {
+  "id": "payment_0259",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0130",
+  "amount": 1275,
+  "status": "PAID",
+  "dueAt": "2026-09-01T18:27:31.536Z",
+  "paidAt": "2026-09-05T18:27:31.536Z"
+ },
+ {
+  "id": "payment_0260",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0130",
+  "amount": 1275,
+  "status": "PAID",
+  "dueAt": "2026-11-08T18:27:31.536Z",
+  "paidAt": "2026-11-19T18:27:31.536Z"
+ },
+ {
+  "id": "payment_0261",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0131",
+  "amount": 1250,
+  "status": "PAID",
+  "dueAt": "2026-08-13T21:46:05.669Z",
+  "paidAt": "2026-08-14T21:46:05.669Z"
+ },
+ {
+  "id": "payment_0262",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0131",
+  "amount": 1250,
+  "status": "PAID",
+  "dueAt": "2026-10-20T21:46:05.669Z",
+  "paidAt": "2026-10-23T21:46:05.669Z"
+ },
+ {
+  "id": "payment_0263",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0132",
+  "amount": 1400,
+  "status": "FAILED",
+  "dueAt": "2026-04-08T01:46:17.225Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0264",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0132",
+  "amount": 1400,
+  "status": "FAILED",
+  "dueAt": "2026-06-15T01:46:17.225Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0265",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0133",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-09-22T00:40:13.627Z",
+  "paidAt": "2026-09-20T00:40:13.627Z"
+ },
+ {
+  "id": "payment_0266",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0133",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-11-29T00:40:13.627Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0267",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0134",
+  "amount": 3875,
+  "status": "PAID",
+  "dueAt": "2026-06-04T00:04:24.186Z",
+  "paidAt": "2026-06-02T00:04:24.186Z"
+ },
+ {
+  "id": "payment_0268",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0134",
+  "amount": 3875,
+  "status": "PAID",
+  "dueAt": "2026-08-11T00:04:24.186Z",
+  "paidAt": "2026-08-10T00:04:24.186Z"
+ },
+ {
+  "id": "payment_0269",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0135",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-05-02T02:22:22.790Z",
+  "paidAt": "2026-05-06T02:22:22.790Z"
+ },
+ {
+  "id": "payment_0270",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0135",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-07-09T02:22:22.790Z",
+  "paidAt": "2026-07-09T02:22:22.790Z"
+ },
+ {
+  "id": "payment_0271",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0136",
+  "amount": 5725,
+  "status": "PAID",
+  "dueAt": "2026-10-20T05:28:30.218Z",
+  "paidAt": "2026-10-19T05:28:30.218Z"
+ },
+ {
+  "id": "payment_0272",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0136",
+  "amount": 5725,
+  "status": "PENDING",
+  "dueAt": "2026-12-27T05:28:30.218Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0273",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0137",
+  "amount": 1375,
+  "status": "PENDING",
+  "dueAt": "2026-12-07T07:46:14.228Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0274",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0137",
+  "amount": 1375,
+  "status": "PENDING",
+  "dueAt": "2027-02-13T07:46:14.228Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0275",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0138",
+  "amount": 1450,
+  "status": "PAID",
+  "dueAt": "2026-09-11T08:02:32.069Z",
+  "paidAt": "2026-09-10T08:02:32.069Z"
+ },
+ {
+  "id": "payment_0276",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0138",
+  "amount": 1450,
+  "status": "PAID",
+  "dueAt": "2026-11-18T08:02:32.069Z",
+  "paidAt": "2026-11-24T08:02:32.069Z"
+ },
+ {
+  "id": "payment_0277",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0139",
+  "amount": 3675,
+  "status": "PAID",
+  "dueAt": "2026-10-20T08:41:52.090Z",
+  "paidAt": "2026-10-26T08:41:52.090Z"
+ },
+ {
+  "id": "payment_0278",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0139",
+  "amount": 3675,
+  "status": "PENDING",
+  "dueAt": "2026-12-27T08:41:52.090Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0279",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0140",
+  "amount": 2925,
+  "status": "PAID",
+  "dueAt": "2026-10-27T05:05:43.414Z",
+  "paidAt": "2026-10-27T05:05:43.414Z"
+ },
+ {
+  "id": "payment_0280",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0140",
+  "amount": 2925,
+  "status": "PENDING",
+  "dueAt": "2027-01-03T05:05:43.414Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0281",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0141",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-03-29T20:16:28.987Z",
+  "paidAt": "2026-03-30T20:16:28.987Z"
+ },
+ {
+  "id": "payment_0282",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0141",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-06-05T20:16:28.987Z",
+  "paidAt": "2026-06-08T20:16:28.987Z"
+ },
+ {
+  "id": "payment_0283",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0142",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-06-15T11:53:44.425Z",
+  "paidAt": "2026-06-14T11:53:44.425Z"
+ },
+ {
+  "id": "payment_0284",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0142",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-08-22T11:53:44.425Z",
+  "paidAt": "2026-08-31T11:53:44.425Z"
+ },
+ {
+  "id": "payment_0285",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0143",
+  "amount": 3350,
+  "status": "PAID",
+  "dueAt": "2026-09-26T03:59:34.544Z",
+  "paidAt": "2026-10-05T03:59:34.544Z"
+ },
+ {
+  "id": "payment_0286",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0143",
+  "amount": 3350,
+  "status": "PENDING",
+  "dueAt": "2026-12-03T03:59:34.544Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0287",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0144",
+  "amount": 3575,
+  "status": "PAID",
+  "dueAt": "2026-09-27T20:22:48.158Z",
+  "paidAt": "2026-10-07T20:22:48.158Z"
+ },
+ {
+  "id": "payment_0288",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0144",
+  "amount": 3575,
+  "status": "PENDING",
+  "dueAt": "2026-12-04T20:22:48.158Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0289",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0145",
+  "amount": 5400,
+  "status": "PAID",
+  "dueAt": "2026-09-12T02:52:31.375Z",
+  "paidAt": "2026-09-14T02:52:31.375Z"
+ },
+ {
+  "id": "payment_0290",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0145",
+  "amount": 5400,
+  "status": "PAID",
+  "dueAt": "2026-11-19T02:52:31.375Z",
+  "paidAt": "2026-11-19T02:52:31.375Z"
+ },
+ {
+  "id": "payment_0291",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0146",
+  "amount": 1425,
+  "status": "PAID",
+  "dueAt": "2026-09-13T10:48:44.308Z",
+  "paidAt": "2026-09-16T10:48:44.308Z"
+ },
+ {
+  "id": "payment_0292",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0146",
+  "amount": 1425,
+  "status": "PAID",
+  "dueAt": "2026-11-20T10:48:44.308Z",
+  "paidAt": "2026-11-26T10:48:44.308Z"
+ },
+ {
+  "id": "payment_0293",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0147",
+  "amount": 4575,
+  "status": "PAID",
+  "dueAt": "2026-03-12T17:00:05.820Z",
+  "paidAt": "2026-03-12T17:00:05.820Z"
+ },
+ {
+  "id": "payment_0294",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0147",
+  "amount": 4575,
+  "status": "PAID",
+  "dueAt": "2026-05-19T17:00:05.820Z",
+  "paidAt": "2026-05-26T17:00:05.820Z"
+ },
+ {
+  "id": "payment_0295",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0148",
+  "amount": 5950,
+  "status": "PAID",
+  "dueAt": "2026-11-18T08:03:28.620Z",
+  "paidAt": "2026-11-23T08:03:28.620Z"
+ },
+ {
+  "id": "payment_0296",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0148",
+  "amount": 5950,
+  "status": "PENDING",
+  "dueAt": "2027-01-25T08:03:28.620Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0297",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0149",
+  "amount": 4575,
+  "status": "PAID",
+  "dueAt": "2026-01-13T11:59:54.336Z",
+  "paidAt": "2026-01-17T11:59:54.336Z"
+ },
+ {
+  "id": "payment_0298",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0149",
+  "amount": 4575,
+  "status": "REFUNDED",
+  "dueAt": "2026-03-22T11:59:54.336Z",
+  "paidAt": "2026-03-30T11:59:54.336Z"
+ },
+ {
+  "id": "payment_0299",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0150",
+  "amount": 3550,
+  "status": "PAID",
+  "dueAt": "2026-08-12T12:36:48.745Z",
+  "paidAt": "2026-08-12T12:36:48.745Z"
+ },
+ {
+  "id": "payment_0300",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0150",
+  "amount": 3550,
+  "status": "FAILED",
+  "dueAt": "2026-10-19T12:36:48.745Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0301",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0151",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-09-22T06:05:47.482Z",
+  "paidAt": "2026-10-04T06:05:47.482Z"
+ },
+ {
+  "id": "payment_0302",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0151",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-11-29T06:05:47.482Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0303",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0152",
+  "amount": 1425,
+  "status": "PAID",
+  "dueAt": "2026-11-24T22:35:33.296Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0304",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0152",
+  "amount": 1425,
+  "status": "PENDING",
+  "dueAt": "2027-01-31T22:35:33.296Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0305",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0153",
+  "amount": 3025,
+  "status": "PAID",
+  "dueAt": "2026-01-16T18:57:14.481Z",
+  "paidAt": "2026-01-24T18:57:14.481Z"
+ },
+ {
+  "id": "payment_0306",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0153",
+  "amount": 3025,
+  "status": "PAID",
+  "dueAt": "2026-03-25T18:57:14.481Z",
+  "paidAt": "2026-04-06T18:57:14.481Z"
+ },
+ {
+  "id": "payment_0307",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0154",
+  "amount": 2975,
+  "status": "PAID",
+  "dueAt": "2026-07-23T15:27:15.362Z",
+  "paidAt": "2026-08-01T15:27:15.362Z"
+ },
+ {
+  "id": "payment_0308",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0154",
+  "amount": 2975,
+  "status": "PAID",
+  "dueAt": "2026-09-29T15:27:15.362Z",
+  "paidAt": "2026-10-04T15:27:15.362Z"
+ },
+ {
+  "id": "payment_0309",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0155",
+  "amount": 4325,
+  "status": "PAID",
+  "dueAt": "2026-03-27T14:35:17.153Z",
+  "paidAt": "2026-04-08T14:35:17.153Z"
+ },
+ {
+  "id": "payment_0310",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0155",
+  "amount": 4325,
+  "status": "PAID",
+  "dueAt": "2026-06-03T14:35:17.153Z",
+  "paidAt": "2026-06-13T14:35:17.153Z"
+ },
+ {
+  "id": "payment_0311",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0156",
+  "amount": 5900,
+  "status": "PAID",
+  "dueAt": "2026-10-12T14:15:49.525Z",
+  "paidAt": "2026-10-21T14:15:49.525Z"
+ },
+ {
+  "id": "payment_0312",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0156",
+  "amount": 5900,
+  "status": "PENDING",
+  "dueAt": "2026-12-19T14:15:49.525Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0313",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0157",
+  "amount": 4700,
+  "status": "PAID",
+  "dueAt": "2026-09-07T01:05:21.300Z",
+  "paidAt": "2026-09-10T01:05:21.300Z"
+ },
+ {
+  "id": "payment_0314",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0157",
+  "amount": 4700,
+  "status": "PAID",
+  "dueAt": "2026-11-14T01:05:21.300Z",
+  "paidAt": "2026-11-19T01:05:21.300Z"
+ },
+ {
+  "id": "payment_0315",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0158",
+  "amount": 3350,
+  "status": "FAILED",
+  "dueAt": "2026-05-12T04:53:59.476Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0316",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0158",
+  "amount": 3350,
+  "status": "PAID",
+  "dueAt": "2026-07-19T04:53:59.476Z",
+  "paidAt": "2026-07-24T04:53:59.476Z"
+ },
+ {
+  "id": "payment_0317",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0159",
+  "amount": 4025,
+  "status": "PAID",
+  "dueAt": "2026-11-13T09:05:19.500Z",
+  "paidAt": "2026-11-18T09:05:19.500Z"
+ },
+ {
+  "id": "payment_0318",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0159",
+  "amount": 4025,
+  "status": "PENDING",
+  "dueAt": "2027-01-20T09:05:19.500Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0319",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0160",
+  "amount": 3275,
+  "status": "PAID",
+  "dueAt": "2026-09-09T13:58:44.059Z",
+  "paidAt": "2026-09-14T13:58:44.059Z"
+ },
+ {
+  "id": "payment_0320",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0160",
+  "amount": 3275,
+  "status": "PAID",
+  "dueAt": "2026-11-16T13:58:44.059Z",
+  "paidAt": "2026-11-19T13:58:44.059Z"
+ },
+ {
+  "id": "payment_0321",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0161",
+  "amount": 1300,
+  "status": "PAID",
+  "dueAt": "2026-05-21T08:13:15.845Z",
+  "paidAt": "2026-05-31T08:13:15.845Z"
+ },
+ {
+  "id": "payment_0322",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0161",
+  "amount": 1300,
+  "status": "PAID",
+  "dueAt": "2026-07-28T08:13:15.845Z",
+  "paidAt": "2026-07-26T08:13:15.845Z"
+ },
+ {
+  "id": "payment_0323",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0162",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-02-19T12:25:36.875Z",
+  "paidAt": "2026-03-03T12:25:36.875Z"
+ },
+ {
+  "id": "payment_0324",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0162",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-04-28T12:25:36.875Z",
+  "paidAt": "2026-05-01T12:25:36.875Z"
+ },
+ {
+  "id": "payment_0325",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0163",
+  "amount": 2075,
+  "status": "PAID",
+  "dueAt": "2026-10-22T10:43:41.517Z",
+  "paidAt": "2026-10-24T10:43:41.517Z"
+ },
+ {
+  "id": "payment_0326",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0163",
+  "amount": 2075,
+  "status": "PENDING",
+  "dueAt": "2026-12-29T10:43:41.517Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0327",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0164",
+  "amount": 2350,
+  "status": "FAILED",
+  "dueAt": "2026-11-29T10:28:41.877Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0328",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0164",
+  "amount": 2350,
+  "status": "PENDING",
+  "dueAt": "2027-02-05T10:28:41.877Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0329",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0165",
+  "amount": 3025,
+  "status": "PAID",
+  "dueAt": "2026-04-06T12:08:34.920Z",
+  "paidAt": "2026-04-18T12:08:34.920Z"
+ },
+ {
+  "id": "payment_0330",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0165",
+  "amount": 3025,
+  "status": "FAILED",
+  "dueAt": "2026-06-13T12:08:34.920Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0331",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0166",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-03-23T08:23:20.623Z",
+  "paidAt": "2026-03-26T08:23:20.623Z"
+ },
+ {
+  "id": "payment_0332",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0166",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-05-30T08:23:20.623Z",
+  "paidAt": "2026-05-30T08:23:20.623Z"
+ },
+ {
+  "id": "payment_0333",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0167",
+  "amount": 5550,
+  "status": "PAID",
+  "dueAt": "2026-10-15T11:33:55.276Z",
+  "paidAt": "2026-10-24T11:33:55.276Z"
+ },
+ {
+  "id": "payment_0334",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0167",
+  "amount": 5550,
+  "status": "PENDING",
+  "dueAt": "2026-12-22T11:33:55.276Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0335",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0168",
+  "amount": 2725,
+  "status": "PAID",
+  "dueAt": "2026-04-29T12:07:42.110Z",
+  "paidAt": "2026-05-08T12:07:42.110Z"
+ },
+ {
+  "id": "payment_0336",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0168",
+  "amount": 2725,
+  "status": "FAILED",
+  "dueAt": "2026-07-06T12:07:42.110Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0337",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0169",
+  "amount": 4675,
+  "status": "PAID",
+  "dueAt": "2026-05-29T19:02:26.141Z",
+  "paidAt": "2026-06-09T19:02:26.141Z"
+ },
+ {
+  "id": "payment_0338",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0169",
+  "amount": 4675,
+  "status": "PAID",
+  "dueAt": "2026-08-05T19:02:26.141Z",
+  "paidAt": "2026-08-12T19:02:26.141Z"
+ },
+ {
+  "id": "payment_0339",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0170",
+  "amount": 3225,
+  "status": "FAILED",
+  "dueAt": "2026-04-27T00:08:09.962Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0340",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0170",
+  "amount": 3225,
+  "status": "PENDING",
+  "dueAt": "2026-07-04T00:08:09.962Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0341",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0171",
+  "amount": 5250,
+  "status": "PAID",
+  "dueAt": "2026-09-21T23:23:55.006Z",
+  "paidAt": "2026-09-22T23:23:55.006Z"
+ },
+ {
+  "id": "payment_0342",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0171",
+  "amount": 5250,
+  "status": "PENDING",
+  "dueAt": "2026-11-28T23:23:55.006Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0343",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0172",
+  "amount": 1150,
+  "status": "PAID",
+  "dueAt": "2026-05-08T18:18:48.920Z",
+  "paidAt": "2026-05-19T18:18:48.920Z"
+ },
+ {
+  "id": "payment_0344",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0172",
+  "amount": 1150,
+  "status": "PAID",
+  "dueAt": "2026-07-15T18:18:48.920Z",
+  "paidAt": "2026-07-25T18:18:48.920Z"
+ },
+ {
+  "id": "payment_0345",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0173",
+  "amount": 1350,
+  "status": "PAID",
+  "dueAt": "2026-06-21T01:13:16.217Z",
+  "paidAt": "2026-06-28T01:13:16.217Z"
+ },
+ {
+  "id": "payment_0346",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0173",
+  "amount": 1350,
+  "status": "FAILED",
+  "dueAt": "2026-08-28T01:13:16.217Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0347",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0174",
+  "amount": 2175,
+  "status": "PAID",
+  "dueAt": "2026-11-17T19:40:11.948Z",
+  "paidAt": "2026-11-20T19:40:11.948Z"
+ },
+ {
+  "id": "payment_0348",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0174",
+  "amount": 2175,
+  "status": "PENDING",
+  "dueAt": "2027-01-24T19:40:11.948Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0349",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0175",
+  "amount": 4375,
+  "status": "PAID",
+  "dueAt": "2026-08-24T03:17:59.195Z",
+  "paidAt": "2026-09-01T03:17:59.195Z"
+ },
+ {
+  "id": "payment_0350",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0175",
+  "amount": 4375,
+  "status": "PAID",
+  "dueAt": "2026-10-31T03:17:59.195Z",
+  "paidAt": "2026-11-12T03:17:59.195Z"
+ },
+ {
+  "id": "payment_0351",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0176",
+  "amount": 5550,
+  "status": "PAID",
+  "dueAt": "2026-11-21T11:56:43.437Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0352",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0176",
+  "amount": 5550,
+  "status": "PENDING",
+  "dueAt": "2027-01-28T11:56:43.437Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0353",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0177",
+  "amount": 5075,
+  "status": "PAID",
+  "dueAt": "2026-02-23T15:02:37.758Z",
+  "paidAt": "2026-03-07T15:02:37.758Z"
+ },
+ {
+  "id": "payment_0354",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0177",
+  "amount": 5075,
+  "status": "PAID",
+  "dueAt": "2026-05-02T15:02:37.758Z",
+  "paidAt": "2026-05-02T15:02:37.758Z"
+ },
+ {
+  "id": "payment_0355",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0178",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-09-23T07:20:27.700Z",
+  "paidAt": "2026-09-24T07:20:27.700Z"
+ },
+ {
+  "id": "payment_0356",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0178",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-11-30T07:20:27.700Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0357",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0179",
+  "amount": 6650,
+  "status": "PAID",
+  "dueAt": "2026-11-21T20:17:19.660Z",
+  "paidAt": "2026-11-23T20:17:19.660Z"
+ },
+ {
+  "id": "payment_0358",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0179",
+  "amount": 6650,
+  "status": "PENDING",
+  "dueAt": "2027-01-28T20:17:19.660Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0359",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0180",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-05-21T10:43:21.112Z",
+  "paidAt": "2026-06-01T10:43:21.112Z"
+ },
+ {
+  "id": "payment_0360",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0180",
+  "amount": 1475,
+  "status": "PENDING",
+  "dueAt": "2026-07-28T10:43:21.112Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0361",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0181",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-11-26T15:38:47.201Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0362",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0181",
+  "amount": 1125,
+  "status": "PENDING",
+  "dueAt": "2027-02-02T15:38:47.201Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0363",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0182",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-11-18T18:25:08.699Z",
+  "paidAt": "2026-11-28T18:25:08.699Z"
+ },
+ {
+  "id": "payment_0364",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0182",
+  "amount": 1900,
+  "status": "PENDING",
+  "dueAt": "2027-01-25T18:25:08.699Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0365",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0183",
+  "amount": 5075,
+  "status": "PAID",
+  "dueAt": "2026-01-10T02:05:15.050Z",
+  "paidAt": "2026-01-14T02:05:15.050Z"
+ },
+ {
+  "id": "payment_0366",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0183",
+  "amount": 5075,
+  "status": "PAID",
+  "dueAt": "2026-03-19T02:05:15.050Z",
+  "paidAt": "2026-03-24T02:05:15.050Z"
+ },
+ {
+  "id": "payment_0367",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0184",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-11-16T15:46:58.506Z",
+  "paidAt": "2026-11-28T15:46:58.506Z"
+ },
+ {
+  "id": "payment_0368",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0184",
+  "amount": 2250,
+  "status": "PENDING",
+  "dueAt": "2027-01-23T15:46:58.506Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0369",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0185",
+  "amount": 5575,
+  "status": "PENDING",
+  "dueAt": "2026-05-07T20:38:06.904Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0370",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0185",
+  "amount": 5575,
+  "status": "PAID",
+  "dueAt": "2026-07-14T20:38:06.904Z",
+  "paidAt": "2026-07-26T20:38:06.904Z"
+ },
+ {
+  "id": "payment_0371",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0186",
+  "amount": 1300,
+  "status": "FAILED",
+  "dueAt": "2026-10-08T07:45:57.867Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0372",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0186",
+  "amount": 1300,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T07:45:57.867Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0373",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0187",
+  "amount": 3225,
+  "status": "FAILED",
+  "dueAt": "2026-11-27T18:01:28.168Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0374",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0187",
+  "amount": 3225,
+  "status": "PENDING",
+  "dueAt": "2027-02-03T18:01:28.168Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0375",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0188",
+  "amount": 3600,
+  "status": "PAID",
+  "dueAt": "2026-02-04T12:28:53.904Z",
+  "paidAt": "2026-02-12T12:28:53.904Z"
+ },
+ {
+  "id": "payment_0376",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0188",
+  "amount": 3600,
+  "status": "PAID",
+  "dueAt": "2026-04-13T12:28:53.904Z",
+  "paidAt": "2026-04-11T12:28:53.904Z"
+ },
+ {
+  "id": "payment_0377",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0189",
+  "amount": 3475,
+  "status": "PAID",
+  "dueAt": "2026-07-18T05:05:41.318Z",
+  "paidAt": "2026-07-19T05:05:41.318Z"
+ },
+ {
+  "id": "payment_0378",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0189",
+  "amount": 3475,
+  "status": "PAID",
+  "dueAt": "2026-09-24T05:05:41.318Z",
+  "paidAt": "2026-10-03T05:05:41.318Z"
+ },
+ {
+  "id": "payment_0379",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0190",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-02-18T05:26:26.427Z",
+  "paidAt": "2026-02-27T05:26:26.427Z"
+ },
+ {
+  "id": "payment_0380",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0190",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-04-27T05:26:26.427Z",
+  "paidAt": "2026-04-30T05:26:26.427Z"
+ },
+ {
+  "id": "payment_0381",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0191",
+  "amount": 1400,
+  "status": "PENDING",
+  "dueAt": "2026-12-07T14:46:33.167Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0382",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0191",
+  "amount": 1400,
+  "status": "PENDING",
+  "dueAt": "2027-02-13T14:46:33.167Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0383",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0192",
+  "amount": 2100,
+  "status": "PAID",
+  "dueAt": "2026-11-18T06:02:29.064Z",
+  "paidAt": "2026-11-29T06:02:29.064Z"
+ },
+ {
+  "id": "payment_0384",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0192",
+  "amount": 2100,
+  "status": "PENDING",
+  "dueAt": "2027-01-25T06:02:29.064Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0385",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0193",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-07-22T12:23:04.338Z",
+  "paidAt": "2026-08-01T12:23:04.338Z"
+ },
+ {
+  "id": "payment_0386",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0193",
+  "amount": 1875,
+  "status": "REFUNDED",
+  "dueAt": "2026-09-28T12:23:04.338Z",
+  "paidAt": "2026-10-03T12:23:04.338Z"
+ },
+ {
+  "id": "payment_0387",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0194",
+  "amount": 5275,
+  "status": "PAID",
+  "dueAt": "2026-06-24T13:48:48.680Z",
+  "paidAt": "2026-07-01T13:48:48.680Z"
+ },
+ {
+  "id": "payment_0388",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0194",
+  "amount": 5275,
+  "status": "PAID",
+  "dueAt": "2026-08-31T13:48:48.680Z",
+  "paidAt": "2026-08-30T13:48:48.680Z"
+ },
+ {
+  "id": "payment_0389",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0195",
+  "amount": 3050,
+  "status": "PAID",
+  "dueAt": "2026-04-08T11:09:55.867Z",
+  "paidAt": "2026-04-11T11:09:55.867Z"
+ },
+ {
+  "id": "payment_0390",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0195",
+  "amount": 3050,
+  "status": "PAID",
+  "dueAt": "2026-06-15T11:09:55.867Z",
+  "paidAt": "2026-06-26T11:09:55.867Z"
+ },
+ {
+  "id": "payment_0391",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0196",
+  "amount": 2000,
+  "status": "PENDING",
+  "dueAt": "2026-12-06T11:30:13.342Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0392",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0196",
+  "amount": 2000,
+  "status": "PENDING",
+  "dueAt": "2027-02-12T11:30:13.342Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0393",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0197",
+  "amount": 3325,
+  "status": "PENDING",
+  "dueAt": "2026-10-30T09:24:43.292Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0394",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0197",
+  "amount": 3325,
+  "status": "PENDING",
+  "dueAt": "2027-01-06T09:24:43.292Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0395",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0198",
+  "amount": 2100,
+  "status": "PAID",
+  "dueAt": "2026-08-28T21:50:06.558Z",
+  "paidAt": "2026-08-29T21:50:06.558Z"
+ },
+ {
+  "id": "payment_0396",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0198",
+  "amount": 2100,
+  "status": "FAILED",
+  "dueAt": "2026-11-04T21:50:06.558Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0397",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0199",
+  "amount": 6450,
+  "status": "PENDING",
+  "dueAt": "2026-04-09T05:56:35.443Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0398",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0199",
+  "amount": 6450,
+  "status": "PAID",
+  "dueAt": "2026-06-16T05:56:35.443Z",
+  "paidAt": "2026-06-21T05:56:35.443Z"
+ },
+ {
+  "id": "payment_0399",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0200",
+  "amount": 5300,
+  "status": "PAID",
+  "dueAt": "2026-06-01T03:13:09.755Z",
+  "paidAt": "2026-06-12T03:13:09.755Z"
+ },
+ {
+  "id": "payment_0400",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0200",
+  "amount": 5300,
+  "status": "PAID",
+  "dueAt": "2026-08-08T03:13:09.755Z",
+  "paidAt": "2026-08-08T03:13:09.755Z"
+ },
+ {
+  "id": "payment_0401",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0201",
+  "amount": 1650,
+  "status": "FAILED",
+  "dueAt": "2026-08-09T21:58:23.389Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0402",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0201",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-10-16T21:58:23.389Z",
+  "paidAt": "2026-10-21T21:58:23.389Z"
+ },
+ {
+  "id": "payment_0403",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0202",
+  "amount": 3900,
+  "status": "PAID",
+  "dueAt": "2026-07-13T22:57:26.542Z",
+  "paidAt": "2026-07-21T22:57:26.542Z"
+ },
+ {
+  "id": "payment_0404",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0202",
+  "amount": 3900,
+  "status": "PAID",
+  "dueAt": "2026-09-19T22:57:26.542Z",
+  "paidAt": "2026-09-22T22:57:26.542Z"
+ },
+ {
+  "id": "payment_0405",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0203",
+  "amount": 5125,
+  "status": "PAID",
+  "dueAt": "2026-10-10T12:05:11.776Z",
+  "paidAt": "2026-10-15T12:05:11.776Z"
+ },
+ {
+  "id": "payment_0406",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0203",
+  "amount": 5125,
+  "status": "PENDING",
+  "dueAt": "2026-12-17T12:05:11.776Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0407",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0204",
+  "amount": 1325,
+  "status": "PAID",
+  "dueAt": "2026-11-21T22:02:53.533Z",
+  "paidAt": "2026-11-25T22:02:53.533Z"
+ },
+ {
+  "id": "payment_0408",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0204",
+  "amount": 1325,
+  "status": "PENDING",
+  "dueAt": "2027-01-28T22:02:53.533Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0409",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0205",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-07-22T03:08:19.572Z",
+  "paidAt": "2026-07-20T03:08:19.572Z"
+ },
+ {
+  "id": "payment_0410",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0205",
+  "amount": 1125,
+  "status": "PENDING",
+  "dueAt": "2026-09-28T03:08:19.572Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0411",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0206",
+  "amount": 5875,
+  "status": "PAID",
+  "dueAt": "2026-05-31T19:54:23.315Z",
+  "paidAt": "2026-06-12T19:54:23.315Z"
+ },
+ {
+  "id": "payment_0412",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0206",
+  "amount": 5875,
+  "status": "PAID",
+  "dueAt": "2026-08-07T19:54:23.315Z",
+  "paidAt": "2026-08-04T19:54:23.315Z"
+ },
+ {
+  "id": "payment_0413",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0207",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-04-16T20:14:33.090Z",
+  "paidAt": "2026-04-19T20:14:33.090Z"
+ },
+ {
+  "id": "payment_0414",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0207",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-06-23T20:14:33.090Z",
+  "paidAt": "2026-06-30T20:14:33.090Z"
+ },
+ {
+  "id": "payment_0415",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0208",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-07-10T01:27:54.384Z",
+  "paidAt": "2026-07-12T01:27:54.384Z"
+ },
+ {
+  "id": "payment_0416",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0208",
+  "amount": 1125,
+  "status": "PAID",
+  "dueAt": "2026-09-16T01:27:54.384Z",
+  "paidAt": "2026-09-22T01:27:54.384Z"
+ },
+ {
+  "id": "payment_0417",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0209",
+  "amount": 5050,
+  "status": "PAID",
+  "dueAt": "2026-11-07T00:57:22.902Z",
+  "paidAt": "2026-11-18T00:57:22.902Z"
+ },
+ {
+  "id": "payment_0418",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0209",
+  "amount": 5050,
+  "status": "PENDING",
+  "dueAt": "2027-01-14T00:57:22.902Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0419",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0210",
+  "amount": 5175,
+  "status": "PAID",
+  "dueAt": "2026-10-29T06:27:15.422Z",
+  "paidAt": "2026-11-05T06:27:15.422Z"
+ },
+ {
+  "id": "payment_0420",
+  "firmId": "firm_harbor",
+  "matterId": "matter_0210",
+  "amount": 5175,
+  "status": "PENDING",
+  "dueAt": "2027-01-05T06:27:15.422Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0421",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0211",
+  "amount": 2775,
+  "status": "FAILED",
+  "dueAt": "2026-08-15T08:03:42.575Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0422",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0211",
+  "amount": 2775,
+  "status": "PAID",
+  "dueAt": "2026-10-22T08:03:42.575Z",
+  "paidAt": "2026-10-19T08:03:42.575Z"
+ },
+ {
+  "id": "payment_0423",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0212",
+  "amount": 1700,
+  "status": "FAILED",
+  "dueAt": "2026-07-20T00:21:14.212Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0424",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0212",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-09-26T00:21:14.212Z",
+  "paidAt": "2026-09-27T00:21:14.212Z"
+ },
+ {
+  "id": "payment_0425",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0213",
+  "amount": 2925,
+  "status": "PAID",
+  "dueAt": "2026-09-30T01:29:54.846Z",
+  "paidAt": "2026-10-07T01:29:54.846Z"
+ },
+ {
+  "id": "payment_0426",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0213",
+  "amount": 2925,
+  "status": "PENDING",
+  "dueAt": "2026-12-07T01:29:54.846Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0427",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0214",
+  "amount": 975,
+  "status": "PAID",
+  "dueAt": "2026-04-28T04:03:15.363Z",
+  "paidAt": "2026-05-06T04:03:15.363Z"
+ },
+ {
+  "id": "payment_0428",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0214",
+  "amount": 975,
+  "status": "PAID",
+  "dueAt": "2026-07-05T04:03:15.363Z",
+  "paidAt": "2026-07-10T04:03:15.363Z"
+ },
+ {
+  "id": "payment_0429",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0215",
+  "amount": 3075,
+  "status": "PENDING",
+  "dueAt": "2026-10-07T00:49:50.461Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0430",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0215",
+  "amount": 3075,
+  "status": "PENDING",
+  "dueAt": "2026-12-14T00:49:50.461Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0431",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0216",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-08-19T15:51:22.028Z",
+  "paidAt": "2026-08-18T15:51:22.028Z"
+ },
+ {
+  "id": "payment_0432",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0216",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-10-26T15:51:22.028Z",
+  "paidAt": "2026-11-04T15:51:22.028Z"
+ },
+ {
+  "id": "payment_0433",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0217",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-04-20T04:12:55.546Z",
+  "paidAt": "2026-04-27T04:12:55.546Z"
+ },
+ {
+  "id": "payment_0434",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0217",
+  "amount": 1525,
+  "status": "REFUNDED",
+  "dueAt": "2026-06-27T04:12:55.546Z",
+  "paidAt": "2026-07-01T04:12:55.546Z"
+ },
+ {
+  "id": "payment_0435",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0218",
+  "amount": 1075,
+  "status": "PAID",
+  "dueAt": "2026-01-01T20:15:16.585Z",
+  "paidAt": "2026-01-05T20:15:16.585Z"
+ },
+ {
+  "id": "payment_0436",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0218",
+  "amount": 1075,
+  "status": "FAILED",
+  "dueAt": "2026-03-10T20:15:16.585Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0437",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0219",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-07-06T05:38:05.906Z",
+  "paidAt": "2026-07-16T05:38:05.906Z"
+ },
+ {
+  "id": "payment_0438",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0219",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-09-12T05:38:05.906Z",
+  "paidAt": "2026-09-23T05:38:05.906Z"
+ },
+ {
+  "id": "payment_0439",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0220",
+  "amount": 1625,
+  "status": "PAID",
+  "dueAt": "2026-05-30T05:07:26.526Z",
+  "paidAt": "2026-06-10T05:07:26.526Z"
+ },
+ {
+  "id": "payment_0440",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0220",
+  "amount": 1625,
+  "status": "PAID",
+  "dueAt": "2026-08-06T05:07:26.526Z",
+  "paidAt": "2026-08-11T05:07:26.526Z"
+ },
+ {
+  "id": "payment_0441",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0221",
+  "amount": 850,
+  "status": "FAILED",
+  "dueAt": "2026-11-17T00:57:53.442Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0442",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0221",
+  "amount": 850,
+  "status": "PENDING",
+  "dueAt": "2027-01-24T00:57:53.442Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0443",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0222",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-01-18T20:19:41.759Z",
+  "paidAt": "2026-01-23T20:19:41.759Z"
+ },
+ {
+  "id": "payment_0444",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0222",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-03-27T20:19:41.759Z",
+  "paidAt": "2026-03-25T20:19:41.759Z"
+ },
+ {
+  "id": "payment_0445",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0223",
+  "amount": 2325,
+  "status": "PAID",
+  "dueAt": "2026-04-05T09:26:49.530Z",
+  "paidAt": "2026-04-17T09:26:49.530Z"
+ },
+ {
+  "id": "payment_0446",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0223",
+  "amount": 2325,
+  "status": "PENDING",
+  "dueAt": "2026-06-12T09:26:49.530Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0447",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0224",
+  "amount": 3100,
+  "status": "PAID",
+  "dueAt": "2026-09-02T18:19:02.997Z",
+  "paidAt": "2026-09-07T18:19:02.997Z"
+ },
+ {
+  "id": "payment_0448",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0224",
+  "amount": 3100,
+  "status": "PAID",
+  "dueAt": "2026-11-09T18:19:02.997Z",
+  "paidAt": "2026-11-21T18:19:02.997Z"
+ },
+ {
+  "id": "payment_0449",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0225",
+  "amount": 2625,
+  "status": "PAID",
+  "dueAt": "2026-09-27T17:05:02.159Z",
+  "paidAt": "2026-10-02T17:05:02.159Z"
+ },
+ {
+  "id": "payment_0450",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0225",
+  "amount": 2625,
+  "status": "PENDING",
+  "dueAt": "2026-12-04T17:05:02.159Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0451",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0226",
+  "amount": 975,
+  "status": "PAID",
+  "dueAt": "2026-05-16T14:33:29.122Z",
+  "paidAt": "2026-05-26T14:33:29.122Z"
+ },
+ {
+  "id": "payment_0452",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0226",
+  "amount": 975,
+  "status": "PAID",
+  "dueAt": "2026-07-23T14:33:29.122Z",
+  "paidAt": "2026-08-04T14:33:29.122Z"
+ },
+ {
+  "id": "payment_0453",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0227",
+  "amount": 2675,
+  "status": "PAID",
+  "dueAt": "2026-09-15T17:45:32.015Z",
+  "paidAt": "2026-09-16T17:45:32.015Z"
+ },
+ {
+  "id": "payment_0454",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0227",
+  "amount": 2675,
+  "status": "REFUNDED",
+  "dueAt": "2026-11-22T17:45:32.015Z",
+  "paidAt": "2026-11-28T17:45:32.015Z"
+ },
+ {
+  "id": "payment_0455",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0228",
+  "amount": 950,
+  "status": "PAID",
+  "dueAt": "2026-06-06T16:24:21.611Z",
+  "paidAt": "2026-06-05T16:24:21.611Z"
+ },
+ {
+  "id": "payment_0456",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0228",
+  "amount": 950,
+  "status": "FAILED",
+  "dueAt": "2026-08-13T16:24:21.611Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0457",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0229",
+  "amount": 2025,
+  "status": "PAID",
+  "dueAt": "2026-06-18T04:51:35.903Z",
+  "paidAt": "2026-06-20T04:51:35.903Z"
+ },
+ {
+  "id": "payment_0458",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0229",
+  "amount": 2025,
+  "status": "PAID",
+  "dueAt": "2026-08-25T04:51:35.903Z",
+  "paidAt": "2026-08-22T04:51:35.903Z"
+ },
+ {
+  "id": "payment_0459",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0230",
+  "amount": 775,
+  "status": "FAILED",
+  "dueAt": "2026-05-12T06:17:59.020Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0460",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0230",
+  "amount": 775,
+  "status": "PENDING",
+  "dueAt": "2026-07-19T06:17:59.020Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0461",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0231",
+  "amount": 1950,
+  "status": "PAID",
+  "dueAt": "2026-10-08T11:09:10.444Z",
+  "paidAt": "2026-10-15T11:09:10.444Z"
+ },
+ {
+  "id": "payment_0462",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0231",
+  "amount": 1950,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T11:09:10.444Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0463",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0232",
+  "amount": 2125,
+  "status": "PAID",
+  "dueAt": "2026-11-26T04:48:03.595Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0464",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0232",
+  "amount": 2125,
+  "status": "PENDING",
+  "dueAt": "2027-02-02T04:48:03.595Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0465",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0233",
+  "amount": 3050,
+  "status": "PAID",
+  "dueAt": "2026-04-27T23:14:16.030Z",
+  "paidAt": "2026-05-05T23:14:16.030Z"
+ },
+ {
+  "id": "payment_0466",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0233",
+  "amount": 3050,
+  "status": "FAILED",
+  "dueAt": "2026-07-04T23:14:16.030Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0467",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0234",
+  "amount": 3050,
+  "status": "PENDING",
+  "dueAt": "2026-12-05T09:13:03.599Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0468",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0234",
+  "amount": 3050,
+  "status": "PENDING",
+  "dueAt": "2027-02-11T09:13:03.599Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0469",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0235",
+  "amount": 2850,
+  "status": "PAID",
+  "dueAt": "2026-03-06T12:52:40.962Z",
+  "paidAt": "2026-03-12T12:52:40.962Z"
+ },
+ {
+  "id": "payment_0470",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0235",
+  "amount": 2850,
+  "status": "PAID",
+  "dueAt": "2026-05-13T12:52:40.962Z",
+  "paidAt": "2026-05-14T12:52:40.962Z"
+ },
+ {
+  "id": "payment_0471",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0236",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-05-10T08:40:48.874Z",
+  "paidAt": "2026-05-22T08:40:48.874Z"
+ },
+ {
+  "id": "payment_0472",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0236",
+  "amount": 1700,
+  "status": "PAID",
+  "dueAt": "2026-07-17T08:40:48.874Z",
+  "paidAt": "2026-07-17T08:40:48.874Z"
+ },
+ {
+  "id": "payment_0473",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0237",
+  "amount": 800,
+  "status": "PAID",
+  "dueAt": "2026-10-14T00:12:00.867Z",
+  "paidAt": "2026-10-26T00:12:00.867Z"
+ },
+ {
+  "id": "payment_0474",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0237",
+  "amount": 800,
+  "status": "PENDING",
+  "dueAt": "2026-12-21T00:12:00.867Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0475",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0238",
+  "amount": 2425,
+  "status": "PAID",
+  "dueAt": "2026-05-24T00:55:37.600Z",
+  "paidAt": "2026-05-22T00:55:37.600Z"
+ },
+ {
+  "id": "payment_0476",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0238",
+  "amount": 2425,
+  "status": "PAID",
+  "dueAt": "2026-07-31T00:55:37.600Z",
+  "paidAt": "2026-08-08T00:55:37.600Z"
+ },
+ {
+  "id": "payment_0477",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0239",
+  "amount": 1800,
+  "status": "PENDING",
+  "dueAt": "2026-01-08T16:30:54.406Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0478",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0239",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-03-17T16:30:54.406Z",
+  "paidAt": "2026-03-14T16:30:54.406Z"
+ },
+ {
+  "id": "payment_0479",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0240",
+  "amount": 1400,
+  "status": "PAID",
+  "dueAt": "2026-07-14T07:33:17.551Z",
+  "paidAt": "2026-07-15T07:33:17.551Z"
+ },
+ {
+  "id": "payment_0480",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0240",
+  "amount": 1400,
+  "status": "FAILED",
+  "dueAt": "2026-09-20T07:33:17.551Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0481",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0241",
+  "amount": 925,
+  "status": "PAID",
+  "dueAt": "2026-07-09T02:39:27.375Z",
+  "paidAt": "2026-07-16T02:39:27.375Z"
+ },
+ {
+  "id": "payment_0482",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0241",
+  "amount": 925,
+  "status": "PAID",
+  "dueAt": "2026-09-15T02:39:27.375Z",
+  "paidAt": "2026-09-27T02:39:27.375Z"
+ },
+ {
+  "id": "payment_0483",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0242",
+  "amount": 1400,
+  "status": "PAID",
+  "dueAt": "2026-08-27T16:40:07.415Z",
+  "paidAt": "2026-09-02T16:40:07.415Z"
+ },
+ {
+  "id": "payment_0484",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0242",
+  "amount": 1400,
+  "status": "PAID",
+  "dueAt": "2026-11-03T16:40:07.415Z",
+  "paidAt": "2026-11-11T16:40:07.415Z"
+ },
+ {
+  "id": "payment_0485",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0243",
+  "amount": 1500,
+  "status": "FAILED",
+  "dueAt": "2026-11-28T16:04:47.414Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0486",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0243",
+  "amount": 1500,
+  "status": "PENDING",
+  "dueAt": "2027-02-04T16:04:47.414Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0487",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0244",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-02-06T10:17:33.031Z",
+  "paidAt": "2026-02-15T10:17:33.031Z"
+ },
+ {
+  "id": "payment_0488",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0244",
+  "amount": 1775,
+  "status": "REFUNDED",
+  "dueAt": "2026-04-15T10:17:33.031Z",
+  "paidAt": "2026-04-18T10:17:33.031Z"
+ },
+ {
+  "id": "payment_0489",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0245",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-07-20T15:28:49.034Z",
+  "paidAt": "2026-07-28T15:28:49.034Z"
+ },
+ {
+  "id": "payment_0490",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0245",
+  "amount": 1525,
+  "status": "FAILED",
+  "dueAt": "2026-09-26T15:28:49.034Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0491",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0246",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-06-10T19:07:31.812Z",
+  "paidAt": "2026-06-18T19:07:31.812Z"
+ },
+ {
+  "id": "payment_0492",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0246",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-08-17T19:07:31.812Z",
+  "paidAt": "2026-08-16T19:07:31.812Z"
+ },
+ {
+  "id": "payment_0493",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0247",
+  "amount": 1050,
+  "status": "PAID",
+  "dueAt": "2026-01-24T03:24:19.274Z",
+  "paidAt": "2026-01-21T03:24:19.274Z"
+ },
+ {
+  "id": "payment_0494",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0247",
+  "amount": 1050,
+  "status": "FAILED",
+  "dueAt": "2026-04-02T03:24:19.274Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0495",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0248",
+  "amount": 1500,
+  "status": "PAID",
+  "dueAt": "2026-11-25T00:08:51.329Z",
+  "paidAt": "2026-11-27T00:08:51.329Z"
+ },
+ {
+  "id": "payment_0496",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0248",
+  "amount": 1500,
+  "status": "PENDING",
+  "dueAt": "2027-02-01T00:08:51.329Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0497",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0249",
+  "amount": 2250,
+  "status": "FAILED",
+  "dueAt": "2026-06-03T10:02:31.959Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0498",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0249",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-08-10T10:02:31.959Z",
+  "paidAt": "2026-08-10T10:02:31.959Z"
+ },
+ {
+  "id": "payment_0499",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0250",
+  "amount": 2175,
+  "status": "PENDING",
+  "dueAt": "2026-01-14T16:04:05.227Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0500",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0250",
+  "amount": 2175,
+  "status": "PAID",
+  "dueAt": "2026-03-23T16:04:05.227Z",
+  "paidAt": "2026-03-25T16:04:05.227Z"
+ },
+ {
+  "id": "payment_0501",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0251",
+  "amount": 2400,
+  "status": "PAID",
+  "dueAt": "2026-10-01T18:12:21.074Z",
+  "paidAt": "2026-10-08T18:12:21.074Z"
+ },
+ {
+  "id": "payment_0502",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0251",
+  "amount": 2400,
+  "status": "PENDING",
+  "dueAt": "2026-12-08T18:12:21.074Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0503",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0252",
+  "amount": 3150,
+  "status": "PAID",
+  "dueAt": "2026-01-28T02:39:42.254Z",
+  "paidAt": "2026-01-29T02:39:42.254Z"
+ },
+ {
+  "id": "payment_0504",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0252",
+  "amount": 3150,
+  "status": "PENDING",
+  "dueAt": "2026-04-06T02:39:42.254Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0505",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0253",
+  "amount": 1500,
+  "status": "PAID",
+  "dueAt": "2025-12-30T18:49:52.541Z",
+  "paidAt": "2026-01-03T18:49:52.541Z"
+ },
+ {
+  "id": "payment_0506",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0253",
+  "amount": 1500,
+  "status": "PAID",
+  "dueAt": "2026-03-08T18:49:52.541Z",
+  "paidAt": "2026-03-13T18:49:52.541Z"
+ },
+ {
+  "id": "payment_0507",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0254",
+  "amount": 2775,
+  "status": "FAILED",
+  "dueAt": "2026-03-05T00:53:30.023Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0508",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0254",
+  "amount": 2775,
+  "status": "PENDING",
+  "dueAt": "2026-05-12T00:53:30.023Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0509",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0255",
+  "amount": 1800,
+  "status": "PENDING",
+  "dueAt": "2026-12-02T08:30:23.319Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0510",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0255",
+  "amount": 1800,
+  "status": "PENDING",
+  "dueAt": "2027-02-08T08:30:23.319Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0511",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0256",
+  "amount": 2125,
+  "status": "PENDING",
+  "dueAt": "2026-04-27T21:36:45.679Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0512",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0256",
+  "amount": 2125,
+  "status": "PAID",
+  "dueAt": "2026-07-04T21:36:45.679Z",
+  "paidAt": "2026-07-01T21:36:45.679Z"
+ },
+ {
+  "id": "payment_0513",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0257",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-05-07T21:58:52.394Z",
+  "paidAt": "2026-05-11T21:58:52.394Z"
+ },
+ {
+  "id": "payment_0514",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0257",
+  "amount": 2000,
+  "status": "PAID",
+  "dueAt": "2026-07-14T21:58:52.394Z",
+  "paidAt": "2026-07-22T21:58:52.394Z"
+ },
+ {
+  "id": "payment_0515",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0258",
+  "amount": 1025,
+  "status": "FAILED",
+  "dueAt": "2026-11-15T02:03:54.873Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0516",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0258",
+  "amount": 1025,
+  "status": "PENDING",
+  "dueAt": "2027-01-22T02:03:54.873Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0517",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0259",
+  "amount": 800,
+  "status": "PAID",
+  "dueAt": "2026-10-13T15:28:43.668Z",
+  "paidAt": "2026-10-14T15:28:43.668Z"
+ },
+ {
+  "id": "payment_0518",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0259",
+  "amount": 800,
+  "status": "PENDING",
+  "dueAt": "2026-12-20T15:28:43.668Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0519",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0260",
+  "amount": 2300,
+  "status": "FAILED",
+  "dueAt": "2026-07-11T18:46:34.779Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0520",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0260",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-09-17T18:46:34.779Z",
+  "paidAt": "2026-09-29T18:46:34.779Z"
+ },
+ {
+  "id": "payment_0521",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0261",
+  "amount": 2975,
+  "status": "PENDING",
+  "dueAt": "2026-07-23T01:24:42.790Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0522",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0261",
+  "amount": 2975,
+  "status": "FAILED",
+  "dueAt": "2026-09-29T01:24:42.790Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0523",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0262",
+  "amount": 900,
+  "status": "FAILED",
+  "dueAt": "2026-11-06T09:54:09.013Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0524",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0262",
+  "amount": 900,
+  "status": "PENDING",
+  "dueAt": "2027-01-13T09:54:09.013Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0525",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0263",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-01-01T09:54:54.187Z",
+  "paidAt": "2026-01-03T09:54:54.187Z"
+ },
+ {
+  "id": "payment_0526",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0263",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-03-10T09:54:54.187Z",
+  "paidAt": "2026-03-13T09:54:54.187Z"
+ },
+ {
+  "id": "payment_0527",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0264",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-09-08T08:05:42.942Z",
+  "paidAt": "2026-09-12T08:05:42.942Z"
+ },
+ {
+  "id": "payment_0528",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0264",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-11-15T08:05:42.942Z",
+  "paidAt": "2026-11-14T08:05:42.942Z"
+ },
+ {
+  "id": "payment_0529",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0265",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2025-12-09T01:32:20.610Z",
+  "paidAt": "2025-12-20T01:32:20.610Z"
+ },
+ {
+  "id": "payment_0530",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0265",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2026-02-15T01:32:20.610Z",
+  "paidAt": "2026-02-14T01:32:20.610Z"
+ },
+ {
+  "id": "payment_0531",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0266",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-01-02T12:55:03.364Z",
+  "paidAt": "2026-01-14T12:55:03.364Z"
+ },
+ {
+  "id": "payment_0532",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0266",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-03-11T12:55:03.364Z",
+  "paidAt": "2026-03-16T12:55:03.364Z"
+ },
+ {
+  "id": "payment_0533",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0267",
+  "amount": 2875,
+  "status": "REFUNDED",
+  "dueAt": "2026-03-27T03:01:46.326Z",
+  "paidAt": "2026-03-31T03:01:46.326Z"
+ },
+ {
+  "id": "payment_0534",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0267",
+  "amount": 2875,
+  "status": "FAILED",
+  "dueAt": "2026-06-03T03:01:46.326Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0535",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0268",
+  "amount": 800,
+  "status": "PAID",
+  "dueAt": "2026-08-25T18:08:33.163Z",
+  "paidAt": "2026-08-30T18:08:33.163Z"
+ },
+ {
+  "id": "payment_0536",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0268",
+  "amount": 800,
+  "status": "PAID",
+  "dueAt": "2026-11-01T18:08:33.163Z",
+  "paidAt": "2026-11-08T18:08:33.163Z"
+ },
+ {
+  "id": "payment_0537",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0269",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-06-27T11:01:54.242Z",
+  "paidAt": "2026-06-24T11:01:54.242Z"
+ },
+ {
+  "id": "payment_0538",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0269",
+  "amount": 2225,
+  "status": "FAILED",
+  "dueAt": "2026-09-03T11:01:54.242Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0539",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0270",
+  "amount": 2525,
+  "status": "PAID",
+  "dueAt": "2026-05-25T21:47:15.447Z",
+  "paidAt": "2026-05-24T21:47:15.447Z"
+ },
+ {
+  "id": "payment_0540",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0270",
+  "amount": 2525,
+  "status": "PAID",
+  "dueAt": "2026-08-01T21:47:15.447Z",
+  "paidAt": "2026-08-07T21:47:15.447Z"
+ },
+ {
+  "id": "payment_0541",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0271",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-07-07T05:21:50.619Z",
+  "paidAt": "2026-07-12T05:21:50.619Z"
+ },
+ {
+  "id": "payment_0542",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0271",
+  "amount": 1650,
+  "status": "PAID",
+  "dueAt": "2026-09-13T05:21:50.619Z",
+  "paidAt": "2026-09-10T05:21:50.619Z"
+ },
+ {
+  "id": "payment_0543",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0272",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-08-02T17:02:34.336Z",
+  "paidAt": "2026-07-31T17:02:34.336Z"
+ },
+ {
+  "id": "payment_0544",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0272",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-10-09T17:02:34.336Z",
+  "paidAt": "2026-10-06T17:02:34.336Z"
+ },
+ {
+  "id": "payment_0545",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0273",
+  "amount": 1100,
+  "status": "PAID",
+  "dueAt": "2026-08-03T06:34:11.663Z",
+  "paidAt": "2026-08-13T06:34:11.663Z"
+ },
+ {
+  "id": "payment_0546",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0273",
+  "amount": 1100,
+  "status": "PAID",
+  "dueAt": "2026-10-10T06:34:11.663Z",
+  "paidAt": "2026-10-07T06:34:11.663Z"
+ },
+ {
+  "id": "payment_0547",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0274",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-05-19T11:31:14.192Z",
+  "paidAt": "2026-05-25T11:31:14.192Z"
+ },
+ {
+  "id": "payment_0548",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0274",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-07-26T11:31:14.192Z",
+  "paidAt": "2026-07-26T11:31:14.192Z"
+ },
+ {
+  "id": "payment_0549",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0275",
+  "amount": 2275,
+  "status": "PAID",
+  "dueAt": "2026-11-03T21:11:07.203Z",
+  "paidAt": "2026-11-12T21:11:07.203Z"
+ },
+ {
+  "id": "payment_0550",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0275",
+  "amount": 2275,
+  "status": "PENDING",
+  "dueAt": "2027-01-10T21:11:07.203Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0551",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0276",
+  "amount": 2425,
+  "status": "PAID",
+  "dueAt": "2026-09-05T20:04:13.087Z",
+  "paidAt": "2026-09-02T20:04:13.087Z"
+ },
+ {
+  "id": "payment_0552",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0276",
+  "amount": 2425,
+  "status": "FAILED",
+  "dueAt": "2026-11-12T20:04:13.087Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0553",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0277",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-03-18T06:27:38.947Z",
+  "paidAt": "2026-03-24T06:27:38.947Z"
+ },
+ {
+  "id": "payment_0554",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0277",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-05-25T06:27:38.947Z",
+  "paidAt": "2026-05-25T06:27:38.947Z"
+ },
+ {
+  "id": "payment_0555",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0278",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-09-15T16:41:35.962Z",
+  "paidAt": "2026-09-16T16:41:35.962Z"
+ },
+ {
+  "id": "payment_0556",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0278",
+  "amount": 2225,
+  "status": "PAID",
+  "dueAt": "2026-11-22T16:41:35.962Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0557",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0279",
+  "amount": 2350,
+  "status": "FAILED",
+  "dueAt": "2026-09-05T23:08:10.435Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0558",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0279",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-11-12T23:08:10.435Z",
+  "paidAt": "2026-11-14T23:08:10.435Z"
+ },
+ {
+  "id": "payment_0559",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0280",
+  "amount": 2275,
+  "status": "PAID",
+  "dueAt": "2025-12-21T19:51:33.029Z",
+  "paidAt": "2025-12-26T19:51:33.029Z"
+ },
+ {
+  "id": "payment_0560",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0280",
+  "amount": 2275,
+  "status": "PAID",
+  "dueAt": "2026-02-27T19:51:33.029Z",
+  "paidAt": "2026-02-25T19:51:33.029Z"
+ },
+ {
+  "id": "payment_0561",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0281",
+  "amount": 2150,
+  "status": "PAID",
+  "dueAt": "2026-01-13T01:16:32.563Z",
+  "paidAt": "2026-01-25T01:16:32.563Z"
+ },
+ {
+  "id": "payment_0562",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0281",
+  "amount": 2150,
+  "status": "PENDING",
+  "dueAt": "2026-03-22T01:16:32.563Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0563",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0282",
+  "amount": 1750,
+  "status": "PENDING",
+  "dueAt": "2026-07-18T23:29:23.634Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0564",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0282",
+  "amount": 1750,
+  "status": "PENDING",
+  "dueAt": "2026-09-24T23:29:23.634Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0565",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0283",
+  "amount": 1725,
+  "status": "FAILED",
+  "dueAt": "2026-01-24T05:24:52.313Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0566",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0283",
+  "amount": 1725,
+  "status": "FAILED",
+  "dueAt": "2026-04-02T05:24:52.313Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0567",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0284",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-03-03T03:31:57.734Z",
+  "paidAt": "2026-03-12T03:31:57.734Z"
+ },
+ {
+  "id": "payment_0568",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0284",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-05-10T03:31:57.734Z",
+  "paidAt": "2026-05-21T03:31:57.734Z"
+ },
+ {
+  "id": "payment_0569",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0285",
+  "amount": 1725,
+  "status": "PAID",
+  "dueAt": "2026-03-16T14:05:43.093Z",
+  "paidAt": "2026-03-19T14:05:43.093Z"
+ },
+ {
+  "id": "payment_0570",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0285",
+  "amount": 1725,
+  "status": "PENDING",
+  "dueAt": "2026-05-23T14:05:43.093Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0571",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0286",
+  "amount": 2525,
+  "status": "PAID",
+  "dueAt": "2026-09-14T07:02:27.256Z",
+  "paidAt": "2026-09-23T07:02:27.256Z"
+ },
+ {
+  "id": "payment_0572",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0286",
+  "amount": 2525,
+  "status": "PAID",
+  "dueAt": "2026-11-21T07:02:27.256Z",
+  "paidAt": "2026-11-28T07:02:27.256Z"
+ },
+ {
+  "id": "payment_0573",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0287",
+  "amount": 3000,
+  "status": "PAID",
+  "dueAt": "2026-05-10T03:49:59.954Z",
+  "paidAt": "2026-05-14T03:49:59.954Z"
+ },
+ {
+  "id": "payment_0574",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0287",
+  "amount": 3000,
+  "status": "PAID",
+  "dueAt": "2026-07-17T03:49:59.954Z",
+  "paidAt": "2026-07-18T03:49:59.954Z"
+ },
+ {
+  "id": "payment_0575",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0288",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-09-18T12:51:25.132Z",
+  "paidAt": "2026-09-30T12:51:25.132Z"
+ },
+ {
+  "id": "payment_0576",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0288",
+  "amount": 1525,
+  "status": "PAID",
+  "dueAt": "2026-11-25T12:51:25.132Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0577",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0289",
+  "amount": 2625,
+  "status": "PENDING",
+  "dueAt": "2026-05-24T00:24:37.995Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0578",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0289",
+  "amount": 2625,
+  "status": "PAID",
+  "dueAt": "2026-07-31T00:24:37.995Z",
+  "paidAt": "2026-08-04T00:24:37.995Z"
+ },
+ {
+  "id": "payment_0579",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0290",
+  "amount": 2250,
+  "status": "FAILED",
+  "dueAt": "2026-07-25T13:49:41.642Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0580",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0290",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-10-01T13:49:41.642Z",
+  "paidAt": "2026-10-13T13:49:41.642Z"
+ },
+ {
+  "id": "payment_0581",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0291",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2026-01-04T00:00:44.216Z",
+  "paidAt": "2026-01-15T00:00:44.216Z"
+ },
+ {
+  "id": "payment_0582",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0291",
+  "amount": 775,
+  "status": "FAILED",
+  "dueAt": "2026-03-13T00:00:44.216Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0583",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0292",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-07-31T22:39:10.979Z",
+  "paidAt": "2026-08-06T22:39:10.979Z"
+ },
+ {
+  "id": "payment_0584",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0292",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-10-07T22:39:10.979Z",
+  "paidAt": "2026-10-07T22:39:10.979Z"
+ },
+ {
+  "id": "payment_0585",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0293",
+  "amount": 1925,
+  "status": "PAID",
+  "dueAt": "2026-06-21T19:44:14.620Z",
+  "paidAt": "2026-06-21T19:44:14.620Z"
+ },
+ {
+  "id": "payment_0586",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0293",
+  "amount": 1925,
+  "status": "PAID",
+  "dueAt": "2026-08-28T19:44:14.620Z",
+  "paidAt": "2026-09-07T19:44:14.620Z"
+ },
+ {
+  "id": "payment_0587",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0294",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-01-12T09:36:21.378Z",
+  "paidAt": "2026-01-15T09:36:21.378Z"
+ },
+ {
+  "id": "payment_0588",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0294",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-03-21T09:36:21.378Z",
+  "paidAt": "2026-03-27T09:36:21.378Z"
+ },
+ {
+  "id": "payment_0589",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0295",
+  "amount": 1525,
+  "status": "FAILED",
+  "dueAt": "2026-07-22T06:47:38.042Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0590",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0295",
+  "amount": 1525,
+  "status": "PENDING",
+  "dueAt": "2026-09-28T06:47:38.042Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0591",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0296",
+  "amount": 875,
+  "status": "PAID",
+  "dueAt": "2026-06-16T10:42:32.434Z",
+  "paidAt": "2026-06-24T10:42:32.434Z"
+ },
+ {
+  "id": "payment_0592",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0296",
+  "amount": 875,
+  "status": "PAID",
+  "dueAt": "2026-08-23T10:42:32.434Z",
+  "paidAt": "2026-08-31T10:42:32.434Z"
+ },
+ {
+  "id": "payment_0593",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0297",
+  "amount": 1050,
+  "status": "PAID",
+  "dueAt": "2025-12-11T18:40:46.151Z",
+  "paidAt": "2025-12-22T18:40:46.151Z"
+ },
+ {
+  "id": "payment_0594",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0297",
+  "amount": 1050,
+  "status": "PAID",
+  "dueAt": "2026-02-17T18:40:46.151Z",
+  "paidAt": "2026-02-21T18:40:46.151Z"
+ },
+ {
+  "id": "payment_0595",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0298",
+  "amount": 1775,
+  "status": "REFUNDED",
+  "dueAt": "2026-06-13T14:02:57.814Z",
+  "paidAt": "2026-06-16T14:02:57.814Z"
+ },
+ {
+  "id": "payment_0596",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0298",
+  "amount": 1775,
+  "status": "PENDING",
+  "dueAt": "2026-08-20T14:02:57.814Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0597",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0299",
+  "amount": 1850,
+  "status": "PAID",
+  "dueAt": "2026-08-03T14:53:15.257Z",
+  "paidAt": "2026-08-05T14:53:15.257Z"
+ },
+ {
+  "id": "payment_0598",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0299",
+  "amount": 1850,
+  "status": "PAID",
+  "dueAt": "2026-10-10T14:53:15.257Z",
+  "paidAt": "2026-10-14T14:53:15.257Z"
+ },
+ {
+  "id": "payment_0599",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0300",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2026-03-29T05:29:51.265Z",
+  "paidAt": "2026-03-26T05:29:51.265Z"
+ },
+ {
+  "id": "payment_0600",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0300",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2026-06-05T05:29:51.265Z",
+  "paidAt": "2026-06-17T05:29:51.265Z"
+ },
+ {
+  "id": "payment_0601",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0301",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-07-01T15:13:38.595Z",
+  "paidAt": "2026-07-01T15:13:38.595Z"
+ },
+ {
+  "id": "payment_0602",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0301",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-09-07T15:13:38.595Z",
+  "paidAt": "2026-09-10T15:13:38.595Z"
+ },
+ {
+  "id": "payment_0603",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0302",
+  "amount": 825,
+  "status": "PENDING",
+  "dueAt": "2026-10-20T23:30:34.345Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0604",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0302",
+  "amount": 825,
+  "status": "PENDING",
+  "dueAt": "2026-12-27T23:30:34.345Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0605",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0303",
+  "amount": 1075,
+  "status": "PAID",
+  "dueAt": "2025-12-21T08:11:49.778Z",
+  "paidAt": "2025-12-21T08:11:49.778Z"
+ },
+ {
+  "id": "payment_0606",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0303",
+  "amount": 1075,
+  "status": "PAID",
+  "dueAt": "2026-02-27T08:11:49.778Z",
+  "paidAt": "2026-03-10T08:11:49.778Z"
+ },
+ {
+  "id": "payment_0607",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0304",
+  "amount": 1550,
+  "status": "PAID",
+  "dueAt": "2026-10-05T19:05:25.336Z",
+  "paidAt": "2026-10-02T19:05:25.336Z"
+ },
+ {
+  "id": "payment_0608",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0304",
+  "amount": 1550,
+  "status": "PENDING",
+  "dueAt": "2026-12-12T19:05:25.336Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0609",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0305",
+  "amount": 2700,
+  "status": "PAID",
+  "dueAt": "2026-04-26T20:56:54.911Z",
+  "paidAt": "2026-05-01T20:56:54.911Z"
+ },
+ {
+  "id": "payment_0610",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0305",
+  "amount": 2700,
+  "status": "PAID",
+  "dueAt": "2026-07-03T20:56:54.911Z",
+  "paidAt": "2026-07-02T20:56:54.911Z"
+ },
+ {
+  "id": "payment_0611",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0306",
+  "amount": 3250,
+  "status": "PAID",
+  "dueAt": "2026-02-21T16:48:23.250Z",
+  "paidAt": "2026-02-22T16:48:23.250Z"
+ },
+ {
+  "id": "payment_0612",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0306",
+  "amount": 3250,
+  "status": "FAILED",
+  "dueAt": "2026-04-30T16:48:23.250Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0613",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0307",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-08-11T18:25:15.925Z",
+  "paidAt": "2026-08-18T18:25:15.925Z"
+ },
+ {
+  "id": "payment_0614",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0307",
+  "amount": 1475,
+  "status": "PAID",
+  "dueAt": "2026-10-18T18:25:15.925Z",
+  "paidAt": "2026-10-18T18:25:15.925Z"
+ },
+ {
+  "id": "payment_0615",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0308",
+  "amount": 2350,
+  "status": "PAID",
+  "dueAt": "2026-10-12T06:52:18.610Z",
+  "paidAt": "2026-10-21T06:52:18.610Z"
+ },
+ {
+  "id": "payment_0616",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0308",
+  "amount": 2350,
+  "status": "PENDING",
+  "dueAt": "2026-12-19T06:52:18.610Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0617",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0309",
+  "amount": 3225,
+  "status": "PAID",
+  "dueAt": "2026-10-05T06:58:47.475Z",
+  "paidAt": "2026-10-03T06:58:47.475Z"
+ },
+ {
+  "id": "payment_0618",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0309",
+  "amount": 3225,
+  "status": "PENDING",
+  "dueAt": "2026-12-12T06:58:47.475Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0619",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0310",
+  "amount": 2200,
+  "status": "PENDING",
+  "dueAt": "2026-05-11T03:20:40.427Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0620",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0310",
+  "amount": 2200,
+  "status": "REFUNDED",
+  "dueAt": "2026-07-18T03:20:40.427Z",
+  "paidAt": "2026-07-28T03:20:40.427Z"
+ },
+ {
+  "id": "payment_0621",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0311",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-08-31T04:02:26.757Z",
+  "paidAt": "2026-09-03T04:02:26.757Z"
+ },
+ {
+  "id": "payment_0622",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0311",
+  "amount": 1775,
+  "status": "PAID",
+  "dueAt": "2026-11-07T04:02:26.757Z",
+  "paidAt": "2026-11-10T04:02:26.757Z"
+ },
+ {
+  "id": "payment_0623",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0312",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-03-23T17:41:58.594Z",
+  "paidAt": "2026-03-25T17:41:58.594Z"
+ },
+ {
+  "id": "payment_0624",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0312",
+  "amount": 1800,
+  "status": "PAID",
+  "dueAt": "2026-05-30T17:41:58.594Z",
+  "paidAt": "2026-06-03T17:41:58.594Z"
+ },
+ {
+  "id": "payment_0625",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0313",
+  "amount": 3075,
+  "status": "FAILED",
+  "dueAt": "2026-04-16T16:45:16.418Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0626",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0313",
+  "amount": 3075,
+  "status": "FAILED",
+  "dueAt": "2026-06-23T16:45:16.418Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0627",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0314",
+  "amount": 2325,
+  "status": "PAID",
+  "dueAt": "2026-11-27T22:40:28.219Z",
+  "paidAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "id": "payment_0628",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0314",
+  "amount": 2325,
+  "status": "PENDING",
+  "dueAt": "2027-02-03T22:40:28.219Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0629",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0315",
+  "amount": 775,
+  "status": "PAID",
+  "dueAt": "2026-11-18T11:15:34.023Z",
+  "paidAt": "2026-11-26T11:15:34.023Z"
+ },
+ {
+  "id": "payment_0630",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0315",
+  "amount": 775,
+  "status": "PENDING",
+  "dueAt": "2027-01-25T11:15:34.023Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0631",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0316",
+  "amount": 2025,
+  "status": "PAID",
+  "dueAt": "2026-09-28T19:52:01.040Z",
+  "paidAt": "2026-10-01T19:52:01.040Z"
+ },
+ {
+  "id": "payment_0632",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0316",
+  "amount": 2025,
+  "status": "PENDING",
+  "dueAt": "2026-12-05T19:52:01.040Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0633",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0317",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-06-26T21:14:42.749Z",
+  "paidAt": "2026-07-04T21:14:42.749Z"
+ },
+ {
+  "id": "payment_0634",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0317",
+  "amount": 2300,
+  "status": "PAID",
+  "dueAt": "2026-09-02T21:14:42.749Z",
+  "paidAt": "2026-09-13T21:14:42.749Z"
+ },
+ {
+  "id": "payment_0635",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0318",
+  "amount": 1850,
+  "status": "PAID",
+  "dueAt": "2026-04-10T07:33:54.301Z",
+  "paidAt": "2026-04-10T07:33:54.301Z"
+ },
+ {
+  "id": "payment_0636",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0318",
+  "amount": 1850,
+  "status": "PENDING",
+  "dueAt": "2026-06-17T07:33:54.301Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0637",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0319",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-07-15T17:38:22.303Z",
+  "paidAt": "2026-07-16T17:38:22.303Z"
+ },
+ {
+  "id": "payment_0638",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0319",
+  "amount": 1875,
+  "status": "PAID",
+  "dueAt": "2026-09-21T17:38:22.303Z",
+  "paidAt": "2026-09-21T17:38:22.303Z"
+ },
+ {
+  "id": "payment_0639",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0320",
+  "amount": 2575,
+  "status": "FAILED",
+  "dueAt": "2026-10-06T09:39:26.615Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0640",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0320",
+  "amount": 2575,
+  "status": "PENDING",
+  "dueAt": "2026-12-13T09:39:26.615Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0641",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0321",
+  "amount": 2250,
+  "status": "FAILED",
+  "dueAt": "2026-09-03T09:00:09.409Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0642",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0321",
+  "amount": 2250,
+  "status": "PAID",
+  "dueAt": "2026-11-10T09:00:09.409Z",
+  "paidAt": "2026-11-09T09:00:09.409Z"
+ },
+ {
+  "id": "payment_0643",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0322",
+  "amount": 2650,
+  "status": "PAID",
+  "dueAt": "2026-10-26T06:07:45.602Z",
+  "paidAt": "2026-10-25T06:07:45.602Z"
+ },
+ {
+  "id": "payment_0644",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0322",
+  "amount": 2650,
+  "status": "PENDING",
+  "dueAt": "2027-01-02T06:07:45.602Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0645",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0323",
+  "amount": 2100,
+  "status": "PAID",
+  "dueAt": "2026-01-28T07:37:14.720Z",
+  "paidAt": "2026-01-28T07:37:14.720Z"
+ },
+ {
+  "id": "payment_0646",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0323",
+  "amount": 2100,
+  "status": "PAID",
+  "dueAt": "2026-04-06T07:37:14.720Z",
+  "paidAt": "2026-04-05T07:37:14.720Z"
+ },
+ {
+  "id": "payment_0647",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0324",
+  "amount": 1900,
+  "status": "PAID",
+  "dueAt": "2026-10-17T12:21:57.041Z",
+  "paidAt": "2026-10-27T12:21:57.041Z"
+ },
+ {
+  "id": "payment_0648",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0324",
+  "amount": 1900,
+  "status": "PENDING",
+  "dueAt": "2026-12-24T12:21:57.041Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0649",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0325",
+  "amount": 875,
+  "status": "PAID",
+  "dueAt": "2026-04-05T20:42:52.368Z",
+  "paidAt": "2026-04-03T20:42:52.368Z"
+ },
+ {
+  "id": "payment_0650",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0325",
+  "amount": 875,
+  "status": "PAID",
+  "dueAt": "2026-06-12T20:42:52.368Z",
+  "paidAt": "2026-06-20T20:42:52.368Z"
+ },
+ {
+  "id": "payment_0651",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0326",
+  "amount": 1800,
+  "status": "PENDING",
+  "dueAt": "2026-01-31T16:15:41.349Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0652",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0326",
+  "amount": 1800,
+  "status": "FAILED",
+  "dueAt": "2026-04-09T16:15:41.349Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0653",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0327",
+  "amount": 1575,
+  "status": "PENDING",
+  "dueAt": "2026-10-08T18:52:48.145Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0654",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0327",
+  "amount": 1575,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T18:52:48.145Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0655",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0328",
+  "amount": 1675,
+  "status": "PAID",
+  "dueAt": "2026-10-08T21:21:37.505Z",
+  "paidAt": "2026-10-15T21:21:37.505Z"
+ },
+ {
+  "id": "payment_0656",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0328",
+  "amount": 1675,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T21:21:37.505Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0657",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0329",
+  "amount": 1900,
+  "status": "FAILED",
+  "dueAt": "2026-10-08T15:05:20.255Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0658",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0329",
+  "amount": 1900,
+  "status": "PENDING",
+  "dueAt": "2026-12-15T15:05:20.255Z",
+  "paidAt": null
+ },
+ {
+  "id": "payment_0659",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0330",
+  "amount": 2825,
+  "status": "PAID",
+  "dueAt": "2026-11-23T03:14:33.691Z",
+  "paidAt": "2026-11-20T03:14:33.691Z"
+ },
+ {
+  "id": "payment_0660",
+  "firmId": "firm_northgate",
+  "matterId": "matter_0330",
+  "amount": 2825,
+  "status": "PENDING",
+  "dueAt": "2027-01-30T03:14:33.691Z",
+  "paidAt": null
+ }
+]

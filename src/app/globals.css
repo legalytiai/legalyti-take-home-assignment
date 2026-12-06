@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. DESIGN.md explains when to use each one.
+ * Use the utilities these create (text-ink, bg-teal-tint, rounded-md ...).
+ * Do not write hex values in components.
+ */
+@theme {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Text and lines */
+  --color-ink: #1b1b1b;
+  --color-secondary: #646464;
+  --color-hairline: #e3e3e3;
+
+  /* Surfaces */
+  --color-canvas: #fafafa;
+  --color-card: #ffffff;
+  --color-nav: #f1f1f1;
+  --color-muted: #f7f7f7;
+
+  /* Primary buttons and dark tiles */
+  --color-charcoal: #333333;
+  --color-charcoal-hover: #404040;
+
+  /* The one brand accent */
+  --color-teal: #13808a;
+  --color-teal-hover: #0f6f78;
+  --color-teal-tint: #e3eef0;
+  --color-teal-tint-strong: #cfe4e7;
+  --color-teal-row: #f4f9fa;
+
+  /* Status colors. Use them for meaning only. */
+  --color-danger: #b42318;
+  --color-danger-tint: #fdecec;
+  --color-success: #15803d;
+  --color-success-tint: #e9f6ee;
+  --color-warning: #c2410c;
+  --color-warning-tint: #fdf0e6;
+
+  /* Type: two reading sizes, plus two heading sizes */
+  --text-support: 12px;
+  --text-support--line-height: 16px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-lg: 16px;
+  --text-lg--line-height: 24px;
+  --text-2xl: 22px;
+  --text-2xl--line-height: 28px;
+
+  /* Corners */
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 6px;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--text-base--line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-charcoal);
+  outline-offset: 2px;
+}

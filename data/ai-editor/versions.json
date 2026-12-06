@@ -1,0 +1,135 @@
+[
+  {
+    "number": 1,
+    "savedAt": "2026-11-02T23:10:00.000Z",
+    "author": "Rhea Mathew",
+    "name": "",
+    "snapshot": {
+      "title": "Consulting Services Agreement",
+      "intro1": "This Consulting Services Agreement (the “Agreement”) is entered into as of November 2, 2026 by and between Tidewater Robotics, Inc. (“Company”) and Juniper Field Research LLC (“Consultant”).",
+      "intro2": "Company and Consultant may each be referred to as a “Party” and together as the “Parties.”",
+      "h_services": "1. Services",
+      "s1": "Consultant shall provide the research and advisory services described in each statement of work that the Parties sign (the “Services”).",
+      "s2": "Consultant shall perform the Services in a professional manner and in accordance with the standards that are generally accepted in Consultant’s industry.",
+      "s3": "Consultant shall determine the method, details, and means of performing the Services, and Company shall not control the manner in which the Services are performed.",
+      "h_fees": "2. Fees and Payment",
+      "f1": "Company shall pay Consultant the fees set out in the applicable statement of work.",
+      "f2": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within ninety (90) days after Company receives it.",
+      "f3": "Company shall reimburse Consultant for reasonable travel expenses that Company approves in writing before Consultant incurs them.",
+      "h_conf": "3. Confidentiality",
+      "c1": "“Confidential Information” means any non-public, proprietary, or sensitive information that Company discloses to Consultant, whether orally, in writing, electronically, or by observation, including without limitation:",
+      "c_li1": "Product designs, firmware, and test results;",
+      "c_li2": "Customer lists, pricing, and sales forecasts;",
+      "c2": "Consultant shall use Confidential Information solely for the purpose of performing the Services.",
+      "c3": "Consultant shall not disclose Confidential Information to any third party without the prior written consent of Company.",
+      "h_ip": "4. Work Product",
+      "ip1": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company.",
+      "ip2": "Consultant hereby assigns to Company all right, title, and interest in and to the Work Product.",
+      "h_term": "5. Term and Termination",
+      "t1": "This Agreement begins on the date stated above and continues for a period of one (1) year, unless it is terminated earlier in accordance with this Section.",
+      "t2": "Either Party may terminate this Agreement for any reason upon sixty (60) days’ written notice to the other Party.",
+      "t3": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement.",
+      "h_general": "6. General",
+      "g1": "This Agreement is governed by the laws of the State of Delaware, without regard to its conflict of laws rules.",
+      "g2": "This Agreement is the entire agreement between the Parties about its subject matter and replaces all earlier agreements about that subject matter."
+    },
+    "changes": [
+      {
+        "paragraphId": null,
+        "by": "upload"
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "savedAt": "2026-11-05T19:24:00.000Z",
+    "author": "Sohaj Patel",
+    "name": "",
+    "snapshot": {
+      "title": "Consulting Services Agreement",
+      "intro1": "This Consulting Services Agreement (the “Agreement”) is entered into as of November 2, 2026 by and between Tidewater Robotics, Inc. (“Company”) and Juniper Field Research LLC (“Consultant”).",
+      "intro2": "Company and Consultant may each be referred to as a “Party” and together as the “Parties.”",
+      "h_services": "1. Services",
+      "s1": "Consultant shall provide the research and advisory services described in each statement of work that the Parties sign (the “Services”).",
+      "s2": "Consultant shall perform the Services in a professional manner and in accordance with the standards that are generally accepted in Consultant’s industry.",
+      "s3": "Consultant shall determine the method, details, and means of performing the Services, and Company shall not control the manner in which the Services are performed.",
+      "h_fees": "2. Fees and Payment",
+      "f1": "Company shall pay Consultant the fees set out in the applicable statement of work.",
+      "f2": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within sixty (60) days after Company receives it.",
+      "f3": "Company shall reimburse Consultant for reasonable travel expenses that Company approves in writing before Consultant incurs them.",
+      "h_conf": "3. Confidentiality",
+      "c1": "“Confidential Information” means any non-public, proprietary, or sensitive information that Company discloses to Consultant, whether orally, in writing, electronically, or by observation, including without limitation:",
+      "c_li1": "Product designs, firmware, and test results;",
+      "c_li2": "Customer lists, pricing, and sales forecasts;",
+      "c_li3": "Supplier names and contract terms.",
+      "c2": "Consultant shall use Confidential Information solely for the purpose of performing the Services.",
+      "c3": "Consultant shall not disclose Confidential Information to any third party without the prior written consent of Company.",
+      "h_ip": "4. Work Product",
+      "ip1": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company.",
+      "ip2": "Consultant hereby assigns to Company all right, title, and interest in and to the Work Product.",
+      "h_term": "5. Term and Termination",
+      "t1": "This Agreement begins on the date stated above and continues for a period of one (1) year, unless it is terminated earlier in accordance with this Section.",
+      "t2": "Either Party may terminate this Agreement for any reason upon sixty (60) days’ written notice to the other Party.",
+      "t3": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement.",
+      "h_general": "6. General",
+      "g1": "This Agreement is governed by the laws of the State of Delaware, without regard to its conflict of laws rules.",
+      "g2": "This Agreement is the entire agreement between the Parties about its subject matter and replaces all earlier agreements about that subject matter."
+    },
+    "changes": [
+      {
+        "paragraphId": "f2",
+        "by": "manual"
+      },
+      {
+        "paragraphId": "c_li3",
+        "by": "ai"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "savedAt": "2026-11-09T00:02:00.000Z",
+    "author": "Sohaj Patel",
+    "name": "Sent to client",
+    "snapshot": {
+      "title": "Consulting Services Agreement",
+      "intro1": "This Consulting Services Agreement (the “Agreement”) is entered into as of November 2, 2026 by and between Tidewater Robotics, Inc. (“Company”) and Juniper Field Research LLC (“Consultant”).",
+      "intro2": "Company and Consultant may each be referred to as a “Party” and together as the “Parties.”",
+      "h_services": "1. Services",
+      "s1": "Consultant shall provide the research and advisory services described in each statement of work that the Parties sign (the “Services”).",
+      "s2": "Consultant shall perform the Services in a professional manner and in accordance with the standards that are generally accepted in Consultant’s industry.",
+      "s3": "Consultant shall determine the method, details, and means of performing the Services, and Company shall not control the manner in which the Services are performed.",
+      "h_fees": "2. Fees and Payment",
+      "f1": "Company shall pay Consultant the fees set out in the applicable statement of work.",
+      "f2": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within sixty (60) days after Company receives it.",
+      "f3": "Company shall reimburse Consultant for reasonable travel expenses that Company approves in writing before Consultant incurs them.",
+      "h_conf": "3. Confidentiality",
+      "c1": "“Confidential Information” means any non-public, proprietary, or sensitive information that Company discloses to Consultant, whether orally, in writing, electronically, or by observation, including without limitation:",
+      "c_li1": "Product designs, firmware, and test results;",
+      "c_li2": "Customer lists, pricing, and sales forecasts;",
+      "c_li3": "Supplier names and contract terms.",
+      "c2": "Consultant shall use Confidential Information solely for the purpose of performing the Services.",
+      "c3": "Consultant shall not disclose Confidential Information to any third party without the prior written consent of Company.",
+      "h_ip": "4. Work Product",
+      "ip1": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company.",
+      "ip2": "Consultant hereby assigns to Company all right, title, and interest in and to the Work Product.",
+      "h_term": "5. Term and Termination",
+      "t1": "This Agreement begins on the date stated above and continues for a period of one (1) year, unless it is terminated earlier in accordance with this Section.",
+      "t2": "Either Party may terminate this Agreement for any reason upon thirty (30) days’ written notice to the other Party.",
+      "t3": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement.",
+      "h_general": "6. General",
+      "g1": "This Agreement is governed by the laws of the State of Washington, without regard to its conflict of laws rules.",
+      "g2": "This Agreement is the entire agreement between the Parties about its subject matter and replaces all earlier agreements about that subject matter."
+    },
+    "changes": [
+      {
+        "paragraphId": "g1",
+        "by": "manual"
+      },
+      {
+        "paragraphId": "t2",
+        "by": "ai"
+      }
+    ]
+  }
+]

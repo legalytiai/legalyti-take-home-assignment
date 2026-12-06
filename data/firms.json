@@ -1,0 +1,27 @@
+[
+ {
+  "id": "firm_harbor",
+  "name": "Harbor & Lane LLP",
+  "city": "Seattle, WA",
+  "practiceAreas": [
+   "H-1B",
+   "O-1",
+   "EB-1A",
+   "L-1",
+   "TN"
+  ],
+  "createdAt": "2024-03-11T17:00:00.000Z"
+ },
+ {
+  "id": "firm_northgate",
+  "name": "Northgate Immigration Law",
+  "city": "Austin, TX",
+  "practiceAreas": [
+   "Family",
+   "Naturalization",
+   "H-1B",
+   "Asylum"
+  ],
+  "createdAt": "2025-01-20T17:00:00.000Z"
+ }
+]

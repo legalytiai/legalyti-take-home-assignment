@@ -1,0 +1,40 @@
+{
+  "id": "doc_services_agreement",
+  "title": "Tidewater Robotics, Inc. - Consulting Services Agreement.docx",
+  "paragraphs": [
+    { "id": "title", "kind": "h1", "text": "Consulting Services Agreement" },
+    { "id": "intro1", "kind": "p", "text": "This Consulting Services Agreement (the “Agreement”) is entered into as of November 2, 2026 by and between Tidewater Robotics, Inc. (“Company”) and Juniper Field Research LLC (“Consultant”)." },
+    { "id": "intro2", "kind": "p", "text": "Company and Consultant may each be referred to as a “Party” and together as the “Parties.”" },
+
+    { "id": "h_services", "kind": "h2", "text": "1. Services" },
+    { "id": "s1", "kind": "p", "text": "Consultant shall provide the research and advisory services described in each statement of work that the Parties sign (the “Services”)." },
+    { "id": "s2", "kind": "p", "text": "Consultant shall perform the Services in a professional manner and in accordance with the standards that are generally accepted in Consultant’s industry." },
+    { "id": "s3", "kind": "p", "text": "Consultant shall determine the method, details, and means of performing the Services, and Company shall not control the manner in which the Services are performed." },
+
+    { "id": "h_fees", "kind": "h2", "text": "2. Fees and Payment" },
+    { "id": "f1", "kind": "p", "text": "Company shall pay Consultant the fees set out in the applicable statement of work." },
+    { "id": "f2", "kind": "p", "text": "Consultant shall invoice Company monthly in arrears, and Company shall pay each undisputed invoice within sixty (60) days after Company receives it." },
+    { "id": "f3", "kind": "p", "text": "Company shall reimburse Consultant for reasonable travel expenses that Company approves in writing before Consultant incurs them." },
+
+    { "id": "h_conf", "kind": "h2", "text": "3. Confidentiality" },
+    { "id": "c1", "kind": "p", "text": "“Confidential Information” means any non-public, proprietary, or sensitive information that Company discloses to Consultant, whether orally, in writing, electronically, or by observation, including without limitation:" },
+    { "id": "c_li1", "kind": "li", "text": "Product designs, firmware, and test results;" },
+    { "id": "c_li2", "kind": "li", "text": "Customer lists, pricing, and sales forecasts;" },
+    { "id": "c_li3", "kind": "li", "text": "Supplier names and contract terms." },
+    { "id": "c2", "kind": "p", "text": "Consultant shall use Confidential Information solely for the purpose of performing the Services." },
+    { "id": "c3", "kind": "p", "text": "Consultant shall not disclose Confidential Information to any third party without the prior written consent of Company." },
+
+    { "id": "h_ip", "kind": "h2", "text": "4. Work Product" },
+    { "id": "ip1", "kind": "p", "text": "All reports, data, and other materials that Consultant creates in the course of performing the Services (the “Work Product”) shall be the sole and exclusive property of Company." },
+    { "id": "ip2", "kind": "p", "text": "Consultant hereby assigns to Company all right, title, and interest in and to the Work Product." },
+
+    { "id": "h_term", "kind": "h2", "text": "5. Term and Termination" },
+    { "id": "t1", "kind": "p", "text": "This Agreement begins on the date stated above and continues for a period of one (1) year, unless it is terminated earlier in accordance with this Section." },
+    { "id": "t2", "kind": "p", "text": "Either Party may terminate this Agreement for any reason upon thirty (30) days’ written notice to the other Party." },
+    { "id": "t3", "kind": "p", "text": "The obligations set forth in Section 3 shall survive and continue in full force and effect for a period of two (2) years following the termination of this Agreement." },
+
+    { "id": "h_general", "kind": "h2", "text": "6. General" },
+    { "id": "g1", "kind": "p", "text": "This Agreement is governed by the laws of the State of Washington, without regard to its conflict of laws rules." },
+    { "id": "g2", "kind": "p", "text": "This Agreement is the entire agreement between the Parties about its subject matter and replaces all earlier agreements about that subject matter." }
+  ]
+}
