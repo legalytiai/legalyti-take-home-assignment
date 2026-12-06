@@ -3,7 +3,7 @@ import { Card } from "@/components/ui/Card";
 import { Page } from "@/components/ui/Page";
 
 /**
- * The placeholder shown on each challenge page: where to start, the seed data and the brief.
+ * The placeholder shown on each challenge page: the seed data and the brief.
  * Replace the page that uses it when you start your challenge.
  */
 export function ChallengeStart({
@@ -11,7 +11,6 @@ export function ChallengeStart({
   subtitle,
   slug,
   pageFile,
-  startAs,
   seed,
   seedNote,
 }: {
@@ -21,23 +20,17 @@ export function ChallengeStart({
   slug: string;
   /** The file to replace. */
   pageFile: string;
-  /** Which test user to pick first. */
-  startAs: string;
   seed: { label: string; value: string }[];
   seedNote?: string;
 }) {
   return (
     <Page title={title} subtitle={subtitle}>
-      <Card className="flex flex-col gap-3 p-4">
+      <Card className="flex flex-col gap-2 p-4">
         <h2 className="text-lg font-semibold">Nothing is built here yet</h2>
-        <p className="text-secondary">This page is a placeholder. To start this challenge:</p>
-        <ol className="list-decimal space-y-1 pl-5">
-          <li>Read the brief below.</li>
-          <li>{startAs}</li>
-          <li>
-            Replace <code className="rounded-sm bg-nav px-1">{pageFile}</code> with your work.
-          </li>
-        </ol>
+        <p className="text-secondary">
+          This page is a placeholder. Your work replaces{" "}
+          <code className="rounded-sm bg-nav px-1">{pageFile}</code>.
+        </p>
       </Card>
 
       <section className="flex flex-col gap-3">

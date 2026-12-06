@@ -15,7 +15,6 @@ export default function ReportsPage() {
       subtitle="Reports for the admins of one firm."
       slug="03-analytics-reports"
       pageFile="src/app/reports/page.tsx"
-      startAs="In the top bar, set “Test as” to an admin of one firm."
       seed={[
         { label: "Matters", value: matters.length.toLocaleString("en-US") },
         { label: "Leads", value: leads.length.toLocaleString("en-US") },

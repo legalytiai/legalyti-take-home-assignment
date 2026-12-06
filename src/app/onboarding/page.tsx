@@ -13,7 +13,6 @@ export default function OnboardingPage() {
       subtitle="A new firm, its staff and its clients start here."
       slug="02-firm-onboarding"
       pageFile="src/app/onboarding/page.tsx"
-      startAs="In the top bar, set “Test as” to “Signed out (new visitor)”."
       seed={[
         { label: "Firms already set up", value: String(firms.length) },
         { label: "People in those firms", value: String(users.length) },

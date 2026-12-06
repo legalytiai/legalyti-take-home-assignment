@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { Page } from "@/components/ui/Page";
-import { IS_STATIC_COPY, REPO_URL } from "@/lib/site";
+import { REPO_URL } from "@/lib/site";
 
 const CHALLENGES = [
   {
@@ -73,21 +73,11 @@ export default function HomePage() {
       <Card className="flex flex-col gap-3 p-4">
         <h2 className="text-lg font-semibold">What the starter gives you</h2>
         <dl className="grid gap-x-6 gap-y-3 md:grid-cols-[180px_1fr]">
-          <dt className="font-medium">Test users</dt>
-          <dd className="text-secondary">
-            The app has no sign-in page and no passwords.{" "}
-            {IS_STATIC_COPY
-              ? "When you run it, a “Test as” menu in the top bar"
-              : "The “Test as” menu in the top bar"}{" "}
-            lets you see the app as any seeded person: an admin, an attorney, a paralegal or a
-            client of either firm, or a signed-out visitor. Use it to check that each person sees
-            only what they should.
-          </dd>
           <dt className="font-medium">Seed data</dt>
           <dd className="text-secondary">
             Two fictional law firms with a year of matters, leads, payments and deadlines, and one
             contract with suggested edits. It is in data/. A small file store in src/lib/store.ts
-            reads and writes it. There is no database.
+            reads and writes it. There is no database and no sign-in.
           </dd>
           <dt className="font-medium">A fake AI</dt>
           <dd className="text-secondary">

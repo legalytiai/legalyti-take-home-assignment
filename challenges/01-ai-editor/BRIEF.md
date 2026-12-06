@@ -81,8 +81,12 @@ do not match the seed data.
 ## Where to start
 
 - The page: `src/app/editor/page.tsx` (http://localhost:3000/editor).
-- Act as an attorney with the “Test as” menu in the top bar.
-- Save your versions and decisions with `src/lib/store.ts`.
+- Save your data with `src/lib/store.ts`, or with a store of your own.
+
+## Who is using the app
+
+The starter has no sign-in, and this challenge does not need one. Treat the person at the screen as
+the attorney “Sohaj Patel”, who saved versions 2 and 3.
 
 ## What a strong submission shows
 

@@ -13,7 +13,6 @@ export default function EditorPage() {
       subtitle="Review edits that an AI suggests in a contract."
       slug="01-ai-editor"
       pageFile="src/app/editor/page.tsx"
-      startAs="In the top bar, set “Test as” to an attorney."
       seed={[
         { label: "Paragraphs in the contract", value: String(document.paragraphs.length) },
         { label: "Prepared suggestions", value: String(suggestions.length) },

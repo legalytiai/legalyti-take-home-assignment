@@ -34,10 +34,6 @@ npm run dev
 
 Open http://localhost:3000.
 
-The app has no sign-in page. The **Test as** menu in the top bar lets you see the app as any person
-in the seed data: an admin, an attorney, a paralegal or a client of either firm, or a signed-out
-visitor.
-
 Other commands:
 
 | Command | What it does |
@@ -55,9 +51,8 @@ Other commands:
 | `public/reference/` | The reference images. Each brief shows its two images. |
 | `src/app/` | The pages. `/editor`, `/onboarding` and `/reports` are placeholders for you to replace. |
 | `src/components/ui/` | Base components: Button, Field, Input, Select, Card, Badge, Table, Dialog, Page. |
-| `src/components/shell/` | The side nav and the top bar, with the “Test as” menu. |
+| `src/components/shell/` | The side nav and the top bar. |
 | `src/lib/store.ts` | A small file store. It reads `data/` and writes to `.data/`. |
-| `src/lib/session.ts` | A fake sign-in. The “Test as” menu in the top bar picks the current user. |
 | `src/lib/fake-ai.ts` | A fake AI for challenge 1. It returns prepared suggestions. |
 | `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, and one contract. |
 | `DESIGN.md` | The design rules. Use them as your default. |
@@ -81,6 +76,9 @@ Other commands:
   libraries and tools, or replace parts of the starter. Tell us what you chose and why.
 - **Do not change the files in `data/`.** Every candidate uses the same seed data, and that lets us
   compare results fairly.
+- **The starter has no sign-in.** The seed data has people with roles in two firms. How your feature
+  knows who is using it is your decision. We must be able to try each kind of person without a
+  password or an outside account.
 - **The app must run with `npm install` and `npm run dev`** on a clean copy, with no API key.
 
 ## How to submit

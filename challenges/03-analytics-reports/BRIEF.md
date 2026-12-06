@@ -84,9 +84,13 @@ do not match the seed data.
 ## Where to start
 
 - The page: `src/app/reports/page.tsx` (http://localhost:3000/reports).
-- Act as an admin of one firm with the “Test as” menu in the top bar. Then switch to the other firm
-  and check that every number changes.
-- Save custom reports with `src/lib/store.ts`.
+- Save your data with `src/lib/store.ts`, or with a store of your own.
+
+## Who is using the app
+
+The starter has no sign-in. `data/users.json` has the people of both firms, with a `role` and a
+`firmId`. How your reports know who is looking is your decision. We must be able to see the reports as
+an admin of each firm, and to see what a person who is not an admin gets, with no password.
 
 ## What a strong submission shows
 

@@ -50,10 +50,6 @@ you think it is better for the person who uses it.
 | `data/onboarding/roles.json` | The four roles and the permissions of each. |
 | `data/onboarding/invites.json` | Empty. The shape of an invite is yours to design. |
 
-There is no real sign-in. The “Test as” menu in the top bar picks the current user, and “Signed out”
-is a new visitor. When your flow creates a user, make that user the current user (see
-`setTestUser` in `src/lib/session-cookie.ts`).
-
 ## Decisions that are yours
 
 - How many steps does the admin's setup have, and which of them can the admin skip?
@@ -90,8 +86,13 @@ not match the seed data.
 ## Where to start
 
 - The page: `src/app/onboarding/page.tsx` (http://localhost:3000/onboarding).
-- Start as "Signed out (new visitor)" with the “Test as” menu in the top bar.
-- Save firms, users and invites with `src/lib/store.ts`.
+- Save your data with `src/lib/store.ts`, or with a store of your own.
+
+## Who is using the app
+
+The starter has no sign-in. `data/users.json` has the people who exist already. How your flow knows
+who is using it is your decision: a new visitor, an admin, an invited staff member or an invited client.
+We must be able to go through the flow as each of them with no password and no outside account.
 
 ## What a strong submission shows
 
