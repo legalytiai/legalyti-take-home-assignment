@@ -11,20 +11,11 @@ export default function OnboardingPage() {
     <ChallengeStart
       title="Firm onboarding"
       subtitle="A new firm, its staff and its clients start here."
-      briefPath="challenges/02-firm-onboarding/BRIEF.md"
-      references={[
-        {
-          src: "/reference/02-firm-onboarding/01-firm-setup.png",
-          caption: "One step of the admin's firm setup.",
-        },
-        {
-          src: "/reference/02-firm-onboarding/02-invite-team.png",
-          caption: "The admin inviting the team, with the state of each invite.",
-        },
-      ]}
+      slug="02-firm-onboarding"
+      pageFile="src/app/onboarding/page.tsx"
       seed={[
-        { label: "Existing firms", value: String(firms.length) },
-        { label: "Existing users", value: String(users.length) },
+        { label: "Firms already set up", value: String(firms.length) },
+        { label: "People in those firms", value: String(users.length) },
         { label: "Roles", value: String(roles.length) },
       ]}
     />

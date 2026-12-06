@@ -22,6 +22,9 @@ Build the first-time flow for all three.
 
 ## Must-haves
 
+These are the minimum. You can add more features, and you can solve the problem a different way if
+you think it is better for the person who uses it.
+
 1. **Create a firm.** A signed-out visitor creates a new firm and becomes its admin. Collect only
    what you need: for example the firm's name, its location and its practice areas.
 2. **Invite staff.** The admin invites people by email address and gives each a role (admin,
@@ -47,10 +50,6 @@ Build the first-time flow for all three.
 | `data/onboarding/roles.json` | The four roles and the permissions of each. |
 | `data/onboarding/invites.json` | Empty. The shape of an invite is yours to design. |
 
-There is no real sign-in. The user switcher in the top bar picks the current user, and "Signed out"
-is a new visitor. When your flow creates a user, make that user the current user (see
-`switchUser` in `src/app/actions.ts`).
-
 ## Decisions that are yours
 
 - How many steps does the admin's setup have, and which of them can the admin skip?
@@ -62,7 +61,9 @@ is a new visitor. When your flow creates a user, make that user the current user
 - How does the admin know that setup is complete?
 - Which permissions in `roles.json` do you check, and where?
 
-## Out of scope
+## Not required
+
+You do not need these. You can build them if you want to.
 
 - Real authentication and passwords.
 - Real email delivery to a real inbox.
@@ -70,11 +71,24 @@ is a new visitor. When your flow creates a user, make that user the current user
 - The screens that come after onboarding. A simple first screen for each role is enough.
 - Importing data from another product.
 
+## Ideas to build on
+
+The must-haves are the start. These ideas are here to start your thinking. Build some of them, or
+build something better that is not on this list. We want to see what you think this feature needs.
+
+- Invite many people at once from a list or a file.
+- Show the admin what each role can and cannot do before they send an invite.
+- Give a new firm a sample matter, so the first screen is not empty.
+- Remind people who have not answered, and show the admin how setup is going.
+- Let a client go through their first steps in their own language.
+- Bring the firm's existing clients and matters in from a spreadsheet.
+- Show each new person the one thing they should do first.
+
 ## Reference images
 
-The images in [public/reference/02-firm-onboarding/](../../public/reference/02-firm-onboarding/) show the look of two states. They are a reference for style,
+The two images below show the look of two states. They are a reference for style,
 not a specification. They do not show the full flow. The names and numbers in them are examples and do
-not match the seed data. The challenge page in the app shows them too.
+not match the seed data.
 
 **One step of the admin's firm setup**
 
@@ -87,8 +101,13 @@ not match the seed data. The challenge page in the app shows them too.
 ## Where to start
 
 - The page: `src/app/onboarding/page.tsx` (http://localhost:3000/onboarding).
-- Start as "Signed out (new visitor)" with the user switcher in the top bar.
-- Save firms, users and invites with `src/lib/store.ts`.
+- Save your data with `src/lib/store.ts`, or with a store of your own.
+
+## Who is using the app
+
+The starter has no sign-in. `data/users.json` has the people who exist already. How your flow knows
+who is using it is your decision: a new visitor, an admin, an invited staff member or an invited client.
+We must be able to go through the flow as each of them with no password and no outside account.
 
 ## What a strong submission shows
 

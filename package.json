@@ -12,10 +12,12 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "reset": "node scripts/reset-data.mjs",
-    "seed": "node scripts/generate-data.mjs"
+    "seed": "node scripts/generate-data.mjs",
+    "build:static": "STATIC_EXPORT=1 NEXT_PUBLIC_STATIC_COPY=1 next build"
   },
   "dependencies": {
     "lucide-react": "^1.88.0",
+    "marked": "^18.4.0",
     "next": "^15.5.29",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

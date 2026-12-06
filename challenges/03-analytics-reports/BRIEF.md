@@ -16,6 +16,9 @@ a partner meeting. They are not a data analyst. They want an answer, then the nu
 
 ## Must-haves
 
+These are the minimum. You can add more features, and you can solve the problem a different way if
+you think it is better for the person who uses it.
+
 1. **Three ready-made reports.** Choose the three that help an admin most. For example: new matters
    and their outcomes, money collected and money outstanding, deadlines met and missed, leads and
    how many became matters. Each report has a chart and a table.
@@ -55,20 +58,35 @@ must not.
 - How do you handle a period with no data, and a grouping with a very large number of groups?
 - Where is the report computed: on the server or in the browser? Why?
 - What is in the CSV file: the summary on screen, the rows behind it, or both?
-- Do you draw the charts yourself or add a chart library? Say why in `NOTES.md`.
+- Do you draw the charts yourself or add a chart library? Say why in `SUBMISSION.md`.
 
-## Out of scope
+## Not required
+
+You do not need these. You can build them if you want to.
 
 - PDF export, scheduled reports and reports by email.
 - Sharing a saved report with another person.
 - Data that changes live while the page is open.
 - A report that compares one firm with another.
 
+## Ideas to build on
+
+The must-haves are the start. These ideas are here to start your thinking. Build some of them, or
+build something better that is not on this list. We want to see what you think this feature needs.
+
+- Compare a period with the one before it.
+- Let the admin click a bar or a number and see the rows behind it.
+- Let the admin ask a question in plain words and get a report.
+- Find what changed and say it: "Failed payments doubled in October."
+- Show how much work each person has, and who has too much.
+- Set a goal for the firm and show progress toward it.
+- Export a report that is ready to share at a partner meeting.
+
 ## Reference images
 
-The images in [public/reference/03-analytics-reports/](../../public/reference/03-analytics-reports/) show the look of two states. They are a reference for style,
+The two images below show the look of two states. They are a reference for style,
 not a specification. They do not show the full feature. The names and numbers in them are examples and
-do not match the seed data. The challenge page in the app shows them too.
+do not match the seed data.
 
 **A ready-made report with a chart and a table**
 
@@ -81,9 +99,13 @@ do not match the seed data. The challenge page in the app shows them too.
 ## Where to start
 
 - The page: `src/app/reports/page.tsx` (http://localhost:3000/reports).
-- Act as an admin of one firm with the user switcher in the top bar. Then switch to the other firm
-  and check that every number changes.
-- Save custom reports with `src/lib/store.ts`.
+- Save your data with `src/lib/store.ts`, or with a store of your own.
+
+## Who is using the app
+
+The starter has no sign-in. `data/users.json` has the people of both firms, with a `role` and a
+`firmId`. How your reports know who is looking is your decision. We must be able to see the reports as
+an admin of each firm, and to see what a person who is not an admin gets, with no password.
 
 ## What a strong submission shows
 

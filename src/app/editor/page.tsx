@@ -10,23 +10,15 @@ export default function EditorPage() {
   return (
     <ChallengeStart
       title="AI editor"
-      subtitle={document.title}
-      briefPath="challenges/01-ai-editor/BRIEF.md"
-      references={[
-        {
-          src: "/reference/01-ai-editor/01-inline-edits.png",
-          caption: "Suggested edits inside the document, with removed and added words.",
-        },
-        {
-          src: "/reference/01-ai-editor/02-version-history.png",
-          caption: "An earlier version compared with the current document.",
-        },
-      ]}
+      subtitle="Review edits that an AI suggests in a contract."
+      slug="01-ai-editor"
+      pageFile="src/app/editor/page.tsx"
       seed={[
-        { label: "Paragraphs", value: String(document.paragraphs.length) },
+        { label: "Paragraphs in the contract", value: String(document.paragraphs.length) },
         { label: "Prepared suggestions", value: String(suggestions.length) },
         { label: "Saved versions", value: String(versions.length) },
       ]}
+      seedNote={`The contract is “${document.title}”.`}
     />
   );
 }

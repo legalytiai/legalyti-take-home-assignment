@@ -13,27 +13,15 @@ export default function ReportsPage() {
     <ChallengeStart
       title="Analytics and reports"
       subtitle="Reports for the admins of one firm."
-      briefPath="challenges/03-analytics-reports/BRIEF.md"
-      references={[
-        {
-          src: "/reference/03-analytics-reports/01-report.png",
-          caption: "A ready-made report with a chart and a table.",
-        },
-        {
-          src: "/reference/03-analytics-reports/02-custom-report.png",
-          caption: "The custom report builder.",
-        },
-      ]}
+      slug="03-analytics-reports"
+      pageFile="src/app/reports/page.tsx"
       seed={[
-        { label: "Matters", value: String(matters.length) },
-        { label: "Leads", value: String(leads.length) },
-        { label: "Payments", value: String(payments.length) },
-        { label: "Deadlines", value: String(deadlines.length) },
+        { label: "Matters", value: matters.length.toLocaleString("en-US") },
+        { label: "Leads", value: leads.length.toLocaleString("en-US") },
+        { label: "Payments", value: payments.length.toLocaleString("en-US") },
+        { label: "Deadlines", value: deadlines.length.toLocaleString("en-US") },
       ]}
-    >
-      <p className="text-support text-secondary">
-        These counts cover both firms in the seed data. A report must show one firm only.
-      </p>
-    </ChallengeStart>
+      seedNote="These counts cover both firms in the seed data. A report must show one firm only."
+    />
   );
 }

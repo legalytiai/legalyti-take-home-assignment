@@ -10,7 +10,7 @@ import path from "node:path";
  * - "npm run reset" deletes .data/.
  *
  * Use it from server code only (server components, server actions, route handlers).
- * You can replace this store if your challenge needs more. Say why in NOTES.md.
+ * You can replace this store if your work needs more. Say why in SUBMISSION.md.
  */
 
 const SEED_DIR = path.join(process.cwd(), "data");

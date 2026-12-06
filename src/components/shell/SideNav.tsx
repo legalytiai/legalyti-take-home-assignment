@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BarChart3, FilePenLine, Home, UserPlus } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { asset } from "@/lib/site";
 
 const GROUPS = [
   { title: null, items: [{ href: "/", label: "Start here", icon: Home }] },
@@ -27,8 +28,8 @@ export function SideNav() {
       className="flex w-60 shrink-0 flex-col gap-4 border-r border-hairline bg-nav px-3 py-4"
     >
       <Link href="/" className="flex items-center gap-2 px-2">
-        <Image src="/logo_mark.svg" alt="" width={24} height={24} />
-        <span className="text-lg font-semibold">Legalyti</span>
+        <Image src={asset("/logo_mark.svg")} alt="" width={24} height={24} />
+        <span className="text-lg font-semibold">Legalyti Challenge</span>
       </Link>
 
       {GROUPS.map((group) => (

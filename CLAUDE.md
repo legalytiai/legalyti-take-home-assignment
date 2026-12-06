@@ -3,7 +3,7 @@
 A starter app for a take-home challenge. Next.js 15 App Router, React 19, Tailwind v4 (CSS-first,
 no `tailwind.config`), TypeScript. Node 20 or later. There is no database and no API key.
 
-The candidate picks one brief in `challenges/` and builds it. Read that brief and `DESIGN.md`
+The candidate builds one, two or all three briefs in `challenges/`. Read the brief and `DESIGN.md`
 before you write code.
 
 ## How to run and check
@@ -18,8 +18,10 @@ before you write code.
 - Pages: `src/app/`. The placeholders at `/editor`, `/onboarding` and `/reports` are yours to replace.
 - Base components: `src/components/ui/`. Use them before you write a new one.
 - Data: `src/lib/store.ts` reads `data/` and writes to `.data/`. Use it from server code only.
-- Current user: `src/lib/session.ts`. The user switcher in the top bar sets it. No passwords.
-- AI: `src/lib/fake-ai.ts` returns prepared suggestions. The app must work with no API key.
+- Sign-in: there is none. `data/users.json` has people with roles. How the app knows the current
+  user is the candidate's decision. A reviewer must be able to try each role with no password.
+- AI: there is no model and no helper. `data/ai-editor/suggestions.json` has prepared suggestions.
+  How the app gets suggestions is the candidate's decision. The app must work with no API key.
 
 ## Hard rules
 
@@ -27,14 +29,15 @@ before you write code.
 - **No secrets.** Do not add a `.env` file to git. Do not make a feature that needs a key to run.
 - **A firm's data is private to that firm.** A user must never see another firm's data. Check this
   on the server, not only in the interface.
-- **Add a dependency only when you need it.** Write the reason in `NOTES.md`.
+- **When you add a dependency or a tool,** write the reason and the trade-offs in `SUBMISSION.md`.
 
 ## Working principles
 
 1. **Think before you code.** State your assumptions. If a brief can mean two things, pick one and
-   write the choice in `NOTES.md`. If a simpler way exists, use it.
-2. **Simplicity first.** Write the minimum code that solves the problem. No features that the brief
-   does not ask for. No abstraction for code that is used one time. No options that nobody asked for.
+   write the choice in `SUBMISSION.md`. If a simpler way exists, use it.
+2. **Simplicity first, in the code.** A new feature that helps the person who uses the product is
+   welcome. Build each feature with the minimum code that solves it. No abstraction for code that is
+   used one time. No options that nobody asked for.
 3. **Surgical changes.** Touch only what the task needs. Match the style of the code around you.
 4. **Work toward a goal you can check.** For logic, write a test that fails, then make it pass. For
    an interface, open it in the browser and use it.
