@@ -117,12 +117,15 @@ Other commands:
 
    Example title: `AI editor: review suggested edits and version history`
 
-   Do not merge the pull request. We review it open.
-
 6. **Give us access.** In your repository, open **Settings**, then **Collaborators**, then **Add
    people**. Add the GitHub user named in your invitation email.
 
-7. **Send us the link.** Reply to your invitation email with the link to the pull request.
+7. **Record a demo video.** Make a video walkthrough of your demo. Keep it under 1 minute. Show the
+   app running and the features you built. Upload it as an unlisted YouTube video or a Google Drive
+   file. Make sure that a person who has the link can open it.
+
+8. **Send us the links.** Reply to your invitation email with two links: the pull request and the
+   video.
 
    Example: `https://github.com/your-username/legalyti-take-home-maya-okafor/pull/1`
 
