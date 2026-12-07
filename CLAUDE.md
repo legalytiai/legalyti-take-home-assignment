@@ -66,5 +66,5 @@ component rules. Do not write hex colors in components. Do not add a second acce
 
 ## Git
 
-- Work on a branch. Open a pull request into `main` in your own private repository.
+- Work in your own private repository. Commit as you go.
 - Write commit messages that say what changed and why.

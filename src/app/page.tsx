@@ -27,7 +27,7 @@ const STEPS = [
   "Make your own private copy of the repository and run the app on your computer.",
   "Start with the must-haves. Then add the features you think the product needs.",
   "Fill in SUBMISSION.md. It is your written answer.",
-  "Open a pull request in your own repository.",
+  "Give us access to your repository.",
   "Record a demo video that is under 1 minute. Send us the two links.",
 ];
 
