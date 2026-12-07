@@ -24,6 +24,16 @@ https://legalytiai.github.io/legalyti-take-home-assignment/
 
 That page is a read-only copy of the starter. You build on your own computer.
 
+## What you must send
+
+These five things are required. Everything else in this file is guidance.
+
+- The app runs with `npm install` and `npm run dev` on a clean copy, with no API key.
+- The files in `data/` are unchanged.
+- `SUBMISSION.md` is filled in.
+- We have access to your private repository.
+- A demo video that is under 1 minute.
+
 ## Run the app
 
 You need Node.js 20 or later. You need no database, no API key and no account.
@@ -66,12 +76,9 @@ Other commands:
 
 - **Use any tools you like.** That includes AI coding agents. We use them every day. You are
   responsible for every line you submit, and we will ask you to explain it.
-- **Start with the must-haves in a brief.** They are the minimum, and they are only the start. A
-  feature that works is better than a larger feature that half works.
-- **Then make it yours.** Add the features you think the product needs. Change the flow. Solve the
-  problem a different way from the brief. We want to see what you invent and your sense of what the
-  person who uses this needs. The briefs leave things open on purpose.
-- **Go as far as you want.** Take one challenge deep, or build two, or build all three.
+- **Start with the must-haves in a brief, then make it yours.** A feature that works is better than
+  a larger feature that half works. After that, add the features you think the product needs, change
+  the flow, or solve the problem a different way. The briefs leave things open on purpose.
 - **The reference images show the look, not the answer.** They show one or two screens. The steps
   between them, the empty states and the error states are your decisions.
 - **`DESIGN.md` and the writing rules in `CLAUDE.md` are the starting point.** Use them as the
@@ -83,10 +90,6 @@ Other commands:
 - **The starter has no sign-in.** The seed data has people with roles in two firms. How your feature
   knows who is using it is your decision. We must be able to try each kind of person without a
   password or an outside account.
-- **Quality tooling is yours to add.** The starter has a type check, one sample test and a workflow
-  that runs them on each pull request. It has no linting, no formatting and no test coverage report.
-  Add what you think a real project needs.
-- **The app must run with `npm install` and `npm run dev`** on a clean copy, with no API key.
 
 ## How to submit
 
@@ -96,35 +99,20 @@ Other commands:
 
    Example name: `legalyti-take-home-maya-okafor`
 
-2. **Clone your copy and create a branch.**
+2. **Build.** Clone your copy and commit as you go. We read the history. If you build more than one
+   challenge, keep them in the same repository.
 
-   ```bash
-   git clone git@github.com:your-username/legalyti-take-home-maya-okafor.git
-   cd legalyti-take-home-maya-okafor
-   git checkout -b ai-editor
-   ```
+3. **Fill in [SUBMISSION.md](SUBMISSION.md).** This is your written answer. We read it first.
 
-3. **Build.** Commit as you go. We read the history. If you build more than one challenge, keep
-   them in the same repository and the same pull request.
+4. **Give us access.** Push your work. In your repository, open **Settings**, then
+   **Collaborators**, then **Add people**. Add the GitHub user named in your invitation email.
 
-4. **Fill in [SUBMISSION.md](SUBMISSION.md).** This is your written answer. We read it first.
+5. **Record a demo video and send us two links.** Make a video walkthrough of your demo. Keep it
+   under 1 minute. Show the app running and the features you built. Upload it as an unlisted YouTube
+   video or a Google Drive file that a person with the link can open. Then reply to your invitation
+   email with the link to your repository and the link to the video.
 
-5. **Push your branch and open a pull request into `main` in your own repository.**
-
-   ```bash
-   git push -u origin ai-editor
-   ```
-
-   Example title: `AI editor: review suggested edits and version history`
-
-   Do not merge the pull request. We review it open.
-
-6. **Give us access.** In your repository, open **Settings**, then **Collaborators**, then **Add
-   people**. Add the GitHub user named in your invitation email.
-
-7. **Send us the link.** Reply to your invitation email with the link to the pull request.
-
-   Example: `https://github.com/your-username/legalyti-take-home-maya-okafor/pull/1`
+   Example: `https://github.com/your-username/legalyti-take-home-maya-okafor`
 
 The deadline is the date in your invitation email. Tell us early if you need more time.
 
@@ -140,14 +128,10 @@ There is no single correct answer. We look at these things together.
 4. **Your reasoning.** `SUBMISSION.md` tells us what you decided, what you chose and what you gave
    up for it.
 5. **Your care.** The details are finished: the words, the empty states and the error states.
-6. **Your engineering habits.** Tests and how much of the code they cover, linting, formatting, and
-   checks that run on every pull request. These earn extra points.
-7. **How you use AI.** Which models you used for which tasks, and how you kept the cost and the
-   token use down. A person who picks the right model for each task does better here than a person
-   who uses the largest model for everything.
-
-After you submit, we invite some candidates to a call. On the call you show us your work, explain
-your code and make one small change with us.
+6. **Your engineering habits.** Tests, linting, formatting and automatic checks. The starter has a
+   type check and one sample test. Add what you think a real project needs. These earn extra
+   points.
+7. **How you use AI.** Which models you used for which tasks, and why.
 
 ## Questions
 

@@ -59,7 +59,6 @@ We use AI coding agents every day, and we want to see how you use them.
 Then answer in a few sentences:
 
 - Did you use one model for everything, or different models for different tasks? Why?
-- What did you do to keep the cost and the token use down?
 - What did you do yourself, with no AI, and why?
 - Give one example where the AI was wrong. How did you find it, and what did you do?
 
