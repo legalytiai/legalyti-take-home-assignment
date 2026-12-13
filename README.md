@@ -2,24 +2,26 @@
 
 Thank you for your interest in Legalyti. We build software that law firms use to run their matters.
 
-This repository has three challenges. Build one, two or all three in this starter app. Each
-feature is one we plan to build ourselves, so the problems are real.
+This repository has five challenges. Build one or more in this starter app. Each feature is one
+we plan to build ourselves, so the problems are real.
 
-## The three challenges
+## The five challenges
 
 | Challenge | What you build | Brief |
 |---|---|---|
 | 1. AI editor | Review edits that an AI suggests in a contract. Accept or reject each edit. Go back to an earlier version. | [challenges/01-ai-editor/BRIEF.md](challenges/01-ai-editor/BRIEF.md) |
 | 2. Firm onboarding | Set up a new law firm. Invite its staff with a role. Bring a client to their first sign-in. | [challenges/02-firm-onboarding/BRIEF.md](challenges/02-firm-onboarding/BRIEF.md) |
 | 3. Analytics and reports | Show a firm admin how the firm is doing. Let them build a custom report and download it. | [challenges/03-analytics-reports/BRIEF.md](challenges/03-analytics-reports/BRIEF.md) |
+| 4. Leads | Show the people who asked a firm for help. Take each one from the first message to a signed client. | [challenges/04-leads/BRIEF.md](challenges/04-leads/BRIEF.md) |
+| 5. Retainers and receipts | Make the agreement a client signs before the work starts, and the receipt for each payment. | [challenges/05-retainers-receipts/BRIEF.md](challenges/05-retainers-receipts/BRIEF.md) |
 
-One challenge that you take far is a complete submission. Two or three show us more of how you
+One challenge that you take far is a complete submission. More than one shows us more of how you
 work. We do not rank the challenges. Start with the one that shows your strengths.
 
 Each brief ends with ideas to build on. They are there to start your thinking. The best additions
 are the ones we did not think of.
 
-You can read the three briefs in your browser before you install anything:
+You can read the five briefs in your browser before you install anything:
 https://legalytiai.github.io/legalyti-take-home-assignment/
 
 That page is a read-only copy of the starter. You build on your own computer.
@@ -61,13 +63,13 @@ Other commands:
 
 | Path | What it is |
 |---|---|
-| `challenges/` | The three briefs. |
-| `public/reference/` | The reference images. Each brief shows its two images. |
-| `src/app/` | The pages. `/editor`, `/onboarding` and `/reports` are placeholders for you to replace. |
+| `challenges/` | The five briefs. |
+| `public/reference/` | The reference images. Briefs 1 to 3 show two images each. |
+| `src/app/` | The pages. `/editor`, `/onboarding`, `/reports`, `/leads` and `/billing` are placeholders for you to replace. |
 | `src/components/ui/` | Base components: Button, Field, Input, Select, Card, Badge, Table, Dialog, Page. |
 | `src/components/shell/` | The side nav and the top bar. |
 | `src/lib/store.ts` | A small file store. It reads `data/` and writes to `.data/`. |
-| `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, and one contract. |
+| `data/` | Seed data: two law firms with a year of matters, leads, payments and deadlines, one contract and one retainer template. |
 | `DESIGN.md` | The design rules. Use them as your default. |
 | `SUBMISSION.md` | Your written answer. Fill it in before you submit. |
 | `CLAUDE.md` | The rules for an AI coding agent in this repo. They apply to you too. |
@@ -79,8 +81,9 @@ Other commands:
 - **Start with the must-haves in a brief, then make it yours.** A feature that works is better than
   a larger feature that half works. After that, add the features you think the product needs, change
   the flow, or solve the problem a different way. The briefs leave things open on purpose.
-- **The reference images show the look, not the answer.** They show one or two screens. The steps
-  between them, the empty states and the error states are your decisions.
+- **The reference images show the look, not the answer.** Briefs 1 to 3 have them. They show one
+  or two screens. The steps between them, the empty states and the error states are your
+  decisions.
 - **`DESIGN.md` and the writing rules in `CLAUDE.md` are the starting point.** Use them as the
   default. If you go a different way, tell us why.
 - **The tech stack is your choice.** The starter uses Next.js, React and Tailwind. You can add

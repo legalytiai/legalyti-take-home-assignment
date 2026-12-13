@@ -1,0 +1,6002 @@
+[
+ {
+  "leadId": "lead_0395",
+  "firmId": "firm_northgate",
+  "email": "yuki.osei@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-11-12T01:32:20.610Z"
+ },
+ {
+  "leadId": "lead_0427",
+  "firmId": "firm_northgate",
+  "email": "maya.rahman@mail.example",
+  "phone": "+1 (756) 555-0115",
+  "language": "es",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-11-26T18:40:46.151Z"
+ },
+ {
+  "leadId": "lead_0433",
+  "firmId": "firm_northgate",
+  "email": "jonah.reyes@mail.example",
+  "phone": "+1 (958) 555-0105",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-11-26T08:11:49.778Z"
+ },
+ {
+  "leadId": "lead_0118",
+  "firmId": "firm_harbor",
+  "email": "amara.rahman@mail.example",
+  "phone": "+1 (584) 555-0172",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2025-12-02T02:17:56.456Z"
+ },
+ {
+  "leadId": "lead_0396",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (416) 555-0178",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-01T12:55:03.364Z"
+ },
+ {
+  "leadId": "lead_0554",
+  "firmId": "firm_northgate",
+  "email": "jonah.chen@mail.example",
+  "phone": "+1 (957) 555-0118",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2025-12-06T00:45:56.387Z"
+ },
+ {
+  "leadId": "lead_0465",
+  "firmId": "firm_northgate",
+  "email": "ines.petrova@mail.example",
+  "phone": "+1 (781) 555-0162",
+  "language": "zh",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-12-06T02:01:31.920Z"
+ },
+ {
+  "leadId": "lead_0119",
+  "firmId": "firm_harbor",
+  "email": "noor.farouk@mail.example",
+  "phone": "+1 (900) 555-0177",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2025-12-09T02:07:12.970Z"
+ },
+ {
+  "leadId": "lead_0526",
+  "firmId": "firm_northgate",
+  "email": "kenji.duarte@mail.example",
+  "phone": "+1 (363) 555-0120",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2025-12-13T15:29:14.914Z"
+ },
+ {
+  "leadId": "lead_0479",
+  "firmId": "firm_northgate",
+  "email": "mei.iyer@mail.example",
+  "phone": "+1 (771) 555-0184",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2025-12-12T07:55:49.627Z"
+ },
+ {
+  "leadId": "lead_0393",
+  "firmId": "firm_northgate",
+  "email": "luis.reyes@mail.example",
+  "phone": "+1 (769) 555-0100",
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-12-08T09:54:54.187Z"
+ },
+ {
+  "leadId": "lead_0410",
+  "firmId": "firm_northgate",
+  "email": "clara.fontaine@mail.example",
+  "phone": "+1 (317) 555-0113",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2025-12-06T19:51:33.029Z"
+ },
+ {
+  "leadId": "lead_0507",
+  "firmId": "firm_northgate",
+  "email": "samuel.qureshi@mail.example",
+  "phone": "+1 (965) 555-0160",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2025-12-12T08:22:57.268Z"
+ },
+ {
+  "leadId": "lead_0124",
+  "firmId": "firm_harbor",
+  "email": "jonah.bello@mail.example",
+  "phone": "+1 (364) 555-0148",
+  "language": "ar",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2025-12-14T08:02:20.423Z"
+ },
+ {
+  "leadId": "lead_0100",
+  "firmId": "firm_harbor",
+  "email": "marta.kapoor@mail.example",
+  "phone": "+1 (346) 555-0133",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2025-12-09T18:59:19.054Z"
+ },
+ {
+  "leadId": "lead_0275",
+  "firmId": "firm_harbor",
+  "email": "grace.siddiqui@mail.example",
+  "phone": "+1 (438) 555-0118",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2025-12-11T22:47:00.669Z"
+ },
+ {
+  "leadId": "lead_0064",
+  "firmId": "firm_harbor",
+  "email": "marta.duarte@mail.example",
+  "phone": "+1 (343) 555-0102",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2025-12-19T18:57:17.339Z"
+ },
+ {
+  "leadId": "lead_0544",
+  "firmId": "firm_northgate",
+  "email": "noor.iyer@mail.example",
+  "phone": "+1 (685) 555-0101",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-18T03:06:19.882Z"
+ },
+ {
+  "leadId": "lead_0424",
+  "firmId": "firm_northgate",
+  "email": "clara.tanaka@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2025-12-17T09:36:21.378Z"
+ },
+ {
+  "leadId": "lead_0464",
+  "firmId": "firm_northgate",
+  "email": "yuki.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-22T22:02:00.639Z"
+ },
+ {
+  "leadId": "lead_0411",
+  "firmId": "firm_northgate",
+  "email": "mateo.novak@mail.example",
+  "phone": "+1 (549) 555-0154",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-17T01:16:32.563Z"
+ },
+ {
+  "leadId": "lead_0571",
+  "firmId": "firm_northgate",
+  "email": "hannah.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-12-21T00:20:36.653Z"
+ },
+ {
+  "leadId": "lead_0536",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (783) 555-0168",
+  "language": "hi",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2025-12-26T18:26:07.934Z"
+ },
+ {
+  "leadId": "lead_0383",
+  "firmId": "firm_northgate",
+  "email": "jonah.baptiste@mail.example",
+  "phone": "+1 (443) 555-0153",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2025-12-20T18:49:52.541Z"
+ },
+ {
+  "leadId": "lead_0079",
+  "firmId": "firm_harbor",
+  "email": "maya.osei@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2025-12-23T22:37:36.244Z"
+ },
+ {
+  "leadId": "lead_0149",
+  "firmId": "firm_harbor",
+  "email": "clara.rahman@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2025-12-19T11:59:54.336Z"
+ },
+ {
+  "leadId": "lead_0380",
+  "firmId": "firm_northgate",
+  "email": "zainab.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-20T16:04:05.227Z"
+ },
+ {
+  "leadId": "lead_0348",
+  "firmId": "firm_northgate",
+  "email": "kenji.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-25T20:15:16.585Z"
+ },
+ {
+  "leadId": "lead_0015",
+  "firmId": "firm_harbor",
+  "email": "idris.kapoor@mail.example",
+  "phone": "+1 (980) 555-0178",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2025-12-28T21:18:35.379Z"
+ },
+ {
+  "leadId": "lead_0469",
+  "firmId": "firm_northgate",
+  "email": "leila.tanaka@mail.example",
+  "phone": "+1 (853) 555-0159",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2025-12-27T21:51:38.233Z"
+ },
+ {
+  "leadId": "lead_0153",
+  "firmId": "firm_harbor",
+  "email": "marta.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2025-12-29T18:57:14.481Z"
+ },
+ {
+  "leadId": "lead_0263",
+  "firmId": "firm_harbor",
+  "email": "noor.qureshi@mail.example",
+  "phone": "+1 (217) 555-0186",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2025-12-23T22:06:43.740Z"
+ },
+ {
+  "leadId": "lead_0053",
+  "firmId": "firm_harbor",
+  "email": "maya.sato@mail.example",
+  "phone": "+1 (973) 555-0131",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2025-12-24T04:30:09.208Z"
+ },
+ {
+  "leadId": "lead_0421",
+  "firmId": "firm_northgate",
+  "email": "tariq.kowalski@mail.example",
+  "phone": "+1 (487) 555-0106",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2025-12-26T00:00:44.216Z"
+ },
+ {
+  "leadId": "lead_0568",
+  "firmId": "firm_northgate",
+  "email": "daniel.siddiqui@mail.example",
+  "phone": "+1 (878) 555-0168",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-01-02T06:16:13.214Z"
+ },
+ {
+  "leadId": "lead_0183",
+  "firmId": "firm_harbor",
+  "email": "tariq.duarte@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-01-01T02:05:15.050Z"
+ },
+ {
+  "leadId": "lead_0563",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (423) 555-0106",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2025-12-31T10:01:13.591Z"
+ },
+ {
+  "leadId": "lead_0066",
+  "firmId": "firm_harbor",
+  "email": "grace.fontaine@mail.example",
+  "phone": "+1 (797) 555-0156",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-01-03T13:14:00.490Z"
+ },
+ {
+  "leadId": "lead_0369",
+  "firmId": "firm_northgate",
+  "email": "dev.mensah@mail.example",
+  "phone": "+1 (273) 555-0121",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2025-12-30T16:30:54.406Z"
+ },
+ {
+  "leadId": "lead_0352",
+  "firmId": "firm_northgate",
+  "email": "fatima.abrams@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-01-06T20:19:41.759Z"
+ },
+ {
+  "leadId": "lead_0188",
+  "firmId": "firm_harbor",
+  "email": "maya.reyes@mail.example",
+  "phone": "+1 (377) 555-0149",
+  "language": "es",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-01-06T12:28:53.904Z"
+ },
+ {
+  "leadId": "lead_0499",
+  "firmId": "firm_northgate",
+  "email": "yuki.duarte@mail.example",
+  "phone": "+1 (984) 555-0148",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-01-09T18:17:41.682Z"
+ },
+ {
+  "leadId": "lead_0377",
+  "firmId": "firm_northgate",
+  "email": "paolo.okafor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-01-09T03:24:19.274Z"
+ },
+ {
+  "leadId": "lead_0453",
+  "firmId": "firm_northgate",
+  "email": "noor.tanaka@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-01-11T07:37:14.720Z"
+ },
+ {
+  "leadId": "lead_0413",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (645) 555-0180",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-01-11T05:24:52.313Z"
+ },
+ {
+  "leadId": "lead_0588",
+  "firmId": "firm_northgate",
+  "email": "noor.novak@mail.example",
+  "phone": "+1 (922) 555-0178",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-01-17T20:31:46.512Z"
+ },
+ {
+  "leadId": "lead_0489",
+  "firmId": "firm_northgate",
+  "email": "sofia.bello@mail.example",
+  "phone": "+1 (370) 555-0112",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-01-13T16:54:21.524Z"
+ },
+ {
+  "leadId": "lead_0505",
+  "firmId": "firm_northgate",
+  "email": "paolo.abrams@mail.example",
+  "phone": "+1 (938) 555-0148",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-01-13T09:05:11.430Z"
+ },
+ {
+  "leadId": "lead_0382",
+  "firmId": "firm_northgate",
+  "email": "mei.tanaka@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-01-18T02:39:42.254Z"
+ },
+ {
+  "leadId": "lead_0510",
+  "firmId": "firm_northgate",
+  "email": "marta.rahman@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-01-21T13:12:05.343Z"
+ },
+ {
+  "leadId": "lead_0587",
+  "firmId": "firm_northgate",
+  "email": "mateo.farouk@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-01-16T22:26:12.395Z"
+ },
+ {
+  "leadId": "lead_0374",
+  "firmId": "firm_northgate",
+  "email": "elena.petrova@mail.example",
+  "phone": "+1 (908) 555-0117",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-01-20T10:17:33.031Z"
+ },
+ {
+  "leadId": "lead_0054",
+  "firmId": "firm_harbor",
+  "email": "grace.petrova@mail.example",
+  "phone": "+1 (390) 555-0149",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-01-25T11:04:36.239Z"
+ },
+ {
+  "leadId": "lead_0078",
+  "firmId": "firm_harbor",
+  "email": "tariq.lindqvist@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-01-19T13:56:41.693Z"
+ },
+ {
+  "leadId": "lead_0562",
+  "firmId": "firm_northgate",
+  "email": "fatima.lindqvist@mail.example",
+  "phone": "+1 (744) 555-0199",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-01-25T14:59:19.721Z"
+ },
+ {
+  "leadId": "lead_0456",
+  "firmId": "firm_northgate",
+  "email": "maya.baptiste@mail.example",
+  "phone": "+1 (745) 555-0199",
+  "language": "hi",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-01-24T16:15:41.349Z"
+ },
+ {
+  "leadId": "lead_0590",
+  "firmId": "firm_northgate",
+  "email": "andre.becker@mail.example",
+  "phone": "+1 (388) 555-0115",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-01-30T01:40:24.145Z"
+ },
+ {
+  "leadId": "lead_0069",
+  "firmId": "firm_harbor",
+  "email": "priya.whitfield@mail.example",
+  "phone": "+1 (853) 555-0177",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-01-29T16:50:47.795Z"
+ },
+ {
+  "leadId": "lead_0229",
+  "firmId": "firm_harbor",
+  "email": "elena.okafor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-02-01T07:17:02.389Z"
+ },
+ {
+  "leadId": "lead_0030",
+  "firmId": "firm_harbor",
+  "email": "idris.farouk@mail.example",
+  "phone": "+1 (371) 555-0140",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-01-30T10:42:41.295Z"
+ },
+ {
+  "leadId": "lead_0500",
+  "firmId": "firm_northgate",
+  "email": "grace.farouk@mail.example",
+  "phone": "+1 (346) 555-0160",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-01-26T21:32:23.523Z"
+ },
+ {
+  "leadId": "lead_0502",
+  "firmId": "firm_northgate",
+  "email": "noor.hussain@mail.example",
+  "phone": "+1 (379) 555-0136",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-02-01T01:34:51.240Z"
+ },
+ {
+  "leadId": "lead_0128",
+  "firmId": "firm_harbor",
+  "email": "mateo.mensah@mail.example",
+  "phone": "+1 (606) 555-0117",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-01-27T11:04:07.783Z"
+ },
+ {
+  "leadId": "lead_0511",
+  "firmId": "firm_northgate",
+  "email": "clara.abrams@mail.example",
+  "phone": "+1 (429) 555-0118",
+  "language": "zh",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-03T20:49:27.811Z"
+ },
+ {
+  "leadId": "lead_0251",
+  "firmId": "firm_harbor",
+  "email": "mei.moretti@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-02-02T02:07:54.110Z"
+ },
+ {
+  "leadId": "lead_0575",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (773) 555-0102",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-01-29T07:51:57.445Z"
+ },
+ {
+  "leadId": "lead_0097",
+  "firmId": "firm_harbor",
+  "email": "dev.tanaka@mail.example",
+  "phone": "+1 (599) 555-0192",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-02-02T03:09:44.295Z"
+ },
+ {
+  "leadId": "lead_0561",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (258) 555-0110",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-02-02T06:54:53.771Z"
+ },
+ {
+  "leadId": "lead_0546",
+  "firmId": "firm_northgate",
+  "email": "mateo.kowalski@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-01T05:57:55.953Z"
+ },
+ {
+  "leadId": "lead_0230",
+  "firmId": "firm_harbor",
+  "email": "omar.qureshi@mail.example",
+  "phone": "+1 (913) 555-0125",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-02-05T08:27:03.192Z"
+ },
+ {
+  "leadId": "lead_0384",
+  "firmId": "firm_northgate",
+  "email": "tariq.chen@mail.example",
+  "phone": "+1 (211) 555-0153",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-02-06T00:53:30.023Z"
+ },
+ {
+  "leadId": "lead_0077",
+  "firmId": "firm_harbor",
+  "email": "marta.siddiqui@mail.example",
+  "phone": "+1 (753) 555-0119",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-02-02T16:45:04.685Z"
+ },
+ {
+  "leadId": "lead_0190",
+  "firmId": "firm_harbor",
+  "email": "dev.duarte@mail.example",
+  "phone": "+1 (447) 555-0188",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-02-04T05:26:26.427Z"
+ },
+ {
+  "leadId": "lead_0248",
+  "firmId": "firm_harbor",
+  "email": "idris.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-02-13T03:18:27.444Z"
+ },
+ {
+  "leadId": "lead_0021",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (729) 555-0191",
+  "language": "es",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-02-06T05:32:25.216Z"
+ },
+ {
+  "leadId": "lead_0177",
+  "firmId": "firm_harbor",
+  "email": "zainab.hussain@mail.example",
+  "phone": "+1 (609) 555-0175",
+  "language": "es",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-02-08T15:02:37.758Z"
+ },
+ {
+  "leadId": "lead_0581",
+  "firmId": "firm_northgate",
+  "email": "mateo.sato@mail.example",
+  "phone": null,
+  "language": "zh",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-11T02:12:13.116Z"
+ },
+ {
+  "leadId": "lead_0509",
+  "firmId": "firm_northgate",
+  "email": "maya.moretti@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-02-09T11:06:23.834Z"
+ },
+ {
+  "leadId": "lead_0365",
+  "firmId": "firm_northgate",
+  "email": "amara.novak@mail.example",
+  "phone": "+1 (613) 555-0103",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-02-11T12:52:40.962Z"
+ },
+ {
+  "leadId": "lead_0104",
+  "firmId": "firm_harbor",
+  "email": "dev.novak@mail.example",
+  "phone": "+1 (953) 555-0125",
+  "language": "zh",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-02-16T05:52:01.540Z"
+ },
+ {
+  "leadId": "lead_0162",
+  "firmId": "firm_harbor",
+  "email": "clara.tanaka@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-02-11T12:25:36.875Z"
+ },
+ {
+  "leadId": "lead_0330",
+  "firmId": "firm_harbor",
+  "email": "marta.novak@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-02-12T04:17:41.885Z"
+ },
+ {
+  "leadId": "lead_0436",
+  "firmId": "firm_northgate",
+  "email": "elena.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-13T16:48:23.250Z"
+ },
+ {
+  "leadId": "lead_0593",
+  "firmId": "firm_northgate",
+  "email": "marta.iyer@mail.example",
+  "phone": "+1 (220) 555-0184",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-02-15T16:51:35.179Z"
+ },
+ {
+  "leadId": "lead_0515",
+  "firmId": "firm_northgate",
+  "email": "paolo.novak@mail.example",
+  "phone": "+1 (464) 555-0108",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-02-19T20:11:36.943Z"
+ },
+ {
+  "leadId": "lead_0050",
+  "firmId": "firm_harbor",
+  "email": "viktor.whitfield@mail.example",
+  "phone": "+1 (492) 555-0101",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-02-19T09:24:18.875Z"
+ },
+ {
+  "leadId": "lead_0147",
+  "firmId": "firm_harbor",
+  "email": "dev.kapoor@mail.example",
+  "phone": "+1 (956) 555-0177",
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-02-17T17:00:05.820Z"
+ },
+ {
+  "leadId": "lead_0532",
+  "firmId": "firm_northgate",
+  "email": "mateo.hussain@mail.example",
+  "phone": "+1 (955) 555-0164",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-02-18T09:48:56.486Z"
+ },
+ {
+  "leadId": "lead_0004",
+  "firmId": "firm_harbor",
+  "email": "daniel.qureshi@mail.example",
+  "phone": "+1 (555) 555-0169",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-02-13T13:30:10.258Z"
+ },
+ {
+  "leadId": "lead_0254",
+  "firmId": "firm_harbor",
+  "email": "marta.shah@mail.example",
+  "phone": "+1 (617) 555-0120",
+  "language": "es",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-02-20T01:46:15.309Z"
+ },
+ {
+  "leadId": "lead_0407",
+  "firmId": "firm_northgate",
+  "email": "ines.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-02-19T06:27:38.947Z"
+ },
+ {
+  "leadId": "lead_0003",
+  "firmId": "firm_harbor",
+  "email": "tariq.haddad@mail.example",
+  "phone": "+1 (890) 555-0197",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-02-21T10:29:27.863Z"
+ },
+ {
+  "leadId": "lead_0564",
+  "firmId": "firm_northgate",
+  "email": "omar.duarte@mail.example",
+  "phone": "+1 (799) 555-0140",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-02-18T16:48:17.960Z"
+ },
+ {
+  "leadId": "lead_0414",
+  "firmId": "firm_northgate",
+  "email": "fatima.iyer@mail.example",
+  "phone": "+1 (789) 555-0151",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-17T03:31:57.734Z"
+ },
+ {
+  "leadId": "lead_0485",
+  "firmId": "firm_northgate",
+  "email": "sofia.lindqvist@mail.example",
+  "phone": "+1 (925) 555-0150",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-02-21T09:13:50.966Z"
+ },
+ {
+  "leadId": "lead_0415",
+  "firmId": "firm_northgate",
+  "email": "samuel.osei@mail.example",
+  "phone": "+1 (326) 555-0192",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-02-22T14:05:43.093Z"
+ },
+ {
+  "leadId": "lead_0470",
+  "firmId": "firm_northgate",
+  "email": "mei.tanaka@mail.example",
+  "phone": "+1 (816) 555-0165",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-02-21T16:04:02.150Z"
+ },
+ {
+  "leadId": "lead_0074",
+  "firmId": "firm_harbor",
+  "email": "leila.iyer@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-02-22T21:18:56.473Z"
+ },
+ {
+  "leadId": "lead_0430",
+  "firmId": "firm_northgate",
+  "email": "daniel.moretti@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-02-28T05:29:51.265Z"
+ },
+ {
+  "leadId": "lead_0211",
+  "firmId": "firm_harbor",
+  "email": "daniel.farouk@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-02-24T07:06:34.539Z"
+ },
+ {
+  "leadId": "lead_0316",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (885) 555-0183",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-02-26T14:47:56.889Z"
+ },
+ {
+  "leadId": "lead_0107",
+  "firmId": "firm_harbor",
+  "email": "dev.mensah@mail.example",
+  "phone": "+1 (345) 555-0167",
+  "language": "es",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-02-24T18:37:29.598Z"
+ },
+ {
+  "leadId": "lead_0336",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (688) 555-0128",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-03-01T02:57:19.278Z"
+ },
+ {
+  "leadId": "lead_0293",
+  "firmId": "firm_harbor",
+  "email": "priya.kapoor@mail.example",
+  "phone": "+1 (622) 555-0170",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-03-06T04:46:00.811Z"
+ },
+ {
+  "leadId": "lead_0519",
+  "firmId": "firm_northgate",
+  "email": "luis.petrova@mail.example",
+  "phone": "+1 (881) 555-0154",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-02-27T11:11:17.878Z"
+ },
+ {
+  "leadId": "lead_0067",
+  "firmId": "firm_harbor",
+  "email": "omar.moretti@mail.example",
+  "phone": "+1 (384) 555-0196",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-03-05T14:40:15.659Z"
+ },
+ {
+  "leadId": "lead_0549",
+  "firmId": "firm_northgate",
+  "email": "elena.kapoor@mail.example",
+  "phone": "+1 (670) 555-0152",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-02-28T19:42:29.485Z"
+ },
+ {
+  "leadId": "lead_0397",
+  "firmId": "firm_northgate",
+  "email": "idris.becker@mail.example",
+  "phone": "+1 (882) 555-0163",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-03-02T03:01:46.326Z"
+ },
+ {
+  "leadId": "lead_0166",
+  "firmId": "firm_harbor",
+  "email": "samuel.qureshi@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-03-02T08:23:20.623Z"
+ },
+ {
+  "leadId": "lead_0442",
+  "firmId": "firm_northgate",
+  "email": "hannah.reyes@mail.example",
+  "phone": "+1 (760) 555-0185",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-03-02T17:41:58.594Z"
+ },
+ {
+  "leadId": "lead_0062",
+  "firmId": "firm_harbor",
+  "email": "hannah.chen@mail.example",
+  "phone": "+1 (568) 555-0168",
+  "language": "hi",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-03-12T19:40:35.826Z"
+ },
+ {
+  "leadId": "lead_0155",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (788) 555-0109",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-03-14T14:35:17.153Z"
+ },
+ {
+  "leadId": "lead_0045",
+  "firmId": "firm_harbor",
+  "email": "grace.haddad@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-03-09T00:46:42.931Z"
+ },
+ {
+  "leadId": "lead_0353",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (799) 555-0127",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-03-07T09:26:49.530Z"
+ },
+ {
+  "leadId": "lead_0297",
+  "firmId": "firm_harbor",
+  "email": "samuel.fontaine@mail.example",
+  "phone": "+1 (330) 555-0136",
+  "language": "ar",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-03-13T09:37:44.621Z"
+ },
+ {
+  "leadId": "lead_0455",
+  "firmId": "firm_northgate",
+  "email": "ravi.mensah@mail.example",
+  "phone": "+1 (888) 555-0169",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-03-16T20:42:52.368Z"
+ },
+ {
+  "leadId": "lead_0529",
+  "firmId": "firm_northgate",
+  "email": "ines.abrams@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-03-18T20:58:09.518Z"
+ },
+ {
+  "leadId": "lead_0448",
+  "firmId": "firm_northgate",
+  "email": "grace.abrams@mail.example",
+  "phone": "+1 (385) 555-0148",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-03-17T07:33:54.301Z"
+ },
+ {
+  "leadId": "lead_0046",
+  "firmId": "firm_harbor",
+  "email": "paolo.shah@mail.example",
+  "phone": "+1 (693) 555-0102",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-03-13T18:54:16.823Z"
+ },
+ {
+  "leadId": "lead_0296",
+  "firmId": "firm_harbor",
+  "email": "ravi.kowalski@mail.example",
+  "phone": "+1 (716) 555-0153",
+  "language": "zh",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-03-17T21:14:13.610Z"
+ },
+ {
+  "leadId": "lead_0132",
+  "firmId": "firm_harbor",
+  "email": "dev.osei@mail.example",
+  "phone": "+1 (569) 555-0103",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-03-13T01:46:17.225Z"
+ },
+ {
+  "leadId": "lead_0280",
+  "firmId": "firm_harbor",
+  "email": "noor.novak@mail.example",
+  "phone": "+1 (626) 555-0130",
+  "language": "es",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-03-14T08:29:46.208Z"
+ },
+ {
+  "leadId": "lead_0550",
+  "firmId": "firm_northgate",
+  "email": "amara.sato@mail.example",
+  "phone": "+1 (837) 555-0152",
+  "language": "ar",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-03-11T08:37:44.987Z"
+ },
+ {
+  "leadId": "lead_0218",
+  "firmId": "firm_harbor",
+  "email": "marta.moretti@mail.example",
+  "phone": "+1 (752) 555-0118",
+  "language": "hi",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-03-12T06:21:19.746Z"
+ },
+ {
+  "leadId": "lead_0141",
+  "firmId": "firm_harbor",
+  "email": "andre.iyer@mail.example",
+  "phone": "+1 (952) 555-0140",
+  "language": "zh",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-03-16T20:16:28.987Z"
+ },
+ {
+  "leadId": "lead_0199",
+  "firmId": "firm_harbor",
+  "email": "paolo.okafor@mail.example",
+  "phone": "+1 (915) 555-0163",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-03-20T05:56:35.443Z"
+ },
+ {
+  "leadId": "lead_0224",
+  "firmId": "firm_harbor",
+  "email": "mei.becker@mail.example",
+  "phone": "+1 (600) 555-0194",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-03-15T11:18:01.325Z"
+ },
+ {
+  "leadId": "lead_0340",
+  "firmId": "firm_harbor",
+  "email": "elena.mensah@mail.example",
+  "phone": "+1 (777) 555-0109",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-03-23T08:31:28.039Z"
+ },
+ {
+  "leadId": "lead_0548",
+  "firmId": "firm_northgate",
+  "email": "zainab.fontaine@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-03-15T02:11:50.211Z"
+ },
+ {
+  "leadId": "lead_0337",
+  "firmId": "firm_harbor",
+  "email": "priya.siddiqui@mail.example",
+  "phone": "+1 (506) 555-0191",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-03-20T09:16:09.451Z"
+ },
+ {
+  "leadId": "lead_0195",
+  "firmId": "firm_harbor",
+  "email": "idris.fontaine@mail.example",
+  "phone": "+1 (691) 555-0191",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-03-16T11:09:55.867Z"
+ },
+ {
+  "leadId": "lead_0103",
+  "firmId": "firm_harbor",
+  "email": "marta.lindqvist@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-03-22T02:22:43.103Z"
+ },
+ {
+  "leadId": "lead_0033",
+  "firmId": "firm_harbor",
+  "email": "omar.abrams@mail.example",
+  "phone": "+1 (831) 555-0118",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-03-19T04:24:26.719Z"
+ },
+ {
+  "leadId": "lead_0279",
+  "firmId": "firm_harbor",
+  "email": "clara.lindqvist@mail.example",
+  "phone": "+1 (291) 555-0177",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-03-20T14:55:05.963Z"
+ },
+ {
+  "leadId": "lead_0466",
+  "firmId": "firm_northgate",
+  "email": "jonah.novak@mail.example",
+  "phone": "+1 (731) 555-0199",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-03-29T02:29:55.892Z"
+ },
+ {
+  "leadId": "lead_0534",
+  "firmId": "firm_northgate",
+  "email": "sofia.petrova@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-03-28T07:45:17.455Z"
+ },
+ {
+  "leadId": "lead_0555",
+  "firmId": "firm_northgate",
+  "email": "idris.rahman@mail.example",
+  "phone": "+1 (460) 555-0163",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-03-23T08:09:57.906Z"
+ },
+ {
+  "leadId": "lead_0513",
+  "firmId": "firm_northgate",
+  "email": "mei.shah@mail.example",
+  "phone": "+1 (542) 555-0190",
+  "language": "ar",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-03-31T12:56:06.301Z"
+ },
+ {
+  "leadId": "lead_0047",
+  "firmId": "firm_harbor",
+  "email": "jonah.iyer@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-04-01T17:55:17.503Z"
+ },
+ {
+  "leadId": "lead_0093",
+  "firmId": "firm_harbor",
+  "email": "jonah.iyer@mail.example",
+  "phone": "+1 (887) 555-0122",
+  "language": "ar",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-04-03T08:34:41.415Z"
+ },
+ {
+  "leadId": "lead_0165",
+  "firmId": "firm_harbor",
+  "email": "priya.tanaka@mail.example",
+  "phone": "+1 (484) 555-0135",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-03-28T12:08:34.920Z"
+ },
+ {
+  "leadId": "lead_0029",
+  "firmId": "firm_harbor",
+  "email": "elena.hussain@mail.example",
+  "phone": "+1 (298) 555-0166",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-03-27T17:14:04.124Z"
+ },
+ {
+  "leadId": "lead_0055",
+  "firmId": "firm_harbor",
+  "email": "daniel.petrova@mail.example",
+  "phone": "+1 (574) 555-0195",
+  "language": "es",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-04-02T00:06:10.386Z"
+ },
+ {
+  "leadId": "lead_0170",
+  "firmId": "firm_harbor",
+  "email": "idris.sato@mail.example",
+  "phone": "+1 (819) 555-0188",
+  "language": "ar",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-03-28T00:08:09.962Z"
+ },
+ {
+  "leadId": "lead_0344",
+  "firmId": "firm_northgate",
+  "email": "andre.moretti@mail.example",
+  "phone": "+1 (972) 555-0191",
+  "language": "hi",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-03-29T04:03:15.363Z"
+ },
+ {
+  "leadId": "lead_0277",
+  "firmId": "firm_harbor",
+  "email": "ravi.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-04-07T11:56:15.505Z"
+ },
+ {
+  "leadId": "lead_0542",
+  "firmId": "firm_northgate",
+  "email": "noor.moretti@mail.example",
+  "phone": "+1 (888) 555-0136",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-04-06T15:41:49.931Z"
+ },
+ {
+  "leadId": "lead_0578",
+  "firmId": "firm_northgate",
+  "email": "marta.sato@mail.example",
+  "phone": "+1 (760) 555-0174",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-04-07T04:51:52.791Z"
+ },
+ {
+  "leadId": "lead_0474",
+  "firmId": "firm_northgate",
+  "email": "andre.farouk@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-04-03T14:00:15.796Z"
+ },
+ {
+  "leadId": "lead_0591",
+  "firmId": "firm_northgate",
+  "email": "paolo.ricci@mail.example",
+  "phone": "+1 (573) 555-0134",
+  "language": "es",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-06T18:00:31.583Z"
+ },
+ {
+  "leadId": "lead_0082",
+  "firmId": "firm_harbor",
+  "email": "dev.haddad@mail.example",
+  "phone": "+1 (862) 555-0186",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-04-04T15:29:26.762Z"
+ },
+ {
+  "leadId": "lead_0435",
+  "firmId": "firm_northgate",
+  "email": "andre.sato@mail.example",
+  "phone": "+1 (313) 555-0118",
+  "language": "ar",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-03-31T20:56:54.911Z"
+ },
+ {
+  "leadId": "lead_0022",
+  "firmId": "firm_harbor",
+  "email": "fatima.rahman@mail.example",
+  "phone": "+1 (765) 555-0134",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-04-06T00:03:10.862Z"
+ },
+ {
+  "leadId": "lead_0528",
+  "firmId": "firm_northgate",
+  "email": "elena.kowalski@mail.example",
+  "phone": "+1 (504) 555-0129",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-04-04T01:24:30.324Z"
+ },
+ {
+  "leadId": "lead_0207",
+  "firmId": "firm_harbor",
+  "email": "zainab.hussain@mail.example",
+  "phone": "+1 (874) 555-0123",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-04-02T20:14:33.090Z"
+ },
+ {
+  "leadId": "lead_0592",
+  "firmId": "firm_northgate",
+  "email": "omar.haddad@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-02T08:22:12.941Z"
+ },
+ {
+  "leadId": "lead_0027",
+  "firmId": "firm_harbor",
+  "email": "daniel.mensah@mail.example",
+  "phone": "+1 (252) 555-0109",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-04-02T13:14:05.332Z"
+ },
+ {
+  "leadId": "lead_0491",
+  "firmId": "firm_northgate",
+  "email": "elena.shah@mail.example",
+  "phone": "+1 (384) 555-0174",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-10T18:22:02.907Z"
+ },
+ {
+  "leadId": "lead_0386",
+  "firmId": "firm_northgate",
+  "email": "luis.qureshi@mail.example",
+  "phone": "+1 (601) 555-0130",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-04-04T21:36:45.679Z"
+ },
+ {
+  "leadId": "lead_0168",
+  "firmId": "firm_harbor",
+  "email": "noor.fontaine@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-04-03T12:07:42.110Z"
+ },
+ {
+  "leadId": "lead_0076",
+  "firmId": "firm_harbor",
+  "email": "viktor.hussain@mail.example",
+  "phone": "+1 (429) 555-0126",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-04-13T05:16:22.912Z"
+ },
+ {
+  "leadId": "lead_0443",
+  "firmId": "firm_northgate",
+  "email": "tariq.kapoor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-04-12T16:45:16.418Z"
+ },
+ {
+  "leadId": "lead_0595",
+  "firmId": "firm_northgate",
+  "email": "leila.kapoor@mail.example",
+  "phone": "+1 (658) 555-0144",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-04-09T15:55:33.339Z"
+ },
+ {
+  "leadId": "lead_0347",
+  "firmId": "firm_northgate",
+  "email": "amara.mensah@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-04-06T04:12:55.546Z"
+ },
+ {
+  "leadId": "lead_0523",
+  "firmId": "firm_northgate",
+  "email": "viktor.sato@mail.example",
+  "phone": "+1 (456) 555-0133",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-04-15T15:55:42.745Z"
+ },
+ {
+  "leadId": "lead_0264",
+  "firmId": "firm_harbor",
+  "email": "elena.chen@mail.example",
+  "phone": "+1 (814) 555-0151",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-04-12T04:39:25.321Z"
+ },
+ {
+  "leadId": "lead_0049",
+  "firmId": "firm_harbor",
+  "email": "marta.rahman@mail.example",
+  "phone": "+1 (868) 555-0129",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-04-13T00:16:50.709Z"
+ },
+ {
+  "leadId": "lead_0016",
+  "firmId": "firm_harbor",
+  "email": "clara.ricci@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-04-18T10:05:17.494Z"
+ },
+ {
+  "leadId": "lead_0185",
+  "firmId": "firm_harbor",
+  "email": "andre.becker@mail.example",
+  "phone": "+1 (358) 555-0140",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-04-12T20:38:06.904Z"
+ },
+ {
+  "leadId": "lead_0476",
+  "firmId": "firm_northgate",
+  "email": "marta.iyer@mail.example",
+  "phone": "+1 (670) 555-0190",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-04-19T21:20:45.335Z"
+ },
+ {
+  "leadId": "lead_0508",
+  "firmId": "firm_northgate",
+  "email": "hannah.becker@mail.example",
+  "phone": "+1 (671) 555-0174",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-04-13T10:24:08.525Z"
+ },
+ {
+  "leadId": "lead_0135",
+  "firmId": "firm_harbor",
+  "email": "ines.qureshi@mail.example",
+  "phone": "+1 (280) 555-0172",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-04-15T02:22:22.790Z"
+ },
+ {
+  "leadId": "lead_0417",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (911) 555-0176",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-13T03:49:59.954Z"
+ },
+ {
+  "leadId": "lead_0070",
+  "firmId": "firm_harbor",
+  "email": "noor.reyes@mail.example",
+  "phone": "+1 (869) 555-0116",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-04-18T10:59:02.841Z"
+ },
+ {
+  "leadId": "lead_0013",
+  "firmId": "firm_harbor",
+  "email": "leila.iyer@mail.example",
+  "phone": "+1 (905) 555-0190",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-04-14T01:52:16.613Z"
+ },
+ {
+  "leadId": "lead_0440",
+  "firmId": "firm_northgate",
+  "email": "marta.sato@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-04-16T03:20:40.427Z"
+ },
+ {
+  "leadId": "lead_0180",
+  "firmId": "firm_harbor",
+  "email": "amara.farouk@mail.example",
+  "phone": "+1 (222) 555-0164",
+  "language": "ar",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-04-19T10:43:21.112Z"
+ },
+ {
+  "leadId": "lead_0249",
+  "firmId": "firm_harbor",
+  "email": "grace.qureshi@mail.example",
+  "phone": "+1 (948) 555-0145",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-04-16T16:10:42.592Z"
+ },
+ {
+  "leadId": "lead_0363",
+  "firmId": "firm_northgate",
+  "email": "luis.rahman@mail.example",
+  "phone": "+1 (405) 555-0199",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-04-17T23:14:16.030Z"
+ },
+ {
+  "leadId": "lead_0577",
+  "firmId": "firm_northgate",
+  "email": "elena.siddiqui@mail.example",
+  "phone": "+1 (936) 555-0196",
+  "language": "es",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-04-22T04:57:48.786Z"
+ },
+ {
+  "leadId": "lead_0285",
+  "firmId": "firm_harbor",
+  "email": "elena.siddiqui@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-04-22T04:10:56.342Z"
+ },
+ {
+  "leadId": "lead_0495",
+  "firmId": "firm_northgate",
+  "email": "noor.osei@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-21T22:02:28.420Z"
+ },
+ {
+  "leadId": "lead_0215",
+  "firmId": "firm_harbor",
+  "email": "amara.becker@mail.example",
+  "phone": "+1 (289) 555-0144",
+  "language": "es",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-04-29T07:17:20.786Z"
+ },
+ {
+  "leadId": "lead_0366",
+  "firmId": "firm_northgate",
+  "email": "omar.reyes@mail.example",
+  "phone": "+1 (220) 555-0135",
+  "language": "zh",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-04-29T08:40:48.874Z"
+ },
+ {
+  "leadId": "lead_0530",
+  "firmId": "firm_northgate",
+  "email": "omar.petrova@mail.example",
+  "phone": "+1 (609) 555-0112",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-04-23T06:47:26.802Z"
+ },
+ {
+  "leadId": "lead_0318",
+  "firmId": "firm_harbor",
+  "email": "yuki.whitfield@mail.example",
+  "phone": "+1 (938) 555-0117",
+  "language": "zh",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-04-30T21:38:19.954Z"
+ },
+ {
+  "leadId": "lead_0497",
+  "firmId": "firm_northgate",
+  "email": "leila.mensah@mail.example",
+  "phone": "+1 (548) 555-0142",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-05-02T22:49:40.553Z"
+ },
+ {
+  "leadId": "lead_0400",
+  "firmId": "firm_northgate",
+  "email": "kenji.farouk@mail.example",
+  "phone": "+1 (419) 555-0182",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-04-26T21:47:15.447Z"
+ },
+ {
+  "leadId": "lead_0350",
+  "firmId": "firm_northgate",
+  "email": "ravi.moretti@mail.example",
+  "phone": "+1 (968) 555-0161",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-04-27T05:07:26.526Z"
+ },
+ {
+  "leadId": "lead_0158",
+  "firmId": "firm_harbor",
+  "email": "mateo.bello@mail.example",
+  "phone": "+1 (231) 555-0135",
+  "language": "es",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-04-30T04:53:59.476Z"
+ },
+ {
+  "leadId": "lead_0172",
+  "firmId": "firm_harbor",
+  "email": "hannah.bello@mail.example",
+  "phone": "+1 (728) 555-0118",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-05-02T18:18:48.920Z"
+ },
+ {
+  "leadId": "lead_0387",
+  "firmId": "firm_northgate",
+  "email": "fatima.moretti@mail.example",
+  "phone": "+1 (986) 555-0132",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-04T21:58:52.394Z"
+ },
+ {
+  "leadId": "lead_0582",
+  "firmId": "firm_northgate",
+  "email": "paolo.petrova@mail.example",
+  "phone": "+1 (509) 555-0196",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-01T22:00:41.084Z"
+ },
+ {
+  "leadId": "lead_0368",
+  "firmId": "firm_northgate",
+  "email": "mei.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-05-01T00:55:37.600Z"
+ },
+ {
+  "leadId": "lead_0360",
+  "firmId": "firm_northgate",
+  "email": "ines.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-08T06:17:59.020Z"
+ },
+ {
+  "leadId": "lead_0356",
+  "firmId": "firm_northgate",
+  "email": "sofia.farouk@mail.example",
+  "phone": "+1 (735) 555-0110",
+  "language": "zh",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-05-06T14:33:29.122Z"
+ },
+ {
+  "leadId": "lead_0463",
+  "firmId": "firm_northgate",
+  "email": "tariq.alvarez@mail.example",
+  "phone": "+1 (906) 555-0191",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-09T15:51:59.449Z"
+ },
+ {
+  "leadId": "lead_0419",
+  "firmId": "firm_northgate",
+  "email": "mateo.rahman@mail.example",
+  "phone": "+1 (584) 555-0159",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-05-02T00:24:37.995Z"
+ },
+ {
+  "leadId": "lead_0256",
+  "firmId": "firm_harbor",
+  "email": "noor.novak@mail.example",
+  "phone": "+1 (656) 555-0131",
+  "language": "ar",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-05-09T07:30:59.959Z"
+ },
+ {
+  "leadId": "lead_0504",
+  "firmId": "firm_northgate",
+  "email": "mateo.haddad@mail.example",
+  "phone": "+1 (761) 555-0163",
+  "language": "es",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-05-10T14:47:06.832Z"
+ },
+ {
+  "leadId": "lead_0404",
+  "firmId": "firm_northgate",
+  "email": "sofia.haddad@mail.example",
+  "phone": "+1 (609) 555-0173",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-05-08T11:31:14.192Z"
+ },
+ {
+  "leadId": "lead_0237",
+  "firmId": "firm_harbor",
+  "email": "luis.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-05-11T21:43:10.956Z"
+ },
+ {
+  "leadId": "lead_0200",
+  "firmId": "firm_harbor",
+  "email": "mateo.reyes@mail.example",
+  "phone": "+1 (342) 555-0173",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-05-10T03:13:09.755Z"
+ },
+ {
+  "leadId": "lead_0358",
+  "firmId": "firm_northgate",
+  "email": "tariq.kowalski@mail.example",
+  "phone": "+1 (609) 555-0105",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-09T16:24:21.611Z"
+ },
+ {
+  "leadId": "lead_0308",
+  "firmId": "firm_harbor",
+  "email": "clara.okafor@mail.example",
+  "phone": "+1 (688) 555-0118",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-05-12T11:38:54.399Z"
+ },
+ {
+  "leadId": "lead_0060",
+  "firmId": "firm_harbor",
+  "email": "hannah.tanaka@mail.example",
+  "phone": "+1 (611) 555-0118",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-05-12T14:35:34.650Z"
+ },
+ {
+  "leadId": "lead_0206",
+  "firmId": "firm_harbor",
+  "email": "tariq.iyer@mail.example",
+  "phone": "+1 (355) 555-0133",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-05-09T19:54:23.315Z"
+ },
+ {
+  "leadId": "lead_0161",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (559) 555-0143",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-05-13T08:13:15.845Z"
+ },
+ {
+  "leadId": "lead_0142",
+  "firmId": "firm_harbor",
+  "email": "grace.reyes@mail.example",
+  "phone": "+1 (353) 555-0171",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-05-14T11:53:44.425Z"
+ },
+ {
+  "leadId": "lead_0543",
+  "firmId": "firm_northgate",
+  "email": "paolo.kapoor@mail.example",
+  "phone": "+1 (365) 555-0187",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-12T17:48:46.893Z"
+ },
+ {
+  "leadId": "lead_0376",
+  "firmId": "firm_northgate",
+  "email": "ines.rahman@mail.example",
+  "phone": "+1 (790) 555-0106",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-14T19:07:31.812Z"
+ },
+ {
+  "leadId": "lead_0134",
+  "firmId": "firm_harbor",
+  "email": "grace.mensah@mail.example",
+  "phone": "+1 (212) 555-0184",
+  "language": "zh",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-05-22T00:04:24.186Z"
+ },
+ {
+  "leadId": "lead_0126",
+  "firmId": "firm_harbor",
+  "email": "kenji.reyes@mail.example",
+  "phone": "+1 (733) 555-0117",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-05-15T11:49:27.010Z"
+ },
+ {
+  "leadId": "lead_0035",
+  "firmId": "firm_harbor",
+  "email": "priya.qureshi@mail.example",
+  "phone": "+1 (749) 555-0181",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-05-20T04:19:14.782Z"
+ },
+ {
+  "leadId": "lead_0540",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (875) 555-0140",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-18T09:09:22.612Z"
+ },
+ {
+  "leadId": "lead_0426",
+  "firmId": "firm_northgate",
+  "email": "amara.kowalski@mail.example",
+  "phone": "+1 (616) 555-0183",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-23T10:42:32.434Z"
+ },
+ {
+  "leadId": "lead_0428",
+  "firmId": "firm_northgate",
+  "email": "samuel.bello@mail.example",
+  "phone": "+1 (360) 555-0168",
+  "language": "ar",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-16T14:02:57.814Z"
+ },
+ {
+  "leadId": "lead_0572",
+  "firmId": "firm_northgate",
+  "email": "andre.tanaka@mail.example",
+  "phone": "+1 (581) 555-0142",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-22T02:02:19.045Z"
+ },
+ {
+  "leadId": "lead_0089",
+  "firmId": "firm_harbor",
+  "email": "luis.qureshi@mail.example",
+  "phone": "+1 (313) 555-0166",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-05-23T05:34:08.789Z"
+ },
+ {
+  "leadId": "lead_0379",
+  "firmId": "firm_northgate",
+  "email": "priya.siddiqui@mail.example",
+  "phone": "+1 (838) 555-0188",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-22T10:02:31.959Z"
+ },
+ {
+  "leadId": "lead_0169",
+  "firmId": "firm_harbor",
+  "email": "amara.bello@mail.example",
+  "phone": "+1 (371) 555-0172",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-05-19T19:02:26.141Z"
+ },
+ {
+  "leadId": "lead_0423",
+  "firmId": "firm_northgate",
+  "email": "sofia.shah@mail.example",
+  "phone": "+1 (691) 555-0198",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-05-21T19:44:14.620Z"
+ },
+ {
+  "leadId": "lead_0260",
+  "firmId": "firm_harbor",
+  "email": "priya.novak@mail.example",
+  "phone": "+1 (543) 555-0163",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-05-21T18:59:10.414Z"
+ },
+ {
+  "leadId": "lead_0301",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (438) 555-0145",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-05-28T20:03:04.481Z"
+ },
+ {
+  "leadId": "lead_0596",
+  "firmId": "firm_northgate",
+  "email": "zainab.bello@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-05-29T16:17:20.680Z"
+ },
+ {
+  "leadId": "lead_0028",
+  "firmId": "firm_harbor",
+  "email": "grace.okafor@mail.example",
+  "phone": "+1 (434) 555-0186",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-05-29T04:04:15.517Z"
+ },
+ {
+  "leadId": "lead_0217",
+  "firmId": "firm_harbor",
+  "email": "mei.ricci@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-05-28T04:47:43.784Z"
+ },
+ {
+  "leadId": "lead_0570",
+  "firmId": "firm_northgate",
+  "email": "noor.whitfield@mail.example",
+  "phone": "+1 (478) 555-0121",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-30T17:57:37.860Z"
+ },
+ {
+  "leadId": "lead_0315",
+  "firmId": "firm_harbor",
+  "email": "maya.shah@mail.example",
+  "phone": "+1 (481) 555-0154",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-05-26T15:22:23.523Z"
+ },
+ {
+  "leadId": "lead_0359",
+  "firmId": "firm_northgate",
+  "email": "fatima.bello@mail.example",
+  "phone": "+1 (679) 555-0175",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-05-31T04:51:35.903Z"
+ },
+ {
+  "leadId": "lead_0597",
+  "firmId": "firm_northgate",
+  "email": "jonah.becker@mail.example",
+  "phone": "+1 (613) 555-0113",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-06-04T15:47:23.535Z"
+ },
+ {
+  "leadId": "lead_0483",
+  "firmId": "firm_northgate",
+  "email": "fatima.baptiste@mail.example",
+  "phone": "+1 (556) 555-0121",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-05-28T04:37:52.280Z"
+ },
+ {
+  "leadId": "lead_0431",
+  "firmId": "firm_northgate",
+  "email": "ravi.sato@mail.example",
+  "phone": "+1 (315) 555-0118",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-05-28T15:13:38.595Z"
+ },
+ {
+  "leadId": "lead_0241",
+  "firmId": "firm_harbor",
+  "email": "dev.iyer@mail.example",
+  "phone": "+1 (621) 555-0143",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-06-02T21:11:58.585Z"
+ },
+ {
+  "leadId": "lead_0017",
+  "firmId": "firm_harbor",
+  "email": "samuel.tanaka@mail.example",
+  "phone": "+1 (500) 555-0158",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-05-29T17:41:24.103Z"
+ },
+ {
+  "leadId": "lead_0255",
+  "firmId": "firm_harbor",
+  "email": "clara.baptiste@mail.example",
+  "phone": "+1 (694) 555-0180",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-06-03T07:08:02.274Z"
+ },
+ {
+  "leadId": "lead_0325",
+  "firmId": "firm_harbor",
+  "email": "dev.osei@mail.example",
+  "phone": "+1 (304) 555-0104",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-06-09T11:10:09.881Z"
+ },
+ {
+  "leadId": "lead_0002",
+  "firmId": "firm_harbor",
+  "email": "priya.okafor@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-06-05T03:08:36.813Z"
+ },
+ {
+  "leadId": "lead_0042",
+  "firmId": "firm_harbor",
+  "email": "zainab.osei@mail.example",
+  "phone": "+1 (913) 555-0191",
+  "language": "es",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-06-07T14:32:50.472Z"
+ },
+ {
+  "leadId": "lead_0283",
+  "firmId": "firm_harbor",
+  "email": "zainab.reyes@mail.example",
+  "phone": "+1 (403) 555-0121",
+  "language": "es",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-06-10T14:36:46.467Z"
+ },
+ {
+  "leadId": "lead_0313",
+  "firmId": "firm_harbor",
+  "email": "dev.whitfield@mail.example",
+  "phone": "+1 (765) 555-0176",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-06-04T13:34:22.333Z"
+ },
+ {
+  "leadId": "lead_0194",
+  "firmId": "firm_harbor",
+  "email": "mateo.mensah@mail.example",
+  "phone": "+1 (569) 555-0161",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-06-05T13:48:48.680Z"
+ },
+ {
+  "leadId": "lead_0173",
+  "firmId": "firm_harbor",
+  "email": "marta.qureshi@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-06-04T01:13:16.217Z"
+ },
+ {
+  "leadId": "lead_0512",
+  "firmId": "firm_northgate",
+  "email": "mateo.reyes@mail.example",
+  "phone": "+1 (544) 555-0161",
+  "language": "es",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-06-13T00:57:19.042Z"
+ },
+ {
+  "leadId": "lead_0584",
+  "firmId": "firm_northgate",
+  "email": "omar.farouk@mail.example",
+  "phone": "+1 (424) 555-0162",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-06-06T05:34:42.890Z"
+ },
+ {
+  "leadId": "lead_0461",
+  "firmId": "firm_northgate",
+  "email": "jonah.reyes@mail.example",
+  "phone": "+1 (835) 555-0172",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-12T01:06:30.023Z"
+ },
+ {
+  "leadId": "lead_0238",
+  "firmId": "firm_harbor",
+  "email": "sofia.qureshi@mail.example",
+  "phone": "+1 (466) 555-0185",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-06-11T05:12:44.637Z"
+ },
+ {
+  "leadId": "lead_0401",
+  "firmId": "firm_northgate",
+  "email": "dev.chen@mail.example",
+  "phone": "+1 (611) 555-0198",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-17T05:21:50.619Z"
+ },
+ {
+  "leadId": "lead_0371",
+  "firmId": "firm_northgate",
+  "email": "daniel.qureshi@mail.example",
+  "phone": "+1 (552) 555-0100",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-06-17T02:39:27.375Z"
+ },
+ {
+  "leadId": "lead_0370",
+  "firmId": "firm_northgate",
+  "email": "viktor.kapoor@mail.example",
+  "phone": "+1 (377) 555-0105",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-06-15T07:33:17.551Z"
+ },
+ {
+  "leadId": "lead_0501",
+  "firmId": "firm_northgate",
+  "email": "yuki.ricci@mail.example",
+  "phone": "+1 (244) 555-0161",
+  "language": "ar",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-06-12T20:18:46.630Z"
+ },
+ {
+  "leadId": "lead_0208",
+  "firmId": "firm_harbor",
+  "email": "paolo.bello@mail.example",
+  "phone": "+1 (915) 555-0194",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-06-13T01:27:54.384Z"
+ },
+ {
+  "leadId": "lead_0086",
+  "firmId": "firm_harbor",
+  "email": "dev.lindqvist@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-06-15T09:39:44.420Z"
+ },
+ {
+  "leadId": "lead_0399",
+  "firmId": "firm_northgate",
+  "email": "mateo.lindqvist@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-06-16T11:01:54.242Z"
+ },
+ {
+  "leadId": "lead_0538",
+  "firmId": "firm_northgate",
+  "email": "viktor.tanaka@mail.example",
+  "phone": "+1 (475) 555-0110",
+  "language": "ar",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-06-14T11:50:04.442Z"
+ },
+ {
+  "leadId": "lead_0189",
+  "firmId": "firm_harbor",
+  "email": "mei.kapoor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-06-11T05:05:41.318Z"
+ },
+ {
+  "leadId": "lead_0065",
+  "firmId": "firm_harbor",
+  "email": "viktor.iyer@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-06-19T19:21:05.007Z"
+ },
+ {
+  "leadId": "lead_0234",
+  "firmId": "firm_harbor",
+  "email": "daniel.moretti@mail.example",
+  "phone": "+1 (885) 555-0111",
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-06-20T22:11:46.337Z"
+ },
+ {
+  "leadId": "lead_0447",
+  "firmId": "firm_northgate",
+  "email": "marta.haddad@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-13T21:14:42.749Z"
+ },
+ {
+  "leadId": "lead_0412",
+  "firmId": "firm_northgate",
+  "email": "noor.hussain@mail.example",
+  "phone": "+1 (763) 555-0133",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-13T23:29:23.634Z"
+ },
+ {
+  "leadId": "lead_0349",
+  "firmId": "firm_northgate",
+  "email": "amara.whitfield@mail.example",
+  "phone": "+1 (521) 555-0195",
+  "language": "zh",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-06-15T05:38:05.906Z"
+ },
+ {
+  "leadId": "lead_0025",
+  "firmId": "firm_harbor",
+  "email": "dev.osei@mail.example",
+  "phone": "+1 (519) 555-0100",
+  "language": "hi",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-06-15T06:03:51.576Z"
+ },
+ {
+  "leadId": "lead_0490",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (946) 555-0194",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-21T02:36:49.020Z"
+ },
+ {
+  "leadId": "lead_0527",
+  "firmId": "firm_northgate",
+  "email": "ravi.reyes@mail.example",
+  "phone": "+1 (750) 555-0101",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-06-23T12:06:49.669Z"
+ },
+ {
+  "leadId": "lead_0498",
+  "firmId": "firm_northgate",
+  "email": "hannah.novak@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-06-24T20:43:58.632Z"
+ },
+ {
+  "leadId": "lead_0309",
+  "firmId": "firm_harbor",
+  "email": "paolo.farouk@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-06-23T03:06:18.573Z"
+ },
+ {
+  "leadId": "lead_0339",
+  "firmId": "firm_harbor",
+  "email": "tariq.sato@mail.example",
+  "phone": "+1 (460) 555-0103",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-06-21T05:28:55.240Z"
+ },
+ {
+  "leadId": "lead_0312",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (502) 555-0104",
+  "language": "zh",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-06-19T10:19:58.131Z"
+ },
+ {
+  "leadId": "lead_0304",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (435) 555-0135",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-06-17T16:47:55.992Z"
+ },
+ {
+  "leadId": "lead_0262",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (880) 555-0181",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-06-25T11:48:14.279Z"
+ },
+ {
+  "leadId": "lead_0449",
+  "firmId": "firm_northgate",
+  "email": "grace.moretti@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-06-23T17:38:22.303Z"
+ },
+ {
+  "leadId": "lead_0326",
+  "firmId": "firm_harbor",
+  "email": "tariq.becker@mail.example",
+  "phone": "+1 (922) 555-0109",
+  "language": "zh",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-06-20T19:33:36.654Z"
+ },
+ {
+  "leadId": "lead_0481",
+  "firmId": "firm_northgate",
+  "email": "fatima.alvarez@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-27T03:36:45.747Z"
+ },
+ {
+  "leadId": "lead_0487",
+  "firmId": "firm_northgate",
+  "email": "amara.qureshi@mail.example",
+  "phone": "+1 (691) 555-0154",
+  "language": "es",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-06-27T08:37:24.767Z"
+ },
+ {
+  "leadId": "lead_0072",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (905) 555-0123",
+  "language": "es",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-06-26T08:53:43.944Z"
+ },
+ {
+  "leadId": "lead_0005",
+  "firmId": "firm_harbor",
+  "email": "luis.whitfield@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-06-25T16:28:19.947Z"
+ },
+ {
+  "leadId": "lead_0314",
+  "firmId": "firm_harbor",
+  "email": "daniel.petrova@mail.example",
+  "phone": "+1 (941) 555-0100",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-06-27T03:55:35.815Z"
+ },
+ {
+  "leadId": "lead_0014",
+  "firmId": "firm_harbor",
+  "email": "leila.rahman@mail.example",
+  "phone": null,
+  "language": "zh",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-07-01T03:58:22.778Z"
+ },
+ {
+  "leadId": "lead_0008",
+  "firmId": "firm_harbor",
+  "email": "elena.sato@mail.example",
+  "phone": "+1 (710) 555-0199",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-07-03T06:06:59.550Z"
+ },
+ {
+  "leadId": "lead_0488",
+  "firmId": "firm_northgate",
+  "email": "sofia.okafor@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-03T04:39:41.103Z"
+ },
+ {
+  "leadId": "lead_0390",
+  "firmId": "firm_northgate",
+  "email": "clara.bello@mail.example",
+  "phone": "+1 (662) 555-0110",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-02T18:46:34.779Z"
+ },
+ {
+  "leadId": "lead_0342",
+  "firmId": "firm_northgate",
+  "email": "ines.fontaine@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-06-29T00:21:14.212Z"
+ },
+ {
+  "leadId": "lead_0580",
+  "firmId": "firm_northgate",
+  "email": "daniel.becker@mail.example",
+  "phone": "+1 (664) 555-0171",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-06-30T05:41:38.469Z"
+ },
+ {
+  "leadId": "lead_0425",
+  "firmId": "firm_northgate",
+  "email": "grace.moretti@mail.example",
+  "phone": "+1 (508) 555-0117",
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-07-04T06:47:38.042Z"
+ },
+ {
+  "leadId": "lead_0402",
+  "firmId": "firm_northgate",
+  "email": "grace.becker@mail.example",
+  "phone": "+1 (285) 555-0182",
+  "language": "zh",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-06-26T17:02:34.336Z"
+ },
+ {
+  "leadId": "lead_0048",
+  "firmId": "firm_harbor",
+  "email": "idris.alvarez@mail.example",
+  "phone": "+1 (341) 555-0186",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-07-06T10:03:00.015Z"
+ },
+ {
+  "leadId": "lead_0205",
+  "firmId": "firm_harbor",
+  "email": "mei.ricci@mail.example",
+  "phone": "+1 (313) 555-0168",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-07-05T03:08:19.572Z"
+ },
+ {
+  "leadId": "lead_0037",
+  "firmId": "firm_harbor",
+  "email": "noor.ricci@mail.example",
+  "phone": "+1 (900) 555-0190",
+  "language": "zh",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-07-07T14:40:45.855Z"
+ },
+ {
+  "leadId": "lead_0429",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (263) 555-0193",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-07-04T14:53:15.257Z"
+ },
+ {
+  "leadId": "lead_0154",
+  "firmId": "firm_harbor",
+  "email": "mei.osei@mail.example",
+  "phone": "+1 (589) 555-0124",
+  "language": "es",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-07-07T15:27:15.362Z"
+ },
+ {
+  "leadId": "lead_0327",
+  "firmId": "firm_harbor",
+  "email": "mei.alvarez@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-07-10T21:26:54.020Z"
+ },
+ {
+  "leadId": "lead_0193",
+  "firmId": "firm_harbor",
+  "email": "mateo.baptiste@mail.example",
+  "phone": "+1 (911) 555-0120",
+  "language": "zh",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-07-11T12:23:04.338Z"
+ },
+ {
+  "leadId": "lead_0422",
+  "firmId": "firm_northgate",
+  "email": "kenji.becker@mail.example",
+  "phone": "+1 (565) 555-0178",
+  "language": "zh",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-07-06T22:39:10.979Z"
+ },
+ {
+  "leadId": "lead_0202",
+  "firmId": "firm_harbor",
+  "email": "ines.lindqvist@mail.example",
+  "phone": "+1 (291) 555-0138",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-07-05T22:57:26.542Z"
+ },
+ {
+  "leadId": "lead_0272",
+  "firmId": "firm_harbor",
+  "email": "daniel.siddiqui@mail.example",
+  "phone": "+1 (865) 555-0118",
+  "language": "ar",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-07-12T03:55:26.210Z"
+ },
+ {
+  "leadId": "lead_0559",
+  "firmId": "firm_northgate",
+  "email": "zainab.novak@mail.example",
+  "phone": "+1 (345) 555-0163",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-07-04T09:17:30.812Z"
+ },
+ {
+  "leadId": "lead_0391",
+  "firmId": "firm_northgate",
+  "email": "ravi.chen@mail.example",
+  "phone": "+1 (723) 555-0136",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-07-13T01:24:42.790Z"
+ },
+ {
+  "leadId": "lead_0565",
+  "firmId": "firm_northgate",
+  "email": "andre.qureshi@mail.example",
+  "phone": "+1 (578) 555-0199",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-07-07T19:54:50.257Z"
+ },
+ {
+  "leadId": "lead_0480",
+  "firmId": "firm_northgate",
+  "email": "noor.chen@mail.example",
+  "phone": "+1 (861) 555-0163",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-13T23:46:29.175Z"
+ },
+ {
+  "leadId": "lead_0589",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (421) 555-0139",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-14T06:09:54.107Z"
+ },
+ {
+  "leadId": "lead_0226",
+  "firmId": "firm_harbor",
+  "email": "jonah.kapoor@mail.example",
+  "phone": "+1 (808) 555-0198",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-07-13T18:13:39.898Z"
+ },
+ {
+  "leadId": "lead_0375",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (828) 555-0157",
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-07-17T15:28:49.034Z"
+ },
+ {
+  "leadId": "lead_0116",
+  "firmId": "firm_harbor",
+  "email": "sofia.whitfield@mail.example",
+  "phone": "+1 (601) 555-0188",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-07-12T05:31:20.154Z"
+ },
+ {
+  "leadId": "lead_0245",
+  "firmId": "firm_harbor",
+  "email": "fatima.duarte@mail.example",
+  "phone": "+1 (600) 555-0159",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-07-11T01:07:51.493Z"
+ },
+ {
+  "leadId": "lead_0486",
+  "firmId": "firm_northgate",
+  "email": "paolo.iyer@mail.example",
+  "phone": "+1 (822) 555-0190",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-07-11T12:47:47.631Z"
+ },
+ {
+  "leadId": "lead_0420",
+  "firmId": "firm_northgate",
+  "email": "hannah.osei@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-11T13:49:41.642Z"
+ },
+ {
+  "leadId": "lead_0403",
+  "firmId": "firm_northgate",
+  "email": "idris.kapoor@mail.example",
+  "phone": "+1 (801) 555-0171",
+  "language": "es",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-07-17T06:34:11.663Z"
+ },
+ {
+  "leadId": "lead_0341",
+  "firmId": "firm_northgate",
+  "email": "hannah.novak@mail.example",
+  "phone": "+1 (905) 555-0146",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-15T08:03:42.575Z"
+ },
+ {
+  "leadId": "lead_0518",
+  "firmId": "firm_northgate",
+  "email": "idris.baptiste@mail.example",
+  "phone": "+1 (325) 555-0111",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-07-15T08:28:19.497Z"
+ },
+ {
+  "leadId": "lead_0129",
+  "firmId": "firm_harbor",
+  "email": "daniel.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-07-18T19:54:18.646Z"
+ },
+ {
+  "leadId": "lead_0467",
+  "firmId": "firm_northgate",
+  "email": "mateo.tanaka@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-07-14T03:38:28.118Z"
+ },
+ {
+  "leadId": "lead_0216",
+  "firmId": "firm_harbor",
+  "email": "leila.duarte@mail.example",
+  "phone": null,
+  "language": "zh",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-07-21T17:52:00.798Z"
+ },
+ {
+  "leadId": "lead_0569",
+  "firmId": "firm_northgate",
+  "email": "luis.osei@mail.example",
+  "phone": "+1 (458) 555-0170",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-18T01:48:18.787Z"
+ },
+ {
+  "leadId": "lead_0516",
+  "firmId": "firm_northgate",
+  "email": "daniel.shah@mail.example",
+  "phone": "+1 (841) 555-0194",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-17T06:02:03.585Z"
+ },
+ {
+  "leadId": "lead_0122",
+  "firmId": "firm_harbor",
+  "email": "sofia.okafor@mail.example",
+  "phone": "+1 (701) 555-0175",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-07-16T06:19:50.470Z"
+ },
+ {
+  "leadId": "lead_0437",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (380) 555-0132",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-07-24T18:25:15.925Z"
+ },
+ {
+  "leadId": "lead_0201",
+  "firmId": "firm_harbor",
+  "email": "grace.iyer@mail.example",
+  "phone": "+1 (867) 555-0199",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-07-26T21:58:23.389Z"
+ },
+ {
+  "leadId": "lead_0127",
+  "firmId": "firm_harbor",
+  "email": "samuel.alvarez@mail.example",
+  "phone": "+1 (580) 555-0108",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-07-25T02:14:31.259Z"
+ },
+ {
+  "leadId": "lead_0150",
+  "firmId": "firm_harbor",
+  "email": "ravi.farouk@mail.example",
+  "phone": "+1 (439) 555-0148",
+  "language": "hi",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-07-26T12:36:48.745Z"
+ },
+ {
+  "leadId": "lead_0212",
+  "firmId": "firm_harbor",
+  "email": "elena.novak@mail.example",
+  "phone": "+1 (594) 555-0141",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-07-22T13:38:14.425Z"
+ },
+ {
+  "leadId": "lead_0131",
+  "firmId": "firm_harbor",
+  "email": "tariq.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-07-27T21:46:05.669Z"
+ },
+ {
+  "leadId": "lead_0034",
+  "firmId": "firm_harbor",
+  "email": "samuel.lindqvist@mail.example",
+  "phone": "+1 (899) 555-0120",
+  "language": "ar",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-07-27T22:36:59.960Z"
+ },
+ {
+  "leadId": "lead_0040",
+  "firmId": "firm_harbor",
+  "email": "elena.reyes@mail.example",
+  "phone": "+1 (315) 555-0193",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-07-25T08:42:28.502Z"
+ },
+ {
+  "leadId": "lead_0346",
+  "firmId": "firm_northgate",
+  "email": "clara.kowalski@mail.example",
+  "phone": "+1 (934) 555-0199",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-07-26T15:51:22.028Z"
+ },
+ {
+  "leadId": "lead_0281",
+  "firmId": "firm_harbor",
+  "email": "maya.lindqvist@mail.example",
+  "phone": "+1 (956) 555-0121",
+  "language": "es",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-07-21T16:46:03.086Z"
+ },
+ {
+  "leadId": "lead_0273",
+  "firmId": "firm_harbor",
+  "email": "kenji.fontaine@mail.example",
+  "phone": "+1 (507) 555-0188",
+  "language": "es",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-07-24T17:12:09.418Z"
+ },
+ {
+  "leadId": "lead_0252",
+  "firmId": "firm_harbor",
+  "email": "kenji.haddad@mail.example",
+  "phone": "+1 (296) 555-0144",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-07-21T22:38:06.103Z"
+ },
+ {
+  "leadId": "lead_0102",
+  "firmId": "firm_harbor",
+  "email": "jonah.becker@mail.example",
+  "phone": "+1 (850) 555-0142",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-07-23T05:56:28.235Z"
+ },
+ {
+  "leadId": "lead_0477",
+  "firmId": "firm_northgate",
+  "email": "zainab.chen@mail.example",
+  "phone": "+1 (676) 555-0122",
+  "language": "es",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-22T08:31:52.023Z"
+ },
+ {
+  "leadId": "lead_0482",
+  "firmId": "firm_northgate",
+  "email": "tariq.mensah@mail.example",
+  "phone": "+1 (526) 555-0181",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-07-27T13:42:58.798Z"
+ },
+ {
+  "leadId": "lead_0585",
+  "firmId": "firm_northgate",
+  "email": "mei.baptiste@mail.example",
+  "phone": "+1 (946) 555-0199",
+  "language": "es",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-07-23T16:35:52.968Z"
+ },
+ {
+  "leadId": "lead_0075",
+  "firmId": "firm_harbor",
+  "email": "fatima.haddad@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-07-22T00:10:15.926Z"
+ },
+ {
+  "leadId": "lead_0533",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (233) 555-0182",
+  "language": "zh",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-07-30T11:42:25.046Z"
+ },
+ {
+  "leadId": "lead_0010",
+  "firmId": "firm_harbor",
+  "email": "fatima.fontaine@mail.example",
+  "phone": "+1 (297) 555-0153",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-07-25T00:43:46.821Z"
+ },
+ {
+  "leadId": "lead_0471",
+  "firmId": "firm_northgate",
+  "email": "marta.lindqvist@mail.example",
+  "phone": "+1 (845) 555-0104",
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-07-31T11:37:00.716Z"
+ },
+ {
+  "leadId": "lead_0525",
+  "firmId": "firm_northgate",
+  "email": "paolo.rahman@mail.example",
+  "phone": "+1 (711) 555-0178",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-07-26T20:00:03.892Z"
+ },
+ {
+  "leadId": "lead_0334",
+  "firmId": "firm_harbor",
+  "email": "luis.baptiste@mail.example",
+  "phone": "+1 (227) 555-0198",
+  "language": "es",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-07-30T00:36:01.644Z"
+ },
+ {
+  "leadId": "lead_0557",
+  "firmId": "firm_northgate",
+  "email": "leila.becker@mail.example",
+  "phone": "+1 (879) 555-0190",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-03T07:31:58.775Z"
+ },
+ {
+  "leadId": "lead_0553",
+  "firmId": "firm_northgate",
+  "email": "andre.reyes@mail.example",
+  "phone": "+1 (451) 555-0110",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-08-04T23:19:09.280Z"
+ },
+ {
+  "leadId": "lead_0247",
+  "firmId": "firm_harbor",
+  "email": "kenji.okafor@mail.example",
+  "phone": "+1 (455) 555-0165",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-08-04T01:35:53.025Z"
+ },
+ {
+  "leadId": "lead_0545",
+  "firmId": "firm_northgate",
+  "email": "sofia.baptiste@mail.example",
+  "phone": "+1 (525) 555-0141",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-08-04T18:02:30.694Z"
+ },
+ {
+  "leadId": "lead_0354",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (262) 555-0110",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-01T18:19:02.997Z"
+ },
+ {
+  "leadId": "lead_0198",
+  "firmId": "firm_harbor",
+  "email": "noor.siddiqui@mail.example",
+  "phone": "+1 (719) 555-0109",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-07-31T21:50:06.558Z"
+ },
+ {
+  "leadId": "lead_0175",
+  "firmId": "firm_harbor",
+  "email": "clara.osei@mail.example",
+  "phone": "+1 (875) 555-0131",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-08-01T03:17:59.195Z"
+ },
+ {
+  "leadId": "lead_0409",
+  "firmId": "firm_northgate",
+  "email": "omar.okafor@mail.example",
+  "phone": "+1 (249) 555-0179",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-06T23:08:10.435Z"
+ },
+ {
+  "leadId": "lead_0267",
+  "firmId": "firm_harbor",
+  "email": "amara.alvarez@mail.example",
+  "phone": "+1 (453) 555-0109",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-08-04T01:23:22.071Z"
+ },
+ {
+  "leadId": "lead_0524",
+  "firmId": "firm_northgate",
+  "email": "ravi.bello@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-09T06:35:38.276Z"
+ },
+ {
+  "leadId": "lead_0039",
+  "firmId": "firm_harbor",
+  "email": "viktor.iyer@mail.example",
+  "phone": "+1 (618) 555-0139",
+  "language": "hi",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-08-09T14:47:48.699Z"
+ },
+ {
+  "leadId": "lead_0310",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (820) 555-0156",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-08-06T16:17:50.769Z"
+ },
+ {
+  "leadId": "lead_0059",
+  "firmId": "firm_harbor",
+  "email": "noor.tanaka@mail.example",
+  "phone": "+1 (727) 555-0132",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-08-12T11:53:23.605Z"
+ },
+ {
+  "leadId": "lead_0522",
+  "firmId": "firm_northgate",
+  "email": "maya.tanaka@mail.example",
+  "phone": "+1 (989) 555-0130",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-08-04T13:36:20.700Z"
+ },
+ {
+  "leadId": "lead_0541",
+  "firmId": "firm_northgate",
+  "email": "tariq.moretti@mail.example",
+  "phone": "+1 (469) 555-0175",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-08-08T22:48:47.257Z"
+ },
+ {
+  "leadId": "lead_0138",
+  "firmId": "firm_harbor",
+  "email": "paolo.qureshi@mail.example",
+  "phone": "+1 (249) 555-0148",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-08-12T08:02:32.069Z"
+ },
+ {
+  "leadId": "lead_0328",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (798) 555-0191",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-08-14T23:14:31.735Z"
+ },
+ {
+  "leadId": "lead_0441",
+  "firmId": "firm_northgate",
+  "email": "omar.becker@mail.example",
+  "phone": "+1 (819) 555-0172",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-08T04:02:26.757Z"
+ },
+ {
+  "leadId": "lead_0160",
+  "firmId": "firm_harbor",
+  "email": "hannah.fontaine@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-08-10T13:58:44.059Z"
+ },
+ {
+  "leadId": "lead_0041",
+  "firmId": "firm_harbor",
+  "email": "leila.okafor@mail.example",
+  "phone": "+1 (368) 555-0124",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-08-09T07:30:48.820Z"
+ },
+ {
+  "leadId": "lead_0398",
+  "firmId": "firm_northgate",
+  "email": "omar.qureshi@mail.example",
+  "phone": "+1 (670) 555-0158",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-07T18:08:33.163Z"
+ },
+ {
+  "leadId": "lead_0274",
+  "firmId": "firm_harbor",
+  "email": "hannah.rahman@mail.example",
+  "phone": "+1 (554) 555-0153",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-08-13T13:39:32.713Z"
+ },
+ {
+  "leadId": "lead_0258",
+  "firmId": "firm_harbor",
+  "email": "yuki.haddad@mail.example",
+  "phone": "+1 (287) 555-0122",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-08-12T23:27:48.291Z"
+ },
+ {
+  "leadId": "lead_0080",
+  "firmId": "firm_harbor",
+  "email": "ravi.qureshi@mail.example",
+  "phone": "+1 (458) 555-0107",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-08-17T10:47:43.055Z"
+ },
+ {
+  "leadId": "lead_0085",
+  "firmId": "firm_harbor",
+  "email": "clara.lindqvist@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-08-14T17:50:08.088Z"
+ },
+ {
+  "leadId": "lead_0130",
+  "firmId": "firm_harbor",
+  "email": "dev.okafor@mail.example",
+  "phone": "+1 (977) 555-0155",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-08-11T18:27:31.536Z"
+ },
+ {
+  "leadId": "lead_0024",
+  "firmId": "firm_harbor",
+  "email": "mateo.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-08-18T15:50:09.977Z"
+ },
+ {
+  "leadId": "lead_0321",
+  "firmId": "firm_harbor",
+  "email": "idris.lindqvist@mail.example",
+  "phone": "+1 (908) 555-0149",
+  "language": "hi",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-08-18T18:34:05.088Z"
+ },
+ {
+  "leadId": "lead_0583",
+  "firmId": "firm_northgate",
+  "email": "clara.haddad@mail.example",
+  "phone": "+1 (526) 555-0183",
+  "language": "zh",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-08-19T21:29:02.017Z"
+ },
+ {
+  "leadId": "lead_0125",
+  "firmId": "firm_harbor",
+  "email": "sofia.baptiste@mail.example",
+  "phone": "+1 (924) 555-0131",
+  "language": "zh",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-08-17T23:09:44.406Z"
+ },
+ {
+  "leadId": "lead_0574",
+  "firmId": "firm_northgate",
+  "email": "kenji.tanaka@mail.example",
+  "phone": "+1 (560) 555-0133",
+  "language": "hi",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-14T09:49:30.309Z"
+ },
+ {
+  "leadId": "lead_0108",
+  "firmId": "firm_harbor",
+  "email": "jonah.ricci@mail.example",
+  "phone": "+1 (824) 555-0187",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-08-14T19:44:23.273Z"
+ },
+ {
+  "leadId": "lead_0451",
+  "firmId": "firm_northgate",
+  "email": "dev.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-16T09:00:09.409Z"
+ },
+ {
+  "leadId": "lead_0239",
+  "firmId": "firm_harbor",
+  "email": "hannah.osei@mail.example",
+  "phone": "+1 (870) 555-0110",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-08-15T20:29:22.936Z"
+ },
+ {
+  "leadId": "lead_0012",
+  "firmId": "firm_harbor",
+  "email": "mateo.siddiqui@mail.example",
+  "phone": "+1 (735) 555-0139",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-08-23T13:16:50.071Z"
+ },
+ {
+  "leadId": "lead_0372",
+  "firmId": "firm_northgate",
+  "email": "viktor.baptiste@mail.example",
+  "phone": "+1 (988) 555-0156",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-18T16:40:07.415Z"
+ },
+ {
+  "leadId": "lead_0406",
+  "firmId": "firm_northgate",
+  "email": "omar.rahman@mail.example",
+  "phone": "+1 (524) 555-0113",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-17T20:04:13.087Z"
+ },
+ {
+  "leadId": "lead_0295",
+  "firmId": "firm_harbor",
+  "email": "amara.duarte@mail.example",
+  "phone": "+1 (254) 555-0183",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-08-20T19:15:23.582Z"
+ },
+ {
+  "leadId": "lead_0006",
+  "firmId": "firm_harbor",
+  "email": "omar.siddiqui@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-08-19T00:26:09.227Z"
+ },
+ {
+  "leadId": "lead_0408",
+  "firmId": "firm_northgate",
+  "email": "andre.novak@mail.example",
+  "phone": "+1 (854) 555-0191",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-19T16:41:35.962Z"
+ },
+ {
+  "leadId": "lead_0043",
+  "firmId": "firm_harbor",
+  "email": "ines.abrams@mail.example",
+  "phone": "+1 (492) 555-0129",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-08-23T09:50:00.228Z"
+ },
+ {
+  "leadId": "lead_0418",
+  "firmId": "firm_northgate",
+  "email": "mei.haddad@mail.example",
+  "phone": "+1 (687) 555-0188",
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-08-27T12:51:25.132Z"
+ },
+ {
+  "leadId": "lead_0157",
+  "firmId": "firm_harbor",
+  "email": "tariq.fontaine@mail.example",
+  "phone": null,
+  "language": "zh",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-08-22T01:05:21.300Z"
+ },
+ {
+  "leadId": "lead_0492",
+  "firmId": "firm_northgate",
+  "email": "sofia.novak@mail.example",
+  "phone": "+1 (431) 555-0159",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-08-31T20:13:39.117Z"
+ },
+ {
+  "leadId": "lead_0567",
+  "firmId": "firm_northgate",
+  "email": "mei.qureshi@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-28T23:38:45.692Z"
+ },
+ {
+  "leadId": "lead_0233",
+  "firmId": "firm_harbor",
+  "email": "clara.becker@mail.example",
+  "phone": "+1 (627) 555-0166",
+  "language": "zh",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-08-23T23:44:04.184Z"
+ },
+ {
+  "leadId": "lead_0018",
+  "firmId": "firm_harbor",
+  "email": "sofia.chen@mail.example",
+  "phone": "+1 (457) 555-0169",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-08-23T08:20:28.924Z"
+ },
+ {
+  "leadId": "lead_0146",
+  "firmId": "firm_harbor",
+  "email": "paolo.abrams@mail.example",
+  "phone": "+1 (587) 555-0132",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-08-27T10:48:44.308Z"
+ },
+ {
+  "leadId": "lead_0357",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (798) 555-0191",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-08-26T17:45:32.015Z"
+ },
+ {
+  "leadId": "lead_0324",
+  "firmId": "firm_harbor",
+  "email": "amara.petrova@mail.example",
+  "phone": "+1 (686) 555-0179",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-09-01T00:50:03.358Z"
+ },
+ {
+  "leadId": "lead_0496",
+  "firmId": "firm_northgate",
+  "email": "kenji.ricci@mail.example",
+  "phone": "+1 (335) 555-0171",
+  "language": "zh",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-08-27T05:22:28.537Z"
+ },
+ {
+  "leadId": "lead_0394",
+  "firmId": "firm_northgate",
+  "email": "marta.becker@mail.example",
+  "phone": "+1 (968) 555-0147",
+  "language": "es",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-08-25T08:05:42.942Z"
+ },
+ {
+  "leadId": "lead_0302",
+  "firmId": "firm_harbor",
+  "email": "zainab.moretti@mail.example",
+  "phone": "+1 (285) 555-0159",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-08-30T14:14:43.652Z"
+ },
+ {
+  "leadId": "lead_0343",
+  "firmId": "firm_northgate",
+  "email": "hannah.kowalski@mail.example",
+  "phone": "+1 (370) 555-0125",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-08-28T01:29:54.846Z"
+ },
+ {
+  "leadId": "lead_0101",
+  "firmId": "firm_harbor",
+  "email": "tariq.becker@mail.example",
+  "phone": "+1 (961) 555-0129",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-09-01T16:16:39.090Z"
+ },
+ {
+  "leadId": "lead_0143",
+  "firmId": "firm_harbor",
+  "email": "tariq.lindqvist@mail.example",
+  "phone": "+1 (777) 555-0191",
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-09-04T03:59:34.544Z"
+ },
+ {
+  "leadId": "lead_0094",
+  "firmId": "firm_harbor",
+  "email": "maya.lindqvist@mail.example",
+  "phone": "+1 (579) 555-0106",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-08-27T06:50:32.044Z"
+ },
+ {
+  "leadId": "lead_0271",
+  "firmId": "firm_harbor",
+  "email": "fatima.qureshi@mail.example",
+  "phone": "+1 (658) 555-0114",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-09-03T21:42:03.647Z"
+ },
+ {
+  "leadId": "lead_0290",
+  "firmId": "firm_harbor",
+  "email": "omar.hussain@mail.example",
+  "phone": "+1 (737) 555-0106",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-09-03T00:37:20.525Z"
+ },
+ {
+  "leadId": "lead_0586",
+  "firmId": "firm_northgate",
+  "email": "noor.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-09-02T01:52:24.177Z"
+ },
+ {
+  "leadId": "lead_0345",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (386) 555-0125",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-09-02T00:49:50.461Z"
+ },
+ {
+  "leadId": "lead_0323",
+  "firmId": "firm_harbor",
+  "email": "idris.bello@mail.example",
+  "phone": "+1 (251) 555-0124",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-08T19:56:10.688Z"
+ },
+ {
+  "leadId": "lead_0145",
+  "firmId": "firm_harbor",
+  "email": "luis.duarte@mail.example",
+  "phone": "+1 (501) 555-0104",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-09-05T02:52:31.375Z"
+ },
+ {
+  "leadId": "lead_0416",
+  "firmId": "firm_northgate",
+  "email": "mateo.tanaka@mail.example",
+  "phone": "+1 (667) 555-0170",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-09-03T07:02:27.256Z"
+ },
+ {
+  "leadId": "lead_0063",
+  "firmId": "firm_harbor",
+  "email": "ines.reyes@mail.example",
+  "phone": "+1 (918) 555-0112",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-09-05T12:07:06.946Z"
+ },
+ {
+  "leadId": "lead_0114",
+  "firmId": "firm_harbor",
+  "email": "sofia.baptiste@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-09-04T23:28:08.719Z"
+ },
+ {
+  "leadId": "lead_0462",
+  "firmId": "firm_northgate",
+  "email": "yuki.kowalski@mail.example",
+  "phone": "+1 (275) 555-0122",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-09-09T22:36:31.994Z"
+ },
+ {
+  "leadId": "lead_0051",
+  "firmId": "firm_harbor",
+  "email": "clara.novak@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-09T23:02:23.806Z"
+ },
+ {
+  "leadId": "lead_0478",
+  "firmId": "firm_northgate",
+  "email": "amara.abrams@mail.example",
+  "phone": "+1 (460) 555-0160",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-08T22:08:59.265Z"
+ },
+ {
+  "leadId": "lead_0517",
+  "firmId": "firm_northgate",
+  "email": "hannah.shah@mail.example",
+  "phone": "+1 (391) 555-0186",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-09-10T02:23:02.274Z"
+ },
+ {
+  "leadId": "lead_0112",
+  "firmId": "firm_harbor",
+  "email": "ravi.rahman@mail.example",
+  "phone": "+1 (681) 555-0198",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-09-08T05:46:59.495Z"
+ },
+ {
+  "leadId": "lead_0311",
+  "firmId": "firm_harbor",
+  "email": "samuel.petrova@mail.example",
+  "phone": "+1 (840) 555-0184",
+  "language": "ar",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-09-10T11:36:40.436Z"
+ },
+ {
+  "leadId": "lead_0361",
+  "firmId": "firm_northgate",
+  "email": "zainab.alvarez@mail.example",
+  "phone": "+1 (338) 555-0184",
+  "language": "ar",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-09-09T11:09:10.444Z"
+ },
+ {
+  "leadId": "lead_0058",
+  "firmId": "firm_harbor",
+  "email": "zainab.farouk@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-13T01:26:32.296Z"
+ },
+ {
+  "leadId": "lead_0438",
+  "firmId": "firm_northgate",
+  "email": "jonah.ricci@mail.example",
+  "phone": "+1 (728) 555-0153",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-06T06:52:18.610Z"
+ },
+ {
+  "leadId": "lead_0250",
+  "firmId": "firm_harbor",
+  "email": "noor.abrams@mail.example",
+  "phone": "+1 (276) 555-0136",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-11T08:02:41.801Z"
+ },
+ {
+  "leadId": "lead_0073",
+  "firmId": "firm_harbor",
+  "email": "mateo.sato@mail.example",
+  "phone": "+1 (874) 555-0157",
+  "language": "es",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-10T15:06:41.109Z"
+ },
+ {
+  "leadId": "lead_0133",
+  "firmId": "firm_harbor",
+  "email": "dev.ricci@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-14T00:40:13.627Z"
+ },
+ {
+  "leadId": "lead_0514",
+  "firmId": "firm_northgate",
+  "email": "jonah.becker@mail.example",
+  "phone": "+1 (283) 555-0127",
+  "language": "hi",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-11T01:53:36.600Z"
+ },
+ {
+  "leadId": "lead_0144",
+  "firmId": "firm_harbor",
+  "email": "zainab.kowalski@mail.example",
+  "phone": "+1 (901) 555-0134",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-09-08T20:22:48.158Z"
+ },
+ {
+  "leadId": "lead_0171",
+  "firmId": "firm_harbor",
+  "email": "ines.siddiqui@mail.example",
+  "phone": "+1 (677) 555-0106",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-09-10T23:23:55.006Z"
+ },
+ {
+  "leadId": "lead_0232",
+  "firmId": "firm_harbor",
+  "email": "ines.fontaine@mail.example",
+  "phone": "+1 (315) 555-0111",
+  "language": "hi",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-09-17T13:45:13.719Z"
+ },
+ {
+  "leadId": "lead_0355",
+  "firmId": "firm_northgate",
+  "email": "zainab.ricci@mail.example",
+  "phone": "+1 (902) 555-0152",
+  "language": "zh",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-12T17:05:02.159Z"
+ },
+ {
+  "leadId": "lead_0099",
+  "firmId": "firm_harbor",
+  "email": "paolo.becker@mail.example",
+  "phone": "+1 (733) 555-0160",
+  "language": "hi",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-09-15T21:00:49.410Z"
+ },
+ {
+  "leadId": "lead_0257",
+  "firmId": "firm_harbor",
+  "email": "ines.duarte@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-18T06:45:01.709Z"
+ },
+ {
+  "leadId": "lead_0468",
+  "firmId": "firm_northgate",
+  "email": "amara.tanaka@mail.example",
+  "phone": "+1 (712) 555-0119",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-13T11:49:09.605Z"
+ },
+ {
+  "leadId": "lead_0214",
+  "firmId": "firm_harbor",
+  "email": "tariq.siddiqui@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-09-14T14:16:06.931Z"
+ },
+ {
+  "leadId": "lead_0381",
+  "firmId": "firm_northgate",
+  "email": "luis.ricci@mail.example",
+  "phone": "+1 (627) 555-0152",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-13T18:12:21.074Z"
+ },
+ {
+  "leadId": "lead_0167",
+  "firmId": "firm_harbor",
+  "email": "andre.kowalski@mail.example",
+  "phone": "+1 (615) 555-0156",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-12T11:33:55.276Z"
+ },
+ {
+  "leadId": "lead_0261",
+  "firmId": "firm_harbor",
+  "email": "fatima.kapoor@mail.example",
+  "phone": "+1 (596) 555-0179",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-13T18:38:41.401Z"
+ },
+ {
+  "leadId": "lead_0123",
+  "firmId": "firm_harbor",
+  "email": "tariq.moretti@mail.example",
+  "phone": "+1 (581) 555-0107",
+  "language": "ar",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-14T19:41:53.720Z"
+ },
+ {
+  "leadId": "lead_0151",
+  "firmId": "firm_harbor",
+  "email": "jonah.mensah@mail.example",
+  "phone": "+1 (879) 555-0198",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-09-15T06:05:47.482Z"
+ },
+ {
+  "leadId": "lead_0092",
+  "firmId": "firm_harbor",
+  "email": "samuel.okafor@mail.example",
+  "phone": "+1 (405) 555-0153",
+  "language": "ar",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-21T07:32:19.521Z"
+ },
+ {
+  "leadId": "lead_0531",
+  "firmId": "firm_northgate",
+  "email": "zainab.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-12T11:24:45.674Z"
+ },
+ {
+  "leadId": "lead_0178",
+  "firmId": "firm_harbor",
+  "email": "noor.moretti@mail.example",
+  "phone": "+1 (620) 555-0163",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-09-19T07:20:27.700Z"
+ },
+ {
+  "leadId": "lead_0044",
+  "firmId": "firm_harbor",
+  "email": "grace.lindqvist@mail.example",
+  "phone": "+1 (595) 555-0106",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-09-15T07:35:51.277Z"
+ },
+ {
+  "leadId": "lead_0459",
+  "firmId": "firm_northgate",
+  "email": "elena.iyer@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-19T15:05:20.255Z"
+ },
+ {
+  "leadId": "lead_0446",
+  "firmId": "firm_northgate",
+  "email": "andre.ricci@mail.example",
+  "phone": "+1 (269) 555-0126",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-09-22T19:52:01.040Z"
+ },
+ {
+  "leadId": "lead_0439",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (825) 555-0197",
+  "language": "ar",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-09-21T06:58:47.475Z"
+ },
+ {
+  "leadId": "lead_0389",
+  "firmId": "firm_northgate",
+  "email": "andre.chen@mail.example",
+  "phone": "+1 (935) 555-0194",
+  "language": "zh",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-18T15:28:43.668Z"
+ },
+ {
+  "leadId": "lead_0458",
+  "firmId": "firm_northgate",
+  "email": "grace.bello@mail.example",
+  "phone": "+1 (459) 555-0135",
+  "language": "hi",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-09-20T21:21:37.505Z"
+ },
+ {
+  "leadId": "lead_0535",
+  "firmId": "firm_northgate",
+  "email": "ravi.shah@mail.example",
+  "phone": "+1 (675) 555-0103",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-24T15:52:24.154Z"
+ },
+ {
+  "leadId": "lead_0457",
+  "firmId": "firm_northgate",
+  "email": "elena.qureshi@mail.example",
+  "phone": "+1 (827) 555-0156",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-20T18:52:48.145Z"
+ },
+ {
+  "leadId": "lead_0223",
+  "firmId": "firm_harbor",
+  "email": "dev.shah@mail.example",
+  "phone": "+1 (875) 555-0179",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-09-18T05:32:06.594Z"
+ },
+ {
+  "leadId": "lead_0434",
+  "firmId": "firm_northgate",
+  "email": "elena.okafor@mail.example",
+  "phone": "+1 (662) 555-0143",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-09-23T19:05:25.336Z"
+ },
+ {
+  "leadId": "lead_0020",
+  "firmId": "firm_harbor",
+  "email": "paolo.duarte@mail.example",
+  "phone": "+1 (728) 555-0100",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-20T19:13:12.112Z"
+ },
+ {
+  "leadId": "lead_0091",
+  "firmId": "firm_harbor",
+  "email": "yuki.rahman@mail.example",
+  "phone": "+1 (916) 555-0190",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-09-25T10:54:42.517Z"
+ },
+ {
+  "leadId": "lead_0156",
+  "firmId": "firm_harbor",
+  "email": "zainab.okafor@mail.example",
+  "phone": "+1 (418) 555-0183",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-09-20T14:15:49.525Z"
+ },
+ {
+  "leadId": "lead_0095",
+  "firmId": "firm_harbor",
+  "email": "elena.hussain@mail.example",
+  "phone": "+1 (604) 555-0153",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-09-23T09:34:22.121Z"
+ },
+ {
+  "leadId": "lead_0432",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (324) 555-0132",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-09-27T23:30:34.345Z"
+ },
+ {
+  "leadId": "lead_0573",
+  "firmId": "firm_northgate",
+  "email": "luis.petrova@mail.example",
+  "phone": "+1 (689) 555-0137",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-09-30T08:56:03.842Z"
+ },
+ {
+  "leadId": "lead_0450",
+  "firmId": "firm_northgate",
+  "email": "omar.farouk@mail.example",
+  "phone": "+1 (684) 555-0127",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-24T09:39:26.615Z"
+ },
+ {
+  "leadId": "lead_0203",
+  "firmId": "firm_harbor",
+  "email": "ravi.hussain@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-09-28T12:05:11.776Z"
+ },
+ {
+  "leadId": "lead_0282",
+  "firmId": "firm_harbor",
+  "email": "hannah.kapoor@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-09-24T12:13:59.887Z"
+ },
+ {
+  "leadId": "lead_0473",
+  "firmId": "firm_northgate",
+  "email": "yuki.iyer@mail.example",
+  "phone": "+1 (718) 555-0159",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-09-29T04:14:42.566Z"
+ },
+ {
+  "leadId": "lead_0009",
+  "firmId": "firm_harbor",
+  "email": "zainab.kapoor@mail.example",
+  "phone": "+1 (635) 555-0112",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-09-29T05:35:04.857Z"
+ },
+ {
+  "leadId": "lead_0186",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (792) 555-0159",
+  "language": "zh",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-09-30T07:45:57.867Z"
+ },
+ {
+  "leadId": "lead_0090",
+  "firmId": "firm_harbor",
+  "email": "priya.haddad@mail.example",
+  "phone": "+1 (465) 555-0180",
+  "language": "ar",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-09-28T20:47:05.758Z"
+ },
+ {
+  "leadId": "lead_0253",
+  "firmId": "firm_harbor",
+  "email": "maya.siddiqui@mail.example",
+  "phone": "+1 (978) 555-0178",
+  "language": "es",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-05T01:52:18.714Z"
+ },
+ {
+  "leadId": "lead_0087",
+  "firmId": "firm_harbor",
+  "email": "tariq.petrova@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-09-29T08:54:19.428Z"
+ },
+ {
+  "leadId": "lead_0276",
+  "firmId": "firm_harbor",
+  "email": "omar.tanaka@mail.example",
+  "phone": "+1 (831) 555-0189",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-05T00:33:22.566Z"
+ },
+ {
+  "leadId": "lead_0088",
+  "firmId": "firm_harbor",
+  "email": "zainab.qureshi@mail.example",
+  "phone": "+1 (735) 555-0189",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-01T02:08:48.133Z"
+ },
+ {
+  "leadId": "lead_0096",
+  "firmId": "firm_harbor",
+  "email": "fatima.ricci@mail.example",
+  "phone": "+1 (273) 555-0106",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-05T13:00:19.528Z"
+ },
+ {
+  "leadId": "lead_0213",
+  "firmId": "firm_harbor",
+  "email": "idris.ricci@mail.example",
+  "phone": "+1 (929) 555-0138",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-09-29T18:24:20.442Z"
+ },
+ {
+  "leadId": "lead_0228",
+  "firmId": "firm_harbor",
+  "email": "ines.alvarez@mail.example",
+  "phone": "+1 (242) 555-0130",
+  "language": "zh",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-10-03T23:22:38.759Z"
+ },
+ {
+  "leadId": "lead_0452",
+  "firmId": "firm_northgate",
+  "email": "paolo.bello@mail.example",
+  "phone": "+1 (859) 555-0185",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-05T06:07:45.602Z"
+ },
+ {
+  "leadId": "lead_0598",
+  "firmId": "firm_northgate",
+  "email": "marta.novak@mail.example",
+  "phone": "+1 (242) 555-0110",
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-10-06T09:14:14.538Z"
+ },
+ {
+  "leadId": "lead_0007",
+  "firmId": "firm_harbor",
+  "email": "omar.becker@mail.example",
+  "phone": "+1 (281) 555-0170",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-10-01T12:17:59.460Z"
+ },
+ {
+  "leadId": "lead_0303",
+  "firmId": "firm_harbor",
+  "email": "kenji.chen@mail.example",
+  "phone": "+1 (371) 555-0133",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-09-28T22:23:56.635Z"
+ },
+ {
+  "leadId": "lead_0105",
+  "firmId": "firm_harbor",
+  "email": "samuel.hussain@mail.example",
+  "phone": "+1 (979) 555-0110",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-10-02T01:13:34.228Z"
+ },
+ {
+  "leadId": "lead_0023",
+  "firmId": "firm_harbor",
+  "email": "elena.kapoor@mail.example",
+  "phone": "+1 (371) 555-0153",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-01T04:12:13.585Z"
+ },
+ {
+  "leadId": "lead_0475",
+  "firmId": "firm_northgate",
+  "email": "idris.mensah@mail.example",
+  "phone": "+1 (245) 555-0128",
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-04T12:35:57.661Z"
+ },
+ {
+  "leadId": "lead_0494",
+  "firmId": "firm_northgate",
+  "email": "clara.chen@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-07T01:14:18.879Z"
+ },
+ {
+  "leadId": "lead_0011",
+  "firmId": "firm_harbor",
+  "email": "maya.siddiqui@mail.example",
+  "phone": "+1 (213) 555-0181",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-10-01T02:33:28.408Z"
+ },
+ {
+  "leadId": "lead_0306",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (268) 555-0192",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-06T06:04:51.327Z"
+ },
+ {
+  "leadId": "lead_0163",
+  "firmId": "firm_harbor",
+  "email": "sofia.abrams@mail.example",
+  "phone": "+1 (741) 555-0135",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-10-07T10:43:41.517Z"
+ },
+ {
+  "leadId": "lead_0594",
+  "firmId": "firm_northgate",
+  "email": "yuki.reyes@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-04T14:40:53.819Z"
+ },
+ {
+  "leadId": "lead_0454",
+  "firmId": "firm_northgate",
+  "email": "yuki.farouk@mail.example",
+  "phone": "+1 (398) 555-0140",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-10-05T12:21:57.041Z"
+ },
+ {
+  "leadId": "lead_0305",
+  "firmId": "firm_harbor",
+  "email": "amara.chen@mail.example",
+  "phone": "+1 (835) 555-0152",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-06T19:14:09.392Z"
+ },
+ {
+  "leadId": "lead_0227",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (653) 555-0143",
+  "language": "zh",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-10T11:29:00.892Z"
+ },
+ {
+  "leadId": "lead_0139",
+  "firmId": "firm_harbor",
+  "email": "tariq.tanaka@mail.example",
+  "phone": "+1 (398) 555-0143",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-10-11T08:41:52.090Z"
+ },
+ {
+  "leadId": "lead_0109",
+  "firmId": "firm_harbor",
+  "email": "ines.tanaka@mail.example",
+  "phone": "+1 (297) 555-0162",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-03T08:47:06.065Z"
+ },
+ {
+  "leadId": "lead_0405",
+  "firmId": "firm_northgate",
+  "email": "mateo.alvarez@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-10-03T21:11:07.203Z"
+ },
+ {
+  "leadId": "lead_0367",
+  "firmId": "firm_northgate",
+  "email": "daniel.lindqvist@mail.example",
+  "phone": "+1 (700) 555-0174",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-10-10T00:12:00.867Z"
+ },
+ {
+  "leadId": "lead_0221",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (959) 555-0162",
+  "language": "hi",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-06T14:18:54.268Z"
+ },
+ {
+  "leadId": "lead_0209",
+  "firmId": "firm_harbor",
+  "email": "sofia.hussain@mail.example",
+  "phone": "+1 (482) 555-0110",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-12T00:57:22.902Z"
+ },
+ {
+  "leadId": "lead_0136",
+  "firmId": "firm_harbor",
+  "email": "jonah.kapoor@mail.example",
+  "phone": "+1 (233) 555-0145",
+  "language": "ar",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-10-09T05:28:30.218Z"
+ },
+ {
+  "leadId": "lead_0235",
+  "firmId": "firm_harbor",
+  "email": "maya.tanaka@mail.example",
+  "phone": "+1 (457) 555-0155",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-15T08:44:08.906Z"
+ },
+ {
+  "leadId": "lead_0121",
+  "firmId": "firm_harbor",
+  "email": "fatima.shah@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-14T03:35:12.094Z"
+ },
+ {
+  "leadId": "lead_0600",
+  "firmId": "firm_northgate",
+  "email": "mei.haddad@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-10-17T11:38:46.317Z"
+ },
+ {
+  "leadId": "lead_0052",
+  "firmId": "firm_harbor",
+  "email": "dev.petrova@mail.example",
+  "phone": "+1 (628) 555-0127",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-10-09T13:20:45.339Z"
+ },
+ {
+  "leadId": "lead_0298",
+  "firmId": "firm_harbor",
+  "email": "kenji.sato@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-12T15:47:27.308Z"
+ },
+ {
+  "leadId": "lead_0556",
+  "firmId": "firm_northgate",
+  "email": "jonah.haddad@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-10-14T19:36:05.218Z"
+ },
+ {
+  "leadId": "lead_0159",
+  "firmId": "firm_harbor",
+  "email": "jonah.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-10-20T09:05:19.500Z"
+ },
+ {
+  "leadId": "lead_0197",
+  "firmId": "firm_harbor",
+  "email": "sofia.farouk@mail.example",
+  "phone": "+1 (599) 555-0104",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-10-17T09:24:43.292Z"
+ },
+ {
+  "leadId": "lead_0265",
+  "firmId": "firm_harbor",
+  "email": "luis.reyes@mail.example",
+  "phone": "+1 (980) 555-0194",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-10-19T15:07:56.910Z"
+ },
+ {
+  "leadId": "lead_0031",
+  "firmId": "firm_harbor",
+  "email": "viktor.osei@mail.example",
+  "phone": "+1 (725) 555-0145",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-13T18:30:07.068Z"
+ },
+ {
+  "leadId": "lead_0140",
+  "firmId": "firm_harbor",
+  "email": "yuki.whitfield@mail.example",
+  "phone": "+1 (694) 555-0136",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-19T05:05:43.414Z"
+ },
+ {
+  "leadId": "lead_0288",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (589) 555-0152",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-19T18:27:34.683Z"
+ },
+ {
+  "leadId": "lead_0278",
+  "firmId": "firm_harbor",
+  "email": "paolo.mensah@mail.example",
+  "phone": "+1 (482) 555-0129",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-21T15:09:47.696Z"
+ },
+ {
+  "leadId": "lead_0259",
+  "firmId": "firm_harbor",
+  "email": "paolo.hussain@mail.example",
+  "phone": "+1 (495) 555-0196",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-10-19T01:34:29.599Z"
+ },
+ {
+  "leadId": "lead_0287",
+  "firmId": "firm_harbor",
+  "email": "viktor.alvarez@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-24T02:44:20.600Z"
+ },
+ {
+  "leadId": "lead_0520",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (934) 555-0181",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-10-25T18:15:39.215Z"
+ },
+ {
+  "leadId": "lead_0460",
+  "firmId": "firm_northgate",
+  "email": "luis.lindqvist@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-10-18T03:14:33.691Z"
+ },
+ {
+  "leadId": "lead_0472",
+  "firmId": "firm_northgate",
+  "email": "leila.bello@mail.example",
+  "phone": "+1 (645) 555-0109",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-10-17T11:58:18.291Z"
+ },
+ {
+  "leadId": "lead_0210",
+  "firmId": "firm_harbor",
+  "email": "dev.abrams@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-10-24T06:27:15.422Z"
+ },
+ {
+  "leadId": "lead_0001",
+  "firmId": "firm_harbor",
+  "email": "viktor.tanaka@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-24T10:34:44.618Z"
+ },
+ {
+  "leadId": "lead_0204",
+  "firmId": "firm_harbor",
+  "email": "elena.farouk@mail.example",
+  "phone": "+1 (681) 555-0152",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-10-20T22:02:53.533Z"
+ },
+ {
+  "leadId": "lead_0231",
+  "firmId": "firm_harbor",
+  "email": "ines.mensah@mail.example",
+  "phone": "+1 (966) 555-0159",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-21T02:19:08.636Z"
+ },
+ {
+  "leadId": "lead_0184",
+  "firmId": "firm_harbor",
+  "email": "priya.duarte@mail.example",
+  "phone": "+1 (822) 555-0172",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-26T15:46:58.506Z"
+ },
+ {
+  "leadId": "lead_0117",
+  "firmId": "firm_harbor",
+  "email": "yuki.rahman@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-23T17:56:48.813Z"
+ },
+ {
+  "leadId": "lead_0294",
+  "firmId": "firm_harbor",
+  "email": "amara.alvarez@mail.example",
+  "phone": "+1 (896) 555-0169",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-27T07:14:20.767Z"
+ },
+ {
+  "leadId": "lead_0026",
+  "firmId": "firm_harbor",
+  "email": "daniel.baptiste@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-28T13:10:00.082Z"
+ },
+ {
+  "leadId": "lead_0243",
+  "firmId": "firm_harbor",
+  "email": "viktor.qureshi@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-21T18:36:55.319Z"
+ },
+ {
+  "leadId": "lead_0292",
+  "firmId": "firm_harbor",
+  "email": "andre.farouk@mail.example",
+  "phone": "+1 (237) 555-0163",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-21T23:40:22.893Z"
+ },
+ {
+  "leadId": "lead_0329",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (353) 555-0122",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-31T07:28:40.006Z"
+ },
+ {
+  "leadId": "lead_0392",
+  "firmId": "firm_northgate",
+  "email": "marta.petrova@mail.example",
+  "phone": "+1 (646) 555-0121",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-10-29T09:54:09.013Z"
+ },
+ {
+  "leadId": "lead_0576",
+  "firmId": "firm_northgate",
+  "email": "hannah.shah@mail.example",
+  "phone": "+1 (326) 555-0178",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-10-22T10:34:00.304Z"
+ },
+ {
+  "leadId": "lead_0181",
+  "firmId": "firm_harbor",
+  "email": "noor.kowalski@mail.example",
+  "phone": "+1 (482) 555-0132",
+  "language": "hi",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-10-24T15:38:47.201Z"
+ },
+ {
+  "leadId": "lead_0373",
+  "firmId": "firm_northgate",
+  "email": "tariq.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-29T16:04:47.414Z"
+ },
+ {
+  "leadId": "lead_0179",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (767) 555-0190",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-27T20:17:19.660Z"
+ },
+ {
+  "leadId": "lead_0270",
+  "firmId": "firm_harbor",
+  "email": "clara.qureshi@mail.example",
+  "phone": "+1 (454) 555-0185",
+  "language": "es",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-10-26T03:15:49.825Z"
+ },
+ {
+  "leadId": "lead_0081",
+  "firmId": "firm_harbor",
+  "email": "maya.abrams@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-10-27T08:23:33.269Z"
+ },
+ {
+  "leadId": "lead_0174",
+  "firmId": "firm_harbor",
+  "email": "andre.shah@mail.example",
+  "phone": "+1 (312) 555-0105",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-10-23T19:40:11.948Z"
+ },
+ {
+  "leadId": "lead_0521",
+  "firmId": "firm_northgate",
+  "email": "jonah.reyes@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-10-28T22:17:29.930Z"
+ },
+ {
+  "leadId": "lead_0036",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (547) 555-0102",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-30T22:27:08.458Z"
+ },
+ {
+  "leadId": "lead_0539",
+  "firmId": "firm_northgate",
+  "email": "maya.alvarez@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-10-30T04:39:02.601Z"
+ },
+ {
+  "leadId": "lead_0307",
+  "firmId": "firm_harbor",
+  "email": "ravi.iyer@mail.example",
+  "phone": "+1 (384) 555-0101",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-31T18:40:08.663Z"
+ },
+ {
+  "leadId": "lead_0320",
+  "firmId": "firm_harbor",
+  "email": "mei.lindqvist@mail.example",
+  "phone": "+1 (632) 555-0109",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-01T09:37:00.577Z"
+ },
+ {
+  "leadId": "lead_0176",
+  "firmId": "firm_harbor",
+  "email": "yuki.chen@mail.example",
+  "phone": "+1 (970) 555-0127",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-31T11:56:43.437Z"
+ },
+ {
+  "leadId": "lead_0242",
+  "firmId": "firm_harbor",
+  "email": "ravi.petrova@mail.example",
+  "phone": "+1 (839) 555-0134",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-10-26T21:16:16.021Z"
+ },
+ {
+  "leadId": "lead_0378",
+  "firmId": "firm_northgate",
+  "email": "omar.petrova@mail.example",
+  "phone": "+1 (902) 555-0132",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-10-31T00:08:51.329Z"
+ },
+ {
+  "leadId": "lead_0299",
+  "firmId": "firm_harbor",
+  "email": "luis.bello@mail.example",
+  "phone": "+1 (585) 555-0128",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-03T00:09:25.474Z"
+ },
+ {
+  "leadId": "lead_0106",
+  "firmId": "firm_harbor",
+  "email": "mei.kowalski@mail.example",
+  "phone": null,
+  "language": "es",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-10-26T01:59:13.757Z"
+ },
+ {
+  "leadId": "lead_0192",
+  "firmId": "firm_harbor",
+  "email": "mateo.baptiste@mail.example",
+  "phone": "+1 (796) 555-0126",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-10-26T06:02:29.064Z"
+ },
+ {
+  "leadId": "lead_0484",
+  "firmId": "firm_northgate",
+  "email": "marta.alvarez@mail.example",
+  "phone": "+1 (252) 555-0199",
+  "language": "es",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-11-02T01:45:55.696Z"
+ },
+ {
+  "leadId": "lead_0362",
+  "firmId": "firm_northgate",
+  "email": "andre.abrams@mail.example",
+  "phone": "+1 (250) 555-0154",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-11-02T04:48:03.595Z"
+ },
+ {
+  "leadId": "lead_0566",
+  "firmId": "firm_northgate",
+  "email": "omar.mensah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-10-29T18:46:12.256Z"
+ },
+ {
+  "leadId": "lead_0111",
+  "firmId": "firm_harbor",
+  "email": "priya.qureshi@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-03T00:39:15.952Z"
+ },
+ {
+  "leadId": "lead_0547",
+  "firmId": "firm_northgate",
+  "email": "viktor.sato@mail.example",
+  "phone": "+1 (848) 555-0173",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-10-29T10:22:53.268Z"
+ },
+ {
+  "leadId": "lead_0222",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (642) 555-0139",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-01T20:07:57.604Z"
+ },
+ {
+  "leadId": "lead_0351",
+  "firmId": "firm_northgate",
+  "email": "priya.reyes@mail.example",
+  "phone": "+1 (873) 555-0129",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-10-31T00:57:53.442Z"
+ },
+ {
+  "leadId": "lead_0291",
+  "firmId": "firm_harbor",
+  "email": "fatima.abrams@mail.example",
+  "phone": "+1 (849) 555-0181",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-07T07:03:41.127Z"
+ },
+ {
+  "leadId": "lead_0057",
+  "firmId": "firm_harbor",
+  "email": "noor.abrams@mail.example",
+  "phone": "+1 (427) 555-0142",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-11-05T09:05:59.132Z"
+ },
+ {
+  "leadId": "lead_0388",
+  "firmId": "firm_northgate",
+  "email": "amara.okafor@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-11-06T02:03:54.873Z"
+ },
+ {
+  "leadId": "lead_0551",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (980) 555-0102",
+  "language": "es",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-11-06T05:39:14.596Z"
+ },
+ {
+  "leadId": "lead_0196",
+  "firmId": "firm_harbor",
+  "email": "paolo.baptiste@mail.example",
+  "phone": null,
+  "language": "hi",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-11-02T11:30:13.342Z"
+ },
+ {
+  "leadId": "lead_0137",
+  "firmId": "firm_harbor",
+  "email": "mei.tanaka@mail.example",
+  "phone": "+1 (756) 555-0161",
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-11-08T07:46:14.228Z"
+ },
+ {
+  "leadId": "lead_0148",
+  "firmId": "firm_harbor",
+  "email": "leila.abrams@mail.example",
+  "phone": "+1 (913) 555-0166",
+  "language": "es",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-10T08:03:28.620Z"
+ },
+ {
+  "leadId": "lead_0182",
+  "firmId": "firm_harbor",
+  "email": "sofia.rahman@mail.example",
+  "phone": "+1 (387) 555-0155",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-03T18:25:08.699Z"
+ },
+ {
+  "leadId": "lead_0537",
+  "firmId": "firm_northgate",
+  "email": "leila.novak@mail.example",
+  "phone": "+1 (445) 555-0158",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-11-03T21:57:33.750Z"
+ },
+ {
+  "leadId": "lead_0164",
+  "firmId": "firm_harbor",
+  "email": "luis.alvarez@mail.example",
+  "phone": "+1 (835) 555-0168",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-11-11T10:28:41.877Z"
+ },
+ {
+  "leadId": "lead_0503",
+  "firmId": "firm_northgate",
+  "email": "mateo.ricci@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-11-11T01:16:08.064Z"
+ },
+ {
+  "leadId": "lead_0113",
+  "firmId": "firm_harbor",
+  "email": "grace.shah@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-11-07T06:00:08.535Z"
+ },
+ {
+  "leadId": "lead_0019",
+  "firmId": "firm_harbor",
+  "email": "mei.sato@mail.example",
+  "phone": "+1 (470) 555-0102",
+  "language": "zh",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-11-05T10:37:39.274Z"
+ },
+ {
+  "leadId": "lead_0152",
+  "firmId": "firm_harbor",
+  "email": "paolo.farouk@mail.example",
+  "phone": "+1 (418) 555-0164",
+  "language": "es",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-11-12T22:35:33.296Z"
+ },
+ {
+  "leadId": "lead_0120",
+  "firmId": "firm_harbor",
+  "email": "paolo.duarte@mail.example",
+  "phone": "+1 (593) 555-0167",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-04T06:09:09.512Z"
+ },
+ {
+  "leadId": "lead_0056",
+  "firmId": "firm_harbor",
+  "email": "luis.osei@mail.example",
+  "phone": "+1 (295) 555-0152",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-05T06:05:13.293Z"
+ },
+ {
+  "leadId": "lead_0110",
+  "firmId": "firm_harbor",
+  "email": "leila.kapoor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-11T06:59:53.208Z"
+ },
+ {
+  "leadId": "lead_0068",
+  "firmId": "firm_harbor",
+  "email": "samuel.reyes@mail.example",
+  "phone": "+1 (527) 555-0193",
+  "language": "hi",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0009",
+  "lastContactAt": "2026-11-14T10:13:41.070Z"
+ },
+ {
+  "leadId": "lead_0071",
+  "firmId": "firm_harbor",
+  "email": "maya.bello@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-10T12:24:07.962Z"
+ },
+ {
+  "leadId": "lead_0032",
+  "firmId": "firm_harbor",
+  "email": "jonah.haddad@mail.example",
+  "phone": "+1 (352) 555-0178",
+  "language": "es",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-11-08T00:50:32.693Z"
+ },
+ {
+  "leadId": "lead_0038",
+  "firmId": "firm_harbor",
+  "email": "maya.osei@mail.example",
+  "phone": "+1 (955) 555-0144",
+  "language": "hi",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-07T04:21:44.159Z"
+ },
+ {
+  "leadId": "lead_0445",
+  "firmId": "firm_northgate",
+  "email": "mei.farouk@mail.example",
+  "phone": "+1 (978) 555-0111",
+  "language": "en",
+  "message": "I failed the civics test once. Can you help me prepare the new application?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-11-10T11:15:34.023Z"
+ },
+ {
+  "leadId": "lead_0268",
+  "firmId": "firm_harbor",
+  "email": "tariq.haddad@mail.example",
+  "phone": "+1 (301) 555-0195",
+  "language": "zh",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-09T13:30:39.563Z"
+ },
+ {
+  "leadId": "lead_0191",
+  "firmId": "firm_harbor",
+  "email": "mateo.haddad@mail.example",
+  "phone": "+1 (459) 555-0147",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-11-08T14:46:33.167Z"
+ },
+ {
+  "leadId": "lead_0319",
+  "firmId": "firm_harbor",
+  "email": "tariq.kapoor@mail.example",
+  "phone": "+1 (450) 555-0173",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0006",
+  "lastContactAt": "2026-11-14T20:56:48.712Z"
+ },
+ {
+  "leadId": "lead_0083",
+  "firmId": "firm_harbor",
+  "email": "noor.okafor@mail.example",
+  "phone": "+1 (832) 555-0160",
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-16T00:57:48.627Z"
+ },
+ {
+  "leadId": "lead_0061",
+  "firmId": "firm_harbor",
+  "email": "priya.okafor@mail.example",
+  "phone": "+1 (805) 555-0139",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-20T00:45:30.229Z"
+ },
+ {
+  "leadId": "lead_0333",
+  "firmId": "firm_harbor",
+  "email": "idris.iyer@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-11-17T14:37:35.814Z"
+ },
+ {
+  "leadId": "lead_0444",
+  "firmId": "firm_northgate",
+  "email": "viktor.duarte@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-11-17T22:40:28.219Z"
+ },
+ {
+  "leadId": "lead_0115",
+  "firmId": "firm_harbor",
+  "email": "yuki.whitfield@mail.example",
+  "phone": "+1 (285) 555-0159",
+  "language": "es",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-22T12:11:30.278Z"
+ },
+ {
+  "leadId": "lead_0493",
+  "firmId": "firm_northgate",
+  "email": "daniel.duarte@mail.example",
+  "phone": "+1 (898) 555-0168",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0284",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (666) 555-0190",
+  "language": "en",
+  "message": "My TN ends soon and I need to renew it.",
+  "assigneeId": "user_0010",
+  "lastContactAt": "2026-11-21T04:16:24.535Z"
+ },
+ {
+  "leadId": "lead_0084",
+  "firmId": "firm_harbor",
+  "email": "samuel.ricci@mail.example",
+  "phone": "+1 (232) 555-0185",
+  "language": "es",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0011",
+  "lastContactAt": "2026-11-18T07:40:23.816Z"
+ },
+ {
+  "leadId": "lead_0286",
+  "firmId": "firm_harbor",
+  "email": "clara.okafor@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-15T12:31:34.437Z"
+ },
+ {
+  "leadId": "lead_0187",
+  "firmId": "firm_harbor",
+  "email": "zainab.petrova@mail.example",
+  "phone": "+1 (415) 555-0176",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-19T18:01:28.168Z"
+ },
+ {
+  "leadId": "lead_0236",
+  "firmId": "firm_harbor",
+  "email": "sofia.duarte@mail.example",
+  "phone": "+1 (543) 555-0154",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0385",
+  "firmId": "firm_northgate",
+  "email": null,
+  "phone": "+1 (458) 555-0196",
+  "language": "es",
+  "message": "My mother lives abroad. How long does it take to sponsor a parent?",
+  "assigneeId": "user_0021",
+  "lastContactAt": "2026-11-16T08:30:23.319Z"
+ },
+ {
+  "leadId": "lead_0098",
+  "firmId": "firm_harbor",
+  "email": "kenji.shah@mail.example",
+  "phone": "+1 (347) 555-0165",
+  "language": "en",
+  "message": "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-11-21T12:55:24.114Z"
+ },
+ {
+  "leadId": "lead_0506",
+  "firmId": "firm_northgate",
+  "email": "luis.moretti@mail.example",
+  "phone": "+1 (446) 555-0134",
+  "language": "en",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": "user_0022",
+  "lastContactAt": "2026-11-20T15:40:43.164Z"
+ },
+ {
+  "leadId": "lead_0558",
+  "firmId": "firm_northgate",
+  "email": "viktor.osei@mail.example",
+  "phone": "+1 (236) 555-0117",
+  "language": "ar",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-11-21T08:45:43.819Z"
+ },
+ {
+  "leadId": "lead_0364",
+  "firmId": "firm_northgate",
+  "email": "omar.qureshi@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I arrived three months ago and I am afraid to return to my country.",
+  "assigneeId": "user_0019",
+  "lastContactAt": "2026-11-23T09:13:03.599Z"
+ },
+ {
+  "leadId": "lead_0246",
+  "firmId": "firm_harbor",
+  "email": "daniel.duarte@mail.example",
+  "phone": "+1 (567) 555-0134",
+  "language": "es",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": "user_0003",
+  "lastContactAt": "2026-11-26T06:57:36.844Z"
+ },
+ {
+  "leadId": "lead_0335",
+  "firmId": "firm_harbor",
+  "email": "jonah.alvarez@mail.example",
+  "phone": "+1 (423) 555-0124",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-20T09:53:33.284Z"
+ },
+ {
+  "leadId": "lead_0244",
+  "firmId": "firm_harbor",
+  "email": "idris.sato@mail.example",
+  "phone": "+1 (692) 555-0108",
+  "language": "es",
+  "message": "I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-23T22:03:49.890Z"
+ },
+ {
+  "leadId": "lead_0317",
+  "firmId": "firm_harbor",
+  "email": "ravi.reyes@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0338",
+  "firmId": "firm_harbor",
+  "email": "jonah.sato@mail.example",
+  "phone": "+1 (611) 555-0196",
+  "language": "es",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0300",
+  "firmId": "firm_harbor",
+  "email": "zainab.tanaka@mail.example",
+  "phone": "+1 (838) 555-0159",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-24T04:43:41.527Z"
+ },
+ {
+  "leadId": "lead_0225",
+  "firmId": "firm_harbor",
+  "email": "marta.siddiqui@mail.example",
+  "phone": "+1 (214) 555-0130",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0332",
+  "firmId": "firm_harbor",
+  "email": "jonah.osei@mail.example",
+  "phone": "+1 (273) 555-0180",
+  "language": "en",
+  "message": "I am a researcher with several published papers. Do I qualify for an O-1?",
+  "assigneeId": "user_0004",
+  "lastContactAt": "2026-11-28T16:56:50.703Z"
+ },
+ {
+  "leadId": "lead_0331",
+  "firmId": "firm_harbor",
+  "email": "viktor.chen@mail.example",
+  "phone": "+1 (297) 555-0162",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-11-22T02:21:22.151Z"
+ },
+ {
+  "leadId": "lead_0266",
+  "firmId": "firm_harbor",
+  "email": "noor.petrova@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "leadId": "lead_0240",
+  "firmId": "firm_harbor",
+  "email": "grace.osei@mail.example",
+  "phone": "+1 (397) 555-0164",
+  "language": "en",
+  "message": "We are opening a United States office and I will manage it. What visa do I need?",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0599",
+  "firmId": "firm_northgate",
+  "email": "mateo.becker@mail.example",
+  "phone": "+1 (562) 555-0195",
+  "language": "en",
+  "message": "I have had my green card for five years. I want to apply for citizenship.",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0219",
+  "firmId": "firm_harbor",
+  "email": "idris.becker@mail.example",
+  "phone": "+1 (547) 555-0179",
+  "language": "en",
+  "message": "My company wants to move me from the London office to Seattle.",
+  "assigneeId": "user_0005",
+  "lastContactAt": "2026-11-24T23:28:14.909Z"
+ },
+ {
+  "leadId": "lead_0579",
+  "firmId": "firm_northgate",
+  "email": "daniel.shah@mail.example",
+  "phone": "+1 (234) 555-0168",
+  "language": "es",
+  "message": "My asylum interview is next month and I do not have a lawyer.",
+  "assigneeId": "user_0020",
+  "lastContactAt": "2026-11-28T05:17:43.464Z"
+ },
+ {
+  "leadId": "lead_0552",
+  "firmId": "firm_northgate",
+  "email": "zainab.alvarez@mail.example",
+  "phone": "+1 (748) 555-0103",
+  "language": "ar",
+  "message": "I am a citizen and I want to bring my wife to the United States.",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0560",
+  "firmId": "firm_northgate",
+  "email": "leila.duarte@mail.example",
+  "phone": null,
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0023",
+  "lastContactAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "leadId": "lead_0269",
+  "firmId": "firm_harbor",
+  "email": null,
+  "phone": "+1 (910) 555-0128",
+  "language": "en",
+  "message": "My employer wants to file an H-1B for me this year. What do you need from me?",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "leadId": "lead_0220",
+  "firmId": "firm_harbor",
+  "email": "marta.farouk@mail.example",
+  "phone": "+1 (928) 555-0126",
+  "language": "en",
+  "message": "My agent said I need an O-1 to perform in the United States next spring.",
+  "assigneeId": null,
+  "lastContactAt": null
+ },
+ {
+  "leadId": "lead_0322",
+  "firmId": "firm_harbor",
+  "email": "daniel.moretti@mail.example",
+  "phone": "+1 (738) 555-0112",
+  "language": "en",
+  "message": "I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?",
+  "assigneeId": "user_0008",
+  "lastContactAt": "2026-11-30T15:00:00.000Z"
+ },
+ {
+  "leadId": "lead_0289",
+  "firmId": "firm_harbor",
+  "email": "leila.osei@mail.example",
+  "phone": null,
+  "language": "ar",
+  "message": "I received an award in my field last year. A friend said that helps for EB-1A.",
+  "assigneeId": "user_0007",
+  "lastContactAt": "2026-11-30T15:00:00.000Z"
+ }
+]

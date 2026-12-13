@@ -5,7 +5,7 @@ Two pages are enough.
 
 ## Challenges
 
-Which challenges did you build: one, two or all three? Why those?
+Which challenges did you build? Why those?
 
 ## What you built
 

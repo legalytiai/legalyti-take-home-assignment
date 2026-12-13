@@ -20,10 +20,20 @@ const CHALLENGES = [
     title: "3. Analytics and reports",
     body: "Show a firm admin how the firm is doing. Let them build a custom report and download it.",
   },
+  {
+    href: "/leads",
+    title: "4. Leads",
+    body: "Show the people who asked a firm for help. Take each one from the first message to a signed client.",
+  },
+  {
+    href: "/billing",
+    title: "5. Retainers and receipts",
+    body: "Make the agreement a client signs before the work starts, and the receipt for each payment.",
+  },
 ];
 
 const STEPS = [
-  "Read the three briefs. Build one, two or all three.",
+  "Read the five briefs. Build one or more.",
   "Make your own private copy of the repository and run the app on your computer.",
   "Start with the must-haves. Then add the features you think the product needs.",
   "Fill in SUBMISSION.md. It is your written answer.",
@@ -35,10 +45,10 @@ export default function HomePage() {
   return (
     <Page
       title="Legalyti take-home challenge"
-      subtitle="Three features that we plan to build. Build one, two or all three, and make them yours."
+      subtitle="Five features that we plan to build. Build one or more, and make them yours."
     >
       <section className="flex flex-col gap-3">
-        <h2 className="text-lg font-semibold">The three challenges</h2>
+        <h2 className="text-lg font-semibold">The five challenges</h2>
         <div className="grid gap-3 md:grid-cols-3">
           {CHALLENGES.map((challenge) => (
             <Card key={challenge.href} className="flex flex-col gap-3 p-4">
@@ -76,14 +86,14 @@ export default function HomePage() {
         <dl className="grid gap-x-6 gap-y-3 md:grid-cols-[180px_1fr]">
           <dt className="font-medium">Seed data</dt>
           <dd className="text-secondary">
-            Two fictional law firms with a year of matters, leads, payments and deadlines, and one
-            contract with prepared AI suggestions. It is in data/. A small file store in src/lib/store.ts
+            Two fictional law firms with a year of matters, leads, payments and deadlines, one
+            contract with prepared AI suggestions, and one retainer template. It is in data/. A small file store in src/lib/store.ts
             reads and writes it. There is no database and no sign-in.
           </dd>
           <dt className="font-medium">Design</dt>
           <dd className="text-secondary">
             This shell, base components in src/components/ui, and the design rules in DESIGN.md.
-            Each brief has two reference images.
+            The first three briefs have two reference images each.
           </dd>
         </dl>
       </Card>

@@ -1,0 +1,28 @@
+{
+ "id": "retainer_template_v1",
+ "title": "Retainer Agreement",
+ "paragraphs": [
+  { "id": "t01", "kind": "h1", "text": "Retainer Agreement" },
+  { "id": "t02", "kind": "p", "text": "This agreement is made on {{date.today}} between {{firm.name}} (\"the Firm\"), {{firm.address}}, and {{client.name}} (\"the Client\"), {{client.address}}." },
+  { "id": "t03", "kind": "h2", "text": "1. The work" },
+  { "id": "t04", "kind": "p", "text": "The Firm will represent the Client in this matter: {{matter.title}} ({{matter.caseType}}). {{attorney.name}} is the attorney responsible for the matter." },
+  { "id": "t05", "kind": "p", "text": "This agreement covers the preparation and filing of the case and the answers to requests from the government about it. It does not cover an appeal, a new filing after a denial, or work on a different matter." },
+  { "id": "t06", "kind": "h2", "text": "2. The fee" },
+  { "id": "t07", "kind": "p", "text": "The Firm's fee for this work is {{fee.total}}. This is a flat fee. It does not change with the number of hours the Firm works." },
+  { "id": "t08", "kind": "p", "text": "The Client pays the fee in two parts:" },
+  { "id": "t09", "kind": "li", "text": "{{fee.firstPayment}}, due on {{fee.firstDueDate}}." },
+  { "id": "t10", "kind": "li", "text": "{{fee.secondPayment}}, due on {{fee.secondDueDate}}." },
+  { "id": "t11", "kind": "p", "text": "Government filing fees are not part of the Firm's fee. The Client pays them directly, or pays the Firm before the Firm files." },
+  { "id": "t12", "kind": "h2", "text": "3. No guarantee" },
+  { "id": "t13", "kind": "p", "text": "The government decides the case. The Firm does not promise a result, and no person at the Firm has the authority to promise one." },
+  { "id": "t14", "kind": "h2", "text": "4. Ending this agreement" },
+  { "id": "t15", "kind": "p", "text": "The Client can end this agreement at any time in writing. The Firm can end it if the Client does not pay, or does not give the Firm true and complete information. If the agreement ends before the work is done, the Firm returns the part of the fee it has not earned." },
+  { "id": "t16", "kind": "h2", "text": "5. Agreement" },
+  { "id": "t17", "kind": "p", "text": "The Client has read this agreement and accepts it. Questions about it go to {{firm.billingEmail}}." }
+ ],
+ "extraTerms": [
+  { "id": "x01", "caseTypes": ["H-1B", "L-1", "O-1", "TN"], "text": "The Client's employer signs the forms that the government requires from an employer. The Firm cannot file until the employer has signed." },
+  { "id": "x02", "caseTypes": ["Asylum"], "text": "The Client must tell the Firm about every arrest, every past application and every entry to the United States. A fact that the Client leaves out can end the case." },
+  { "id": "x03", "caseTypes": ["Family", "Naturalization"], "text": "The Client attends the government interview in person. The fee includes one meeting with the Firm to prepare for it." }
+ ]
+}

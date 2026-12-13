@@ -3,7 +3,7 @@
 A starter app for a take-home challenge. Next.js 15 App Router, React 19, Tailwind v4 (CSS-first,
 no `tailwind.config`), TypeScript. Node 20 or later. There is no database and no API key.
 
-The candidate builds one, two or all three briefs in `challenges/`. Read the brief and `DESIGN.md`
+The candidate builds one or more of the five briefs in `challenges/`. Read the brief and `DESIGN.md`
 before you write code.
 
 ## How to run and check

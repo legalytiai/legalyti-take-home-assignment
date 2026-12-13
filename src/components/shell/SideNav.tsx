@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BarChart3, FilePenLine, Home, UserPlus } from "lucide-react";
+import { BarChart3, FilePenLine, Home, Inbox, ReceiptText, UserPlus } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { asset } from "@/lib/site";
 
@@ -15,6 +15,8 @@ const GROUPS = [
       { href: "/editor", label: "AI editor", icon: FilePenLine },
       { href: "/onboarding", label: "Onboarding", icon: UserPlus },
       { href: "/reports", label: "Reports", icon: BarChart3 },
+      { href: "/leads", label: "Leads", icon: Inbox },
+      { href: "/billing", label: "Retainers and receipts", icon: ReceiptText },
     ],
   },
 ];
