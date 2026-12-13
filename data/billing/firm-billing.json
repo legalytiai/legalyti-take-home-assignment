@@ -1,0 +1,20 @@
+[
+ {
+  "firmId": "firm_harbor",
+  "legalName": "Harbor & Lane LLP",
+  "addressLines": ["1420 Fifth Avenue, Suite 2200", "Seattle, WA 98101"],
+  "phone": "+1 (206) 555-0140",
+  "billingEmail": "billing@harborlane.example",
+  "receiptPrefix": "HL",
+  "lastPaperReceiptNumber": 1042
+ },
+ {
+  "firmId": "firm_northgate",
+  "legalName": "Northgate Immigration Law, PLLC",
+  "addressLines": ["305 Congress Avenue, Floor 9", "Austin, TX 78701"],
+  "phone": "+1 (512) 555-0188",
+  "billingEmail": "accounts@northgate.example",
+  "receiptPrefix": "NG",
+  "lastPaperReceiptNumber": 318
+ }
+]

@@ -1,4 +1,4 @@
-// Writes the seed data for firms, users, matters, leads, payments and deadlines.
+// Writes the seed data for firms, users, matters, leads, lead details, payments and deadlines.
 // The output is fixed: the same seed number gives the same files every time.
 // The files are already in data/. You do not need to run this script.
 // Run "npm run seed" only if you change it.
@@ -195,3 +195,54 @@ for (const [name, rows] of Object.entries({ firms, users, matters, leads, paymen
   fs.writeFileSync(path.join(OUT, `${name}.json`), JSON.stringify(rows, null, 1) + "\n");
   console.log(`${name}: ${rows.length}`);
 }
+
+// Lead details for challenge 4. This part has its own random numbers, so it does not change the
+// files above.
+const random2 = rng(20261213);
+const pick2 = (list) => list[Math.floor(random2() * list.length)];
+const between2 = (min, max) => min + Math.floor(random2() * (max - min + 1));
+
+const MESSAGES = {
+  "H-1B": ["My employer wants to file an H-1B for me this year. What do you need from me?", "My H-1B ends in four months and I am changing jobs. Can you help with the transfer?"],
+  "O-1": ["I am a researcher with several published papers. Do I qualify for an O-1?", "My agent said I need an O-1 to perform in the United States next spring."],
+  "EB-1A": ["I want to apply for a green card on my own, without my employer. Is EB-1A possible for me?", "I received an award in my field last year. A friend said that helps for EB-1A."],
+  "L-1": ["My company wants to move me from the London office to Seattle.", "We are opening a United States office and I will manage it. What visa do I need?"],
+  TN: ["I am a Canadian engineer with a job offer in Washington. How fast can I get a TN?", "My TN ends soon and I need to renew it."],
+  Family: ["I am a citizen and I want to bring my wife to the United States.", "My mother lives abroad. How long does it take to sponsor a parent?"],
+  Naturalization: ["I have had my green card for five years. I want to apply for citizenship.", "I failed the civics test once. Can you help me prepare the new application?"],
+  Asylum: ["I arrived three months ago and I am afraid to return to my country.", "My asylum interview is next month and I do not have a lawyer."],
+};
+const LANGUAGES = [["en", 70], ["es", 14], ["zh", 6], ["hi", 5], ["ar", 5]];
+function weighted2(pairs) {
+  const total = pairs.reduce((sum, [, w]) => sum + w, 0);
+  let roll = random2() * total;
+  for (const [value, w] of pairs) {
+    roll -= w;
+    if (roll < 0) return value;
+  }
+  return pairs[pairs.length - 1][0];
+}
+
+const leadDetails = leads.map((lead) => {
+  const staff = users.filter((u) => u.firmId === lead.firmId && u.status === "ACTIVE" && (u.role === "ATTORNEY" || u.role === "PARALEGAL"));
+  const created = Date.parse(lead.createdAt);
+  // A new lead has no owner yet and nobody has called. About one new lead in five was missed for weeks.
+  const isNew = lead.status === "NEW";
+  const hasEmail = random2() > 0.08;
+  const hasPhone = !hasEmail || random2() > 0.25;
+  return {
+    leadId: lead.id,
+    firmId: lead.firmId,
+    // The same person can write to the firm more than once, so an email can appear on two leads.
+    email: hasEmail ? emailOf(lead.name, "mail.example") : null,
+    phone: hasPhone ? `+1 (${between2(206, 989)}) 555-${String(between2(100, 199)).padStart(4, "0")}` : null,
+    language: weighted2(LANGUAGES),
+    message: pick2(MESSAGES[lead.caseType]),
+    assigneeId: isNew ? null : pick2(staff).id,
+    lastContactAt: isNew ? null : iso(Math.min(END, created + between2(0, 9) * DAY)),
+  };
+});
+
+fs.mkdirSync(path.join(OUT, "leads"), { recursive: true });
+fs.writeFileSync(path.join(OUT, "leads", "details.json"), JSON.stringify(leadDetails, null, 1) + "\n");
+console.log(`leads/details: ${leadDetails.length}`);
