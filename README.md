@@ -64,7 +64,7 @@ Other commands:
 | Path | What it is |
 |---|---|
 | `challenges/` | The five briefs. |
-| `public/reference/` | The reference images. Briefs 1 to 3 show two images each. |
+| `public/reference/` | The reference images. Each brief shows its two images. |
 | `src/app/` | The pages. `/editor`, `/onboarding`, `/reports`, `/leads` and `/billing` are placeholders for you to replace. |
 | `src/components/ui/` | Base components: Button, Field, Input, Select, Card, Badge, Table, Dialog, Page. |
 | `src/components/shell/` | The side nav and the top bar. |
@@ -81,9 +81,8 @@ Other commands:
 - **Start with the must-haves in a brief, then make it yours.** A feature that works is better than
   a larger feature that half works. After that, add the features you think the product needs, change
   the flow, or solve the problem a different way. The briefs leave things open on purpose.
-- **The reference images show the look, not the answer.** Briefs 1 to 3 have them. They show one
-  or two screens. The steps between them, the empty states and the error states are your
-  decisions.
+- **The reference images show the look, not the answer.** They show one or two screens. The steps
+  between them, the empty states and the error states are your decisions.
 - **`DESIGN.md` and the writing rules in `CLAUDE.md` are the starting point.** Use them as the
   default. If you go a different way, tell us why.
 - **The tech stack is your choice.** The starter uses Next.js, React and Tailwind. You can add

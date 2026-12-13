@@ -106,13 +106,26 @@ build something better that is not on this list. We want to see what you think t
 - Void a receipt that was made by mistake, and keep its number on record.
 - Remind the client about an agreement they have not accepted.
 
+## Reference images
+
+The two images below show the look of two states. They are a reference for style,
+not a specification. They do not show the full feature. The names and numbers in them are examples and
+do not match the seed data.
+
+**A retainer agreement before it is issued**
+
+![A draft retainer agreement, with the missing client address marked.](../../public/reference/05-retainers-receipts/01-retainer-agreement.png)
+
+**The payments of a matter, and a receipt**
+
+![The payments of one matter, and the receipt for the paid one.](../../public/reference/05-retainers-receipts/02-receipt.png)
+
+A printed document can look different from the app: it is a letter from a law firm.
+
 ## Where to start
 
 - The page: `src/app/billing/page.tsx` (http://localhost:3000/billing).
 - Save your data with `src/lib/store.ts`, or with a store of your own.
-
-This challenge has no reference images. Use `DESIGN.md` and the starter's components for the look
-of the app. A printed document can look different from the app: it is a letter from a law firm.
 
 ## Who is using the app
 

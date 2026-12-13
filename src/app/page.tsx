@@ -93,7 +93,7 @@ export default function HomePage() {
           <dt className="font-medium">Design</dt>
           <dd className="text-secondary">
             This shell, base components in src/components/ui, and the design rules in DESIGN.md.
-            The first three briefs have two reference images each.
+            Each brief has two reference images.
           </dd>
         </dl>
       </Card>

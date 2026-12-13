@@ -91,12 +91,24 @@ build something better that is not on this list. We want to see what you think t
 - Remind the owner about a lead that has had no contact for some days.
 - Change many leads in one action.
 
+## Reference images
+
+The two images below show the look of two states. They are a reference for style,
+not a specification. They do not show the full feature. The names and numbers in them are examples and
+do not match the seed data.
+
+**The list of leads**
+
+![The list of leads, with the leads that need attention at the top.](../../public/reference/04-leads/01-leads-list.png)
+
+**One lead**
+
+![One lead, with its steps, its history and its contact details.](../../public/reference/04-leads/02-one-lead.png)
+
 ## Where to start
 
 - The page: `src/app/leads/page.tsx` (http://localhost:3000/leads).
 - Save your data with `src/lib/store.ts`, or with a store of your own.
-
-This challenge has no reference images. Use `DESIGN.md` and the starter's components for the look.
 
 ## Who is using the app
 
